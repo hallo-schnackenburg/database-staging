@@ -1,0 +1,14 @@
+id: 01m8rsdj3zgvm7zk8ft3xsy5bz
+type: object:image
+title: Symbol FFw
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Symbol-FFw.jpg
+    path: files/b3/33/b333fa5852d8b445a860ad51efba505479ec254b504efb5b4ab7ce4ca853f6f5/original.jpg
+    sha256: b333fa5852d8b445a860ad51efba505479ec254b504efb5b4ab7ce4ca853f6f5
+    mime: image/jpeg
+    bytes: 129665
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Symbol-FFw.jpg

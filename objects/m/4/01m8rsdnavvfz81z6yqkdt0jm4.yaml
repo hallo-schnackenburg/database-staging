@@ -1,0 +1,16 @@
+id: 01m8rsdnavvfz81z6yqkdt0jm4
+type: object:image
+title: "Holtorf 001"
+alt: "Holtorf 1695 (Quelle: Arcinsys Niedersachsen Bremen, Zum Hause Gartow gehörige Dörfer, Zeichner Rallen)"
+caption: "Holtorf 1695 (Quelle: Arcinsys Niedersachsen Bremen, Zum Hause Gartow gehörige Dörfer, Zeichner Rallen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Holtorf_001.jpg
+    path: files/1e/aa/1eaabd32ecd119beeef2969afe36e17f198e57429af8bad92d7dbda1cff6febb/original.jpg
+    sha256: 1eaabd32ecd119beeef2969afe36e17f198e57429af8bad92d7dbda1cff6febb
+    mime: image/jpeg
+    bytes: 546624
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorf_001.jpg

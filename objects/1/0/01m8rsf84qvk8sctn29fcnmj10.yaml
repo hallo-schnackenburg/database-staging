@@ -1,0 +1,16 @@
+id: 01m8rsf84qvk8sctn29fcnmj10
+type: object:image
+title: TuS 002 2
+alt: Schnackenburger Männerturnverein um 1900
+caption: Schnackenburger Männerturnverein um 1900
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: TuS_002-2.jpg
+    path: files/c0/33/c0334f773017788b1fbe10f5683b4b56c973d01e2d227bdd1adbb313d906af59/original.jpg
+    sha256: c0334f773017788b1fbe10f5683b4b56c973d01e2d227bdd1adbb313d906af59
+    mime: image/jpeg
+    bytes: 1154141
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/TuS_002-2.jpg

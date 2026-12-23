@@ -1,0 +1,21 @@
+id: 01m9b8zpqwfeaypcx865wq5gbd
+type: event
+parent: 01m9b2qc69t38vv68b1w2ptrny
+name:
+  - value: Lichterkettenfest
+recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYADVENT=-1
+  start: 2026-12-08T15:00
+tags:
+  - Lichterkettenfest
+place:
+  - value: 01m8yrf2vattp60gexpry9ayvq
+description: >-
+  Das jährliche Lichterkettenfest in Schnackenburg auf dem Marktplatz feiert
+  traditionell das Anschalten der Adventsbeleuchtung.
+
+
+  Fotos finden sich hier in der Fotogalerie.
+organizer:
+  - value: 01m9b91p2t6m2g8rz42hvae8mq

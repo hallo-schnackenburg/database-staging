@@ -1,0 +1,18 @@
+id: 01m8yrf2vavfxwg2n6wyxxjepd
+type: content
+title: "VORSCHAU: Veranstaltungen im Gemeinschaftshaus Kapern"
+parent: 01m8yrf2vb72v4fwfwsd9wqqyw
+published_at: 2026-05-31T00:00:00+02:00
+text:
+  body: |
+    ![](object:01m8rsef05d10nt7xvcbhx3afh)
+  teaser: |
+    Veranstaltungskalender Gemeinschaftshaus Kapern Dezember 2026 – Februar 2027. Wir freuen uns auf schöne gemeinsame Stunden!
+tags:
+  - Kultur und Veranstaltungen
+  - Veranstaltungen
+objects:
+  - 01m8rsef05d10nt7xvcbhx3afh
+import:
+  from: wordpress
+  id: "9892"

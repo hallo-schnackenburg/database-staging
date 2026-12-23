@@ -1,0 +1,16 @@
+id: 01m8rsdfez70qn4960gyk3mck6
+type: object:image
+title: Radfahren 2
+alt: Ausflüge ins Elbauenhinterland für Enteckungslustige © Stephan Prieß
+caption: Ausflüge ins Elbauenhinterland für Enteckungslustige © Stephan Prieß
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren-2.jpg
+    path: files/2a/a2/2aa2b591115911591611ce5440baa618b796ca6d8b6d43c6fe9e8ed62df6cce3/original.jpg
+    sha256: 2aa2b591115911591611ce5440baa618b796ca6d8b6d43c6fe9e8ed62df6cce3
+    mime: image/jpeg
+    bytes: 612457
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Radfahren-2.jpg

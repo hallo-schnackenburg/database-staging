@@ -1,0 +1,16 @@
+id: 01m8rsdn40e3g8h9xw0qwhm4rk
+type: object:image
+title: "Gummern 004"
+alt: "DDR-Grenzbefestigungsanlagen bei Gummern 1980 (Quelle: Wendland-Archiv)"
+caption: "DDR-Grenzbefestigungsanlagen bei Gummern 1980 (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gummern_004.jpeg
+    path: files/34/f9/34f96c54926f03f41172c2ca8183a116ea409532478ca0bdf814e6313824105e/original.jpg
+    sha256: 34f96c54926f03f41172c2ca8183a116ea409532478ca0bdf814e6313824105e
+    mime: image/jpeg
+    bytes: 589841
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gummern_004.jpeg

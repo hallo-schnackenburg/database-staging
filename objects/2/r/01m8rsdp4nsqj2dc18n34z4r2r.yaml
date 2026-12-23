@@ -1,0 +1,16 @@
+id: 01m8rsdp4nsqj2dc18n34z4r2r
+type: object:image
+title: "Holtorfer Kirche 002"
+alt: "Holtorfer Kirche in den 1930er Jahren (Quelle:  Wendland-Archiv)"
+caption: "Holtorfer Kirche in den 1930er Jahren (Quelle:  Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Holtorfer-Kirche_002.jpeg
+    path: files/4a/fe/4afe7cd05c7574b224034700fc68262ab880215892a3ba49e8e4aaae4592bfca/original.jpg
+    sha256: 4afe7cd05c7574b224034700fc68262ab880215892a3ba49e8e4aaae4592bfca
+    mime: image/jpeg
+    bytes: 440559
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorfer-Kirche_002.jpeg

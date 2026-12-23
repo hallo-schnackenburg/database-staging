@@ -1,0 +1,14 @@
+id: 01maa7sa5jzce5kh9m1b1tqhjk
+type: place:locality:city
+name:
+  - value: "Aland"
+parent:
+  - value: 01maa7sa5e9kc0jxr889zsydjd
+location:
+  lat: 52.97606
+  lon: 11.6525
+postal_code: "39615"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Aland_(Altmark)
+description: Ort in der Verbandsgemeinde Seehausen im Landkreis Stendal, Sachsen-Anhalt.

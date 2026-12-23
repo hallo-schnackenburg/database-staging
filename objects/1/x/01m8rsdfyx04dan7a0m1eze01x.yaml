@@ -1,0 +1,16 @@
+id: 01m8rsdfyx04dan7a0m1eze01x
+type: object:image
+title: Schnackenbur Natur Reiten 02 Web
+alt: Reiten entlang der Elbe
+caption: Reiten entlang der Elbe
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenbur-natur-reiten-02-web.jpg
+    path: files/59/ef/59efc5c1eafb7587764dfcbdc018020fb3e75ccfdabd44b9e3a5a7afc797637f/original.jpg
+    sha256: 59efc5c1eafb7587764dfcbdc018020fb3e75ccfdabd44b9e3a5a7afc797637f
+    mime: image/jpeg
+    bytes: 148091
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenbur-natur-reiten-02-web.jpg

@@ -1,0 +1,14 @@
+id: 01m8rsdwar8wzzyxe8jyzbser5
+type: object:image
+title: Eisvogel
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Eisvogel.jpg
+    path: files/3a/8d/3a8d84449f27e5ade1fc91756b15b9582ab7376680e1101e04c5ab55296ccf68/original.jpg
+    sha256: 3a8d84449f27e5ade1fc91756b15b9582ab7376680e1101e04c5ab55296ccf68
+    mime: image/jpeg
+    bytes: 605866
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Eisvogel.jpg

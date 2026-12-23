@@ -1,0 +1,16 @@
+id: 01m8rse5z5xphs09hqr151wd75
+type: object:image
+title: 20251129 164850
+alt: Auftritt Gemischter Chor Schnackenburg 2025
+caption: Auftritt Gemischter Chor Schnackenburg 2025
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20251129_164850.jpg
+    path: files/60/f2/60f26cd11596e46dc7676eafe5a26cddd121e82090457abc9acd4154df1cbdc4/original.jpg
+    sha256: 60f26cd11596e46dc7676eafe5a26cddd121e82090457abc9acd4154df1cbdc4
+    mime: image/jpeg
+    bytes: 601732
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/11/20251129_164850.jpg

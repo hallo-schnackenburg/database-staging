@@ -1,0 +1,16 @@
+id: 01m8rsd9ak610rrnjxz6dzs8va
+type: object:image
+title: "B7104f074513dc3c9a7a34fade54ebc3f7ab46e9"
+alt: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
+caption: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: b7104f074513dc3c9a7a34fade54ebc3f7ab46e9.jpeg
+    path: files/ad/71/ad71e0d1431e423aa8ef0834057f9d16df6ea5cec31e860f333ec307c5d0ccf0/original.jpg
+    sha256: ad71e0d1431e423aa8ef0834057f9d16df6ea5cec31e860f333ec307c5d0ccf0
+    mime: image/jpeg
+    bytes: 470299
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/b7104f074513dc3c9a7a34fade54ebc3f7ab46e9.jpeg

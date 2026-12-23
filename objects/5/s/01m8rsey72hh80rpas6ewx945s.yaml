@@ -1,0 +1,16 @@
+id: 01m8rsey72hh80rpas6ewx945s
+type: object:image
+title: Hallo Schnackenburg 001
+alt: Gründungsversammlung im Januar 2025
+caption: Gründungsversammlung im Januar 2025
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hallo-Schnackenburg_001.jpg
+    path: files/ca/4c/ca4c43ab749d2e5701afea15ea19f0362c1a4d9c92061571d58c49d0dbcd0e8c/original.jpg
+    sha256: ca4c43ab749d2e5701afea15ea19f0362c1a4d9c92061571d58c49d0dbcd0e8c
+    mime: image/jpeg
+    bytes: 602322
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hallo-Schnackenburg_001.jpg

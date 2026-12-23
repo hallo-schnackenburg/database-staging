@@ -1,0 +1,16 @@
+id: 01m8rsdx2d8q1452m0q34fz42s
+type: object:image
+title: Infrastruktur 001 1
+alt: Schnackenburgzwischen Hamburg und Berlin (Karte © 2025 basemap.de)
+caption: Schnackenburgzwischen Hamburg und Berlin (Karte © 2025 basemap.de)
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Infrastruktur_001-1.png
+    path: files/ec/65/ec6527d4d228e5aeb33c6c246f623693f7660afc01bcc5647b7bf051e15211d8/original.png
+    sha256: ec6527d4d228e5aeb33c6c246f623693f7660afc01bcc5647b7bf051e15211d8
+    mime: image/png
+    bytes: 626715
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Infrastruktur_001-1.png

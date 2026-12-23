@@ -1,0 +1,16 @@
+id: 01m8rsdnvf2pm6st42ba66ga7b
+type: object:image
+title: 20230925 070557
+alt: Landschaft um Holtorf
+caption: Landschaft um Holtorf
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20230925_070557.jpg
+    path: files/a6/f5/a6f51266a270c1ef7a2750d1445458f4a49f9842f12351101219cffd58b65bc4/original.jpg
+    sha256: a6f51266a270c1ef7a2750d1445458f4a49f9842f12351101219cffd58b65bc4
+    mime: image/jpeg
+    bytes: 593875
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20230925_070557.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdm237kaex971y8ea36tx
+type: object:image
+title: Bildschirmfoto 2025 01 12 Um 18.40.57
+alt: Ausbildungsdienst "Löschangriff"
+caption: Ausbildungsdienst "Löschangriff"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bildschirmfoto-2025-01-12-um-18.40.57.png
+    path: files/ab/8d/ab8d3be499bcbc88984a768d7a10384fd95df4581e172b7dddea714d383c5f4b/original.png
+    sha256: ab8d3be499bcbc88984a768d7a10384fd95df4581e172b7dddea714d383c5f4b
+    mime: image/png
+    bytes: 1250450
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-12-um-18.40.57.png

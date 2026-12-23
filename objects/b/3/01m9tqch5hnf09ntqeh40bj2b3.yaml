@@ -1,0 +1,55 @@
+id: 01m9tqch5hnf09ntqeh40bj2b3
+type: object:image:photo
+title: Verschneite Elbe unter Wolkenhimmel
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140057_0062_D.JPG
+    path: files/7c/64/7c64fb17f4c333778e9205dff9064fb83a20a94ab0f825baa8685510c5906a04/original.jpg
+    sha256: 7c64fb17f4c333778e9205dff9064fb83a20a94ab0f825baa8685510c5906a04
+    mime: image/jpeg
+    bytes: 9617408
+    captured_at: 2026-01-05T14:00:57+01:00
+    exif:
+      gps:
+        lat: 53.03846
+        lon: 11.56288
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: 0
+      yaw: -52.4
+      height: 98.3
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/7c/64/7c64fb17f4c333778e9205dff9064fb83a20a94ab0f825baa8685510c5906a04/preview-400.a62172b26496.jpg
+        sha256: a62172b2649627bc4b8c3e58c62e96ed29b175a5f8d96587cf0c14cfb610d695
+        mime: image/jpeg
+        bytes: 32179
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/7c/64/7c64fb17f4c333778e9205dff9064fb83a20a94ab0f825baa8685510c5906a04/web-2000.6e479086e24b.jpg
+        sha256: 6e479086e24bbddb029c6625922ec8c932f058a6792524043bd4730b05148f4d
+        mime: image/jpeg
+        bytes: 477812
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Drohnenaufnahme (DJI) vom 5. Januar 2026 zeigt die Elbe im Winter. Das Ufer und die weiten Flächen dahinter sind schneebedeckt, am Ufer liegen Buhnen. Links am Bildrand sind Bäume und Gebäude zu erkennen. Das Bild gehört zu einer Serie von Winteraufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Die Elbe mit Buhnen am verschneiten Ufer unter bewölktem Himmel."
+alt: Luftbild eines Flusses, der sich durch eine verschneite Landschaft zieht. Am Ufer ragen Buhnen ins Wasser, links stehen Bäume und einige Häuser, darüber ein Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Buhnen
+checked:
+  at: 2026-12-20

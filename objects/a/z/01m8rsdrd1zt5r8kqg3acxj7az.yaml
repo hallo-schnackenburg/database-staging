@@ -1,0 +1,14 @@
+id: 01m8rsdrd1zt5r8kqg3acxj7az
+type: object:image
+title: Clubhaus
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Clubhaus.jpeg
+    path: files/59/af/59af9dbf1c11edcd16908ca3f87c65b5376cb30bc3d626fe34b62c047f080dc0/original.jpg
+    sha256: 59af9dbf1c11edcd16908ca3f87c65b5376cb30bc3d626fe34b62c047f080dc0
+    mime: image/jpeg
+    bytes: 251475
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Clubhaus.jpeg

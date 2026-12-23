@@ -1,0 +1,14 @@
+id: 01m8rsdtxxm475h2pse87pwnqr
+type: object:image
+title: Zita
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Zita.jpg
+    path: files/d4/b4/d4b48b6064ca843dfb98afd6c1cd327fa313fe780e7eb4a9afbd8eff5c914cd9/original.jpg
+    sha256: d4b48b6064ca843dfb98afd6c1cd327fa313fe780e7eb4a9afbd8eff5c914cd9
+    mime: image/jpeg
+    bytes: 280759
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Zita.jpg

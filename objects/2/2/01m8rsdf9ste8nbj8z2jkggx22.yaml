@@ -1,0 +1,16 @@
+id: 01m8rsdf9ste8nbj8z2jkggx22
+type: object:image
+title: Radfahren 1
+alt: Immer wieder laden Bänke zum Verweilen und Genießen ein © Stephan Prieß
+caption: Immer wieder laden Bänke zum Verweilen und Genießen ein © Stephan Prieß
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren-1.jpg
+    path: files/1d/46/1d46f39b8c9e8813231dd6fc98138e2f416b398a1a006be43f0560bd79e512f3/original.jpg
+    sha256: 1d46f39b8c9e8813231dd6fc98138e2f416b398a1a006be43f0560bd79e512f3
+    mime: image/jpeg
+    bytes: 607363
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Radfahren-1.jpg

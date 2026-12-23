@@ -1,0 +1,16 @@
+id: 01m8rse64vh1v9jd1zh39wtksb
+type: object:image
+title: Lichterkettenfest 003 Koch 1
+alt: Jagdhornbläser-Gruppe aus Gartow 2024
+caption: Jagdhornbläser-Gruppe aus Gartow 2024
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Lichterkettenfest_003_Koch-1.png
+    path: files/52/c6/52c6246ec12b57c8205bb385671f2a0a396705636589717a803906a0bbce07b6/original.png
+    sha256: 52c6246ec12b57c8205bb385671f2a0a396705636589717a803906a0bbce07b6
+    mime: image/png
+    bytes: 205869
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/11/Lichterkettenfest_003_Koch-1.png

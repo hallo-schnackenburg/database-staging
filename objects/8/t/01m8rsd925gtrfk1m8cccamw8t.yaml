@@ -1,0 +1,16 @@
+id: 01m8rsd925gtrfk1m8cccamw8t
+type: object:image
+title: "Burg 003 1"
+alt: "Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)"
+caption: "Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Burg_003-1.jpg
+    path: files/68/e6/68e6249c7b6e11482001a75bd5e2a97d088090b35ce155519f6606e4316f7b7d/original.jpg
+    sha256: 68e6249c7b6e11482001a75bd5e2a97d088090b35ce155519f6606e4316f7b7d
+    mime: image/jpeg
+    bytes: 616404
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003-1.jpg

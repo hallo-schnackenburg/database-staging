@@ -1,0 +1,23 @@
+id: 01m8yrf2va36kemr12cpqa7hb8
+type: content
+title: Gemeinsam schmeckt es besser!
+parent: 01m8yrf2vb72v4fwfwsd9wqqyw
+published_at: 2026-05-31T00:00:00+02:00
+text:
+  body: |
+    ## Jeden dritten Mittwoch im Monat
+
+    ### Nächster Termin: 16. Dezember
+
+    ![](object:01m8rse4jb2jb0h1kfvwy7tkdd)
+
+    ![](object:01m8rse4rr9fkdj7phmaxwybna)
+tags:
+  - Kultur und Veranstaltungen
+  - Veranstaltungen
+objects:
+  - 01m8rse4jb2jb0h1kfvwy7tkdd
+  - 01m8rse4rr9fkdj7phmaxwybna
+import:
+  from: wordpress
+  id: "6031"

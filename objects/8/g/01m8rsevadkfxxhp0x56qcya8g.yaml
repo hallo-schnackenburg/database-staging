@@ -1,0 +1,16 @@
+id: 01m8rsevadkfxxhp0x56qcya8g
+type: object:image
+title: "958e0db1d25a1af5812318cc239d93b6d7718221"
+alt: "Begrüßungstor zum Sängerfest in Schnackenburg 1950 (Quelle: Wendland-Archiv)"
+caption: "Begrüßungstor zum Sängerfest in Schnackenburg 1950 (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 958e0db1d25a1af5812318cc239d93b6d7718221.jpeg
+    path: files/10/6a/106a74a4ef46b9fbcfc6588e484331e4d812abe02742d0b1b5e9b312c76a3602/original.jpg
+    sha256: 106a74a4ef46b9fbcfc6588e484331e4d812abe02742d0b1b5e9b312c76a3602
+    mime: image/jpeg
+    bytes: 466597
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/958e0db1d25a1af5812318cc239d93b6d7718221.jpeg

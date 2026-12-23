@@ -1,0 +1,16 @@
+id: 01m8rsdpz8k4b5148qqvnmkbv7
+type: object:image
+title: IMG 9102
+alt: Landschaft um Kapern
+caption: Landschaft um Kapern
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_9102.jpg
+    path: files/b9/f3/b9f3eb42c2996361c6799048c7256a9d55e67df885279626d002978b966c4b3c/original.jpg
+    sha256: b9f3eb42c2996361c6799048c7256a9d55e67df885279626d002978b966c4b3c
+    mime: image/jpeg
+    bytes: 611993
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_9102.jpg

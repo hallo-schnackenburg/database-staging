@@ -1,0 +1,14 @@
+id: 01m8rsds6pzj01njgps7dtfrtr
+type: object:image
+title: Faehre Ilka 001 Priess 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Faehre-Ilka_001_Priess-1.png
+    path: files/7f/d7/7fd7314f9248268062ecbc09c498588803b295b731b033a85c04268b54db2220/original.png
+    sha256: 7fd7314f9248268062ecbc09c498588803b295b731b033a85c04268b54db2220
+    mime: image/png
+    bytes: 3916402
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_001_Priess-1.png

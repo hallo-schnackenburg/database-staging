@@ -1,0 +1,53 @@
+id: 01m9e2qxhkxrzx6wabkze7tm5r
+type: object:image:photo
+title: Ausstellung zur Schifferbrüderschaft
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0787.jpeg
+    path: files/65/73/6573c71dfa0933481a6493fb501cb839d5b71d7625039bb2182983c1ca3e2b60/original.jpeg
+    sha256: 6573c71dfa0933481a6493fb501cb839d5b71d7625039bb2182983c1ca3e2b60
+    mime: image/jpeg
+    bytes: 4303999
+    captured_at: 2026-12-05T15:52:27+01:00
+    exif:
+      gps:
+        lat: 53.03892
+        lon: 11.55624
+      camera: Apple iPhone 13 Pro Max
+    width: 4032
+    height: 3024
+    variants:
+      - kind: preview
+        path: files/65/73/6573c71dfa0933481a6493fb501cb839d5b71d7625039bb2182983c1ca3e2b60/preview-400.7d6140c00888.jpg
+        sha256: 7d6140c00888c01dbabe4f8bf481cf91567b219db07fb75031fb4578f05d34b9
+        mime: image/jpeg
+        bytes: 70028
+        width: 400
+        height: 300
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/65/73/6573c71dfa0933481a6493fb501cb839d5b71d7625039bb2182983c1ca3e2b60/web-2000.3c3a3df25c1f.jpg
+        sha256: 3c3a3df25c1f5960fc4907f323970dd705ed62c8faf367a55c1e05977165e556
+        mime: image/jpeg
+        bytes: 1168194
+        width: 2000
+        height: 1500
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Ausstellung zur Schifferbrüderschaft bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+alt: Mehrere Stellwände im Raum, bedeckt mit alten Fotos und Texten. Rechts hinten lehnt eine Gitarre an der Wand.
+tags:
+  - Schifferbrüderschaft
+  - Geschichte
+  - Vereine
+  - Veranstaltungen
+  - Schnackenburg
+description: Im Raum stehen Stellwände mit historischen Fotos und Texten. Sie gehören zur Ausstellung über die Schifferbrüderschaft und ihre historische Bedeutung. Das Foto entstand bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+checked:
+  at: 2026-12-18

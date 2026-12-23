@@ -1,0 +1,14 @@
+id: 01m8rsevqd46fpcz9jj8ac63x5
+type: object:image
+title: "2"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 2.jpg
+    path: files/8c/c7/8cc7e712d40e59c118d9a0ab49b2b4487393daf44da762339887e392e4f9fe3c/original.jpg
+    sha256: 8cc7e712d40e59c118d9a0ab49b2b4487393daf44da762339887e392e4f9fe3c
+    mime: image/jpeg
+    bytes: 607765
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2.jpg

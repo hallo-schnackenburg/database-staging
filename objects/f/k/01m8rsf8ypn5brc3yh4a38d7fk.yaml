@@ -1,0 +1,16 @@
+id: 01m8rsf8ypn5brc3yh4a38d7fk
+type: object:image
+title: Fitnesspark Schaefer 10
+alt: Einweihungsfeier des Fitnessparks 2024
+caption: Einweihungsfeier des Fitnessparks 2024
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark_Schaefer-10.jpg
+    path: files/fd/b7/fdb762a568a26970b02f9d5f63742d74c42999a8e4b7cb90505a69e757a81566/original.jpg
+    sha256: fdb762a568a26970b02f9d5f63742d74c42999a8e4b7cb90505a69e757a81566
+    mime: image/jpeg
+    bytes: 602264
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark_Schaefer-10.jpg

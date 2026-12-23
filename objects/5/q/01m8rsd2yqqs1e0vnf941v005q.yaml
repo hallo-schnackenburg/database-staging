@@ -1,0 +1,14 @@
+id: 01m8rsd2yqqs1e0vnf941v005q
+type: object:image
+title: Circles
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: circles.png
+    path: files/e4/c1/e4c1e816f34f5100784d20291db16429610477b37481cc31b616f4cf123d282e/original.png
+    sha256: e4c1e816f34f5100784d20291db16429610477b37481cc31b616f4cf123d282e
+    mime: image/png
+    bytes: 93153
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/circles.png

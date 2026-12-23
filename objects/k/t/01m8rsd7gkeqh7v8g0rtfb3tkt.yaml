@@ -1,0 +1,16 @@
+id: 01m8rsd7gkeqh7v8g0rtfb3tkt
+type: object:image
+title: Hafen 004 Priess
+alt: Freizeithafen mit Anlegesteg des Vereins Schnackenburger Bootsfreunde e.V.
+caption: Freizeithafen mit Anlegesteg des Vereins Schnackenburger Bootsfreunde e.V.
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen_004_Priess.jpg
+    path: files/c2/db/c2db045c841363293344a33efd7eefdc3318c0d220e5fabaccf49f53ad41fc34/original.jpg
+    sha256: c2db045c841363293344a33efd7eefdc3318c0d220e5fabaccf49f53ad41fc34
+    mime: image/jpeg
+    bytes: 620211
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen_004_Priess.jpg

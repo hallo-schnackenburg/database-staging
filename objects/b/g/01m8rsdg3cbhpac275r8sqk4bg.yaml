@@ -1,0 +1,14 @@
+id: 01m8rsdg3cbhpac275r8sqk4bg
+type: object:image
+title: Auenlandschaft 10
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Auenlandschaft-10.jpg
+    path: files/6d/98/6d9835aa0f6d1e27fe7d19ec47c17b65f6bdac12e00e33e6c76ab5acc106980c/original.jpg
+    sha256: 6d9835aa0f6d1e27fe7d19ec47c17b65f6bdac12e00e33e6c76ab5acc106980c
+    mime: image/jpeg
+    bytes: 431526
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Auenlandschaft-10.jpg

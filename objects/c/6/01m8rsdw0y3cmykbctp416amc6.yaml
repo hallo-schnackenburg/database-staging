@@ -1,0 +1,14 @@
+id: 01m8rsdw0y3cmykbctp416amc6
+type: object:image
+title: Eismacher
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Eismacher.jpg
+    path: files/ad/b8/adb8056b4eaf0a88d8929d781070c54926cf07867f77b8c1c7b23a5181b29591/original.jpg
+    sha256: adb8056b4eaf0a88d8929d781070c54926cf07867f77b8c1c7b23a5181b29591
+    mime: image/jpeg
+    bytes: 99877
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Eismacher.jpg

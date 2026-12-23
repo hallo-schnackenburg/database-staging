@@ -1,0 +1,17 @@
+id: 01maa7nvebdge0y95ds7a0bete
+type: place:locality:district
+parent:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd
+name:
+  - value: Schnackenburg
+  - value: Schnackenburg an der Elbe
+    kind: long_name
+description: Stadt im Landkreis Lüchow-Dannenberg und Mitgliedsgemeinde der
+  Samtgemeinde Gartow. Östlichste Gemeinde Niedersachsens und kleinste Gemeinde
+  mit Stadtrecht in Niedersachsen.
+postal_code: "29493"
+tags:
+  - Elbe
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Schnackenburg

@@ -1,0 +1,16 @@
+id: 01m8rsdp7470r680n0qz3dcn0w
+type: object:image
+title: "Holtorfer Kirche 004 Mattner"
+alt: "Grundriss ©Mattner (Quelle: kirchbau.de)"
+caption: "Grundriss ©Mattner (Quelle: kirchbau.de)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Holtorfer-Kirche_004_Mattner.jpg
+    path: files/42/42/4242de45e3b0cb1bf65f2053ada1c3af6c10bc1c1ca58bde817fdff56fcec8c1/original.jpg
+    sha256: 4242de45e3b0cb1bf65f2053ada1c3af6c10bc1c1ca58bde817fdff56fcec8c1
+    mime: image/jpeg
+    bytes: 168675
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorfer-Kirche_004_Mattner.jpg

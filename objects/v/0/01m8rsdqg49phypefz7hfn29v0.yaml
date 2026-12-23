@@ -1,0 +1,16 @@
+id: 01m8rsdqg49phypefz7hfn29v0
+type: object:image
+title: St. Nicolai Kirche 001 Fischer
+alt: St.-Nicolai-Kirche ©Christian Fischer
+caption: St.-Nicolai-Kirche ©Christian Fischer
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: St.-Nicolai-Kirche_001_Fischer.jpg
+    path: files/04/3a/043a960464479a08e74370371db02cc945c0496cd6bdb8bb593ecac527c15726/original.jpg
+    sha256: 043a960464479a08e74370371db02cc945c0496cd6bdb8bb593ecac527c15726
+    mime: image/jpeg
+    bytes: 387696
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/St.-Nicolai-Kirche_001_Fischer.jpg

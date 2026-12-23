@@ -1,0 +1,14 @@
+id: 01m8rsd731zbd6j2q5gkm2vgnp
+type: object:image
+title: Schnackenburg Fruehstueckt 003
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schnackenburg-fruehstueckt_003.jpg
+    path: files/0b/f7/0bf775ccd03fb037d95c0079659e387d6ba141745bb22a9571bc484b54cb6c1e/original.jpg
+    sha256: 0bf775ccd03fb037d95c0079659e387d6ba141745bb22a9571bc484b54cb6c1e
+    mime: image/jpeg
+    bytes: 462910
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Schnackenburg-fruehstueckt_003.jpg

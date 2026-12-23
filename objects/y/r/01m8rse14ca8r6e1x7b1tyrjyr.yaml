@@ -1,0 +1,16 @@
+id: 01m8rse14ca8r6e1x7b1tyrjyr
+type: object:image
+title: Nemitzer Heide 002 Priess 2
+alt: Ausgeschilderte Wanderwege
+caption: Ausgeschilderte Wanderwege
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Nemitzer-Heide_002_Priess-2.jpg
+    path: files/fd/56/fd5608d214774e5dee697a46429dff16d1185cbf7eb7733961dcf5a36905cefa/original.jpg
+    sha256: fd5608d214774e5dee697a46429dff16d1185cbf7eb7733961dcf5a36905cefa
+    mime: image/jpeg
+    bytes: 610231
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Nemitzer-Heide_002_Priess-2.jpg

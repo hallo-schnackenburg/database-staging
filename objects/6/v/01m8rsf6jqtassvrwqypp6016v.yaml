@@ -1,0 +1,16 @@
+id: 01m8rsf6jqtassvrwqypp6016v
+type: object:image
+title: Gilde 1900
+alt: Schützengilde Schnackenburg im Jahr 1900
+caption: Schützengilde Schnackenburg im Jahr 1900
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gilde-1900.jpg
+    path: files/5f/5e/5f5ec548c8ab061f9b34d97365d542d23f77dc696f18ed8c82c98977f01536d4/original.jpg
+    sha256: 5f5ec548c8ab061f9b34d97365d542d23f77dc696f18ed8c82c98977f01536d4
+    mime: image/jpeg
+    bytes: 404304
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gilde-1900.jpg

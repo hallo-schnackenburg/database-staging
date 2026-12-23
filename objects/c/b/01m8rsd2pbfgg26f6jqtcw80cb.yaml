@@ -1,0 +1,16 @@
+id: 01m8rsd2pbfgg26f6jqtcw80cb
+type: object:image
+title: Adventsblasen 002 Priess
+alt: Schmalzstullen
+caption: Schmalzstullen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Adventsblasen_002_Priess.jpg
+    path: files/32/5f/325f756c3eb61aa37b0f6ff9beacc0e01bef5ffceb30d0f9a38f1d3cfd2d57b6/original.jpg
+    sha256: 325f756c3eb61aa37b0f6ff9beacc0e01bef5ffceb30d0f9a38f1d3cfd2d57b6
+    mime: image/jpeg
+    bytes: 475461
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg

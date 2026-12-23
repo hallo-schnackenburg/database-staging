@@ -1,0 +1,14 @@
+id: 01m8rsdv2ke0rc865vt55ctk1h
+type: object:image
+title: Snackautomat
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Snackautomat.jpg
+    path: files/21/82/21828a50d45a24a80e1015d04e53d614e08bb7811ff10c59c48ded6cf5bd5b43/original.jpg
+    sha256: 21828a50d45a24a80e1015d04e53d614e08bb7811ff10c59c48ded6cf5bd5b43
+    mime: image/jpeg
+    bytes: 596513
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Snackautomat.jpg

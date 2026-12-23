@@ -1,0 +1,16 @@
+id: 01m8rsexpk1x555cdfpjhefe6a
+type: object:image
+title: 20250306 194949
+alt: Der Vorstand
+caption: Der Vorstand
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20250306_194949.jpg
+    path: files/bc/f7/bcf722742f29d0d277db684078d9d62b6db7542e40543e1313de1f14968d28c0/original.jpg
+    sha256: bcf722742f29d0d277db684078d9d62b6db7542e40543e1313de1f14968d28c0
+    mime: image/jpeg
+    bytes: 2084885
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20250306_194949.jpg

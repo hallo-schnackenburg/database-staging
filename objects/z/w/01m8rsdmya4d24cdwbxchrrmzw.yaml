@@ -1,0 +1,16 @@
+id: 01m8rsdmya4d24cdwbxchrrmzw
+type: object:image
+title: "Gummern 003"
+alt: "Ehemalige Bockwindmühle 1928 (Quelle: Wendland-Archiv)"
+caption: "Ehemalige Bockwindmühle 1928 (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gummern_003.jpeg
+    path: files/4e/ee/4eee587587bb8a99c5888d6abbd15c5c5c0d6c3825c29135e300415b7e49bd54/original.jpg
+    sha256: 4eee587587bb8a99c5888d6abbd15c5c5c0d6c3825c29135e300415b7e49bd54
+    mime: image/jpeg
+    bytes: 1334010
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gummern_003.jpeg

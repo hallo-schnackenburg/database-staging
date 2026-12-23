@@ -1,0 +1,16 @@
+id: 01m8rsf0py0hwzevewmyeeaqjw
+type: object:image
+title: MGV 004 Priess
+alt: Auftritt beim 100-jährigen Jubiläum des DRK Ortsvereins Schnackenburg 2024
+caption: Auftritt beim 100-jährigen Jubiläum des DRK Ortsvereins Schnackenburg 2024
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: MGV_004_Priess.jpg
+    path: files/ff/f6/fff674b5834d56059e7d5931d7f02906a772b00319cb4c366e1cdd9bdee30404/original.jpg
+    sha256: fff674b5834d56059e7d5931d7f02906a772b00319cb4c366e1cdd9bdee30404
+    mime: image/jpeg
+    bytes: 782428
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MGV_004_Priess.jpg

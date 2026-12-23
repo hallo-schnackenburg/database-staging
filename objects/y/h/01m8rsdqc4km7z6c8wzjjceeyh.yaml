@@ -1,0 +1,16 @@
+id: 01m8rsdqc4km7z6c8wzjjceeyh
+type: object:image
+title: Drohne 05
+alt: Altstadt von Schnackenburg mit St.-Nicolai-Kirche
+caption: Altstadt von Schnackenburg mit St.-Nicolai-Kirche
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Drohne_05.jpg
+    path: files/3d/dd/3ddd3df879bbc5ddb7a413974d69d0882e032458a610d0c10c27d4e115e3bac2/original.jpg
+    sha256: 3ddd3df879bbc5ddb7a413974d69d0882e032458a610d0c10c27d4e115e3bac2
+    mime: image/jpeg
+    bytes: 257570
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/03/Drohne_05.jpg

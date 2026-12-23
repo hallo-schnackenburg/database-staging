@@ -1,0 +1,15 @@
+id: 01m9b0x7q8e2th72dm8ntsfamc
+type: event
+name:
+  - value: Stadtfrühstück
+recurring: true
+organizer:
+  - value: 01m9ayvbex4pfnpnvrcbyhmjej
+tags:
+  - Stadtfrühstück
+description: Wiederkehrende Veranstaltung der Stadt Schnackenburg an der Elbe,
+  jeweils am letzten Samstag im August um 11 Uhr.
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=8;BYDAY=-1SA
+  start: 2025-06-30T11:00
+parent: 01m9b2qc69t38vv68b1w2ptrny

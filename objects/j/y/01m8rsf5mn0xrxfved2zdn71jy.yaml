@@ -1,0 +1,16 @@
+id: 01m8rsf5mn0xrxfved2zdn71jy
+type: object:image
+title: Raddampfer Schnackenburg 1900
+alt: Raddampfer "Schnackenburg" der Reederei Heuer um 1900 ©Schifferbrüderschaft Schnackenburg
+caption: Raddampfer "Schnackenburg" der Reederei Heuer um 1900 ©Schifferbrüderschaft Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Raddampfer-Schnackenburg_1900.jpg
+    path: files/99/2d/992dfe2d130740ccc1341d9277b06019f910d78465d689bd92319d96be2207f6/original.jpg
+    sha256: 992dfe2d130740ccc1341d9277b06019f910d78465d689bd92319d96be2207f6
+    mime: image/jpeg
+    bytes: 264860
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/03/Raddampfer-Schnackenburg_1900.jpg

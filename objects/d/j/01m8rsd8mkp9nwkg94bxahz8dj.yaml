@@ -1,0 +1,16 @@
+id: 01m8rsd8mkp9nwkg94bxahz8dj
+type: object:image
+title: "Burg 003 3"
+alt: "Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)"
+caption: "Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Burg_003-3.jpg
+    path: files/54/a1/54a119e46bcbbeba015d2785049a9b87da926ba8b35cfff2b01f306153252145/original.jpg
+    sha256: 54a119e46bcbbeba015d2785049a9b87da926ba8b35cfff2b01f306153252145
+    mime: image/jpeg
+    bytes: 99943
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003-3.jpg

@@ -1,0 +1,14 @@
+id: 01m8rsejew8479x6mk141tf4n4
+type: object:image
+title: DRK 001 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: DRK_001-1.jpg
+    path: files/37/6c/376c51d56b604e046327df3c7ec07604286b6d53158b526398eda94f232b2523/original.jpg
+    sha256: 376c51d56b604e046327df3c7ec07604286b6d53158b526398eda94f232b2523
+    mime: image/jpeg
+    bytes: 21046
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/DRK_001-1.jpg

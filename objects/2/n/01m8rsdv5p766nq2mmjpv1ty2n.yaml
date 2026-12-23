@@ -1,0 +1,14 @@
+id: 01m8rsdv5p766nq2mmjpv1ty2n
+type: object:image
+title: Genuss Werkstatt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Genuss-Werkstatt.jpg
+    path: files/c1/d7/c1d7960cb15afbc156ff997f1677fab0b925220c0dbd3ba32941d59c666567d0/original.jpg
+    sha256: c1d7960cb15afbc156ff997f1677fab0b925220c0dbd3ba32941d59c666567d0
+    mime: image/jpeg
+    bytes: 270405
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/02/Genuss-Werkstatt.jpg

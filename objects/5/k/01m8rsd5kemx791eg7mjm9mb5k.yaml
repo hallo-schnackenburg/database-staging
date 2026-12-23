@@ -1,0 +1,16 @@
+id: 01m8rsd5kemx791eg7mjm9mb5k
+type: object:image
+title: Historie 003
+alt: Erste Holzbrücke über den Aland
+caption: Erste Holzbrücke über den Aland
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Historie_003.jpg
+    path: files/ac/5a/ac5a7b15f916e975237595d9de465dd998ddb2c4de7f2d0e49e04899f23140bd/original.jpg
+    sha256: ac5a7b15f916e975237595d9de465dd998ddb2c4de7f2d0e49e04899f23140bd
+    mime: image/jpeg
+    bytes: 598124
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Historie_003.jpg

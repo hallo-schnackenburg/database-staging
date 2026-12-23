@@ -1,0 +1,14 @@
+id: 01m8rsdwfvjfs64zbancw2wr62
+type: object:image
+title: Cafe Diele
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Cafe-Diele.png
+    path: files/65/7c/657c90511f5421f8200ff04c15a854a61431f37d5facbd6899f741d3d5cda23d/original.png
+    sha256: 657c90511f5421f8200ff04c15a854a61431f37d5facbd6899f741d3d5cda23d
+    mime: image/png
+    bytes: 232438
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Cafe-Diele.png

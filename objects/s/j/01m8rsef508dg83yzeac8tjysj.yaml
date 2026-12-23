@@ -1,0 +1,16 @@
+id: 01m8rsef508dg83yzeac8tjysj
+type: object:image
+title: Wanzer 001 Buck 1
+alt: Wanzers Backsteinkirche aus dem 14. Jahrhundert ©Windmühlen- und Heimatverein "Garbe" e.V.
+caption: Wanzers Backsteinkirche aus dem 14. Jahrhundert ©Windmühlen- und Heimatverein "Garbe" e.V.
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wanzer_001_Buck-1.jpg
+    path: files/54/d3/54d338d73854215b043ed29f7b540e2643f7f72e60626562901721fc4aa30b80/original.jpg
+    sha256: 54d338d73854215b043ed29f7b540e2643f7f72e60626562901721fc4aa30b80
+    mime: image/jpeg
+    bytes: 178864
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wanzer_001_Buck-1.jpg

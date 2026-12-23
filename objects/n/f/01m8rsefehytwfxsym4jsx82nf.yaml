@@ -1,0 +1,16 @@
+id: 01m8rsefehytwfxsym4jsx82nf
+type: object:image
+title: Wanzer 002 Buck
+alt: Frisch gebackenes Brot aus dem Backhaus ©Windmühlen- und Heimatverein "Garbe" e.V.
+caption: Frisch gebackenes Brot aus dem Backhaus ©Windmühlen- und Heimatverein "Garbe" e.V.
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wanzer_002_Buck.jpg
+    path: files/a5/e7/a5e78e6b767195fbd0fc6762f8604e5ff4e2693c25c6532c04b65b1fb710ecb5/original.jpg
+    sha256: a5e78e6b767195fbd0fc6762f8604e5ff4e2693c25c6532c04b65b1fb710ecb5
+    mime: image/jpeg
+    bytes: 135013
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wanzer_002_Buck.jpg

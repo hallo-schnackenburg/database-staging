@@ -1,0 +1,14 @@
+id: 01m8rsd50cxe6bh19svpnan34x
+type: object:image
+title: Bildschirmfoto 2025 01 28 Um 12.51.34
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bildschirmfoto-2025-01-28-um-12.51.34.png
+    path: files/5d/4c/5d4c01c91ac0a270d63e6bd0313fe0c58d89041a6f04ab526e3809e7fefe2102/original.png
+    sha256: 5d4c01c91ac0a270d63e6bd0313fe0c58d89041a6f04ab526e3809e7fefe2102
+    mime: image/png
+    bytes: 1702997
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-28-um-12.51.34.png

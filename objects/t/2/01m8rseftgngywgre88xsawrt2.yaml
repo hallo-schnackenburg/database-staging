@@ -1,0 +1,16 @@
+id: 01m8rseftgngywgre88xsawrt2
+type: object:image
+title: Virtueller Stadtrundgang 01
+alt: KI-generiert
+caption: KI-generiert
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Virtueller-Stadtrundgang_01.jpg
+    path: files/04/f9/04f934c6fb0ea864101ed83f2ebf0e6a1bbac7dcdfc80fd3309503489a00ef69/original.jpg
+    sha256: 04f934c6fb0ea864101ed83f2ebf0e6a1bbac7dcdfc80fd3309503489a00ef69
+    mime: image/jpeg
+    bytes: 604669
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_01.jpg

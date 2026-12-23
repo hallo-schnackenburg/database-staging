@@ -1,0 +1,53 @@
+id: 01m9tqch4hbdjxm6kcex7q96g6
+type: object:image:photo
+title: Verschneite Uferlandschaft mit Wasserfläche
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105133425_0059_D.JPG
+    path: files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/original.jpg
+    sha256: c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a
+    mime: image/jpeg
+    bytes: 10424320
+    captured_at: 2026-01-05T13:34:25+01:00
+    exif:
+      gps:
+        lat: 53.03913
+        lon: 11.563
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: 0
+      yaw: -29.2
+      height: 2.1
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/preview-400.24dd957c8499.jpg
+        sha256: 24dd957c8499c4878a6fb0ed4a0a71bc5ab30abbd95a2ae4eafe894d25f95516
+        mime: image/jpeg
+        bytes: 33742
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/web-2000.14565f6c4f04.jpg
+        sha256: 14565f6c4f04e60efd4cca7d47af9a371b8dee7dbf05e3f348da096db06f72f6
+        mime: image/jpeg
+        bytes: 576764
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Das Foto zeigt eine verschneite Landschaft mit einer breiten Wasserfläche und Baumgruppen am gegenüberliegenden Ufer. Im Schnee im Vordergrund sind Spuren zu sehen. Die Aufnahme stammt von einer Drohne (DJI) und entstand am 5. Januar 2026.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Schneebedeckte Fläche am Wasser unter weiten Wolken."
+alt: Eine weite, schneebedeckte Fläche mit Spuren im Schnee reicht bis zu einer Wasserfläche. Am anderen Ufer stehen Bäume, darüber ein blauer Himmel mit Wolken.
+tags:
+  - Natur
+checked:
+  at: 2026-12-20

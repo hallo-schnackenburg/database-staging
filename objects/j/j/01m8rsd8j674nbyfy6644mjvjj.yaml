@@ -1,0 +1,16 @@
+id: 01m8rsd8j674nbyfy6644mjvjj
+type: object:image
+title: Burg 003
+alt: Wappen des Rittergeschlechts von Schnackenburg
+caption: Wappen des Rittergeschlechts von Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Burg_003.jpg
+    path: files/2e/15/2e158f608e3da9fa1e4f062c92ee443a23770dad535d3dec3bdb34a186cc85d2/original.jpg
+    sha256: 2e158f608e3da9fa1e4f062c92ee443a23770dad535d3dec3bdb34a186cc85d2
+    mime: image/jpeg
+    bytes: 71277
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003.jpg

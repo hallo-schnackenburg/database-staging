@@ -1,0 +1,14 @@
+id: 01m8rsdxv0dkmn9jyfwfpbp42b
+type: object:image
+title: Strassenverkaeufe
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Strassenverkaeufe.jpg
+    path: files/56/79/56797eca06a16ef172cbbdedfb798dd3115a3f0e5d795c8d126883626aef2449/original.jpg
+    sha256: 56797eca06a16ef172cbbdedfb798dd3115a3f0e5d795c8d126883626aef2449
+    mime: image/jpeg
+    bytes: 611574
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Strassenverkaeufe.jpg

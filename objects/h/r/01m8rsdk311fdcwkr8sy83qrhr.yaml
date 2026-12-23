@@ -1,0 +1,16 @@
+id: 01m8rsdk311fdcwkr8sy83qrhr
+type: object:image
+title: IMG 1800
+alt: Ausbildungsdienst "Retten und Selbstretten" am Turm an der Schwedenschanze
+caption: Ausbildungsdienst "Retten und Selbstretten" am Turm an der Schwedenschanze
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_1800.jpeg
+    path: files/57/4a/574a2fa72c0670f6bbbefbf5706db113b4e041423548033c3bf0040a0978ddbe/original.jpg
+    sha256: 574a2fa72c0670f6bbbefbf5706db113b4e041423548033c3bf0040a0978ddbe
+    mime: image/jpeg
+    bytes: 5825003
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_1800.jpeg

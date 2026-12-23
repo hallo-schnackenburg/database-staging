@@ -1,0 +1,56 @@
+id: 01m9tqchf0bg06bwnn8rrk5hka
+type: object:image:photo
+title: Verschneite Häuser mit Kirche und Elbe
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105142246_0007_D.JPG
+    path: files/b0/92/b09262decb7f4420c2458e30fc76a71577267b03ea77641d393baa6f85e854f6/original.jpg
+    sha256: b09262decb7f4420c2458e30fc76a71577267b03ea77641d393baa6f85e854f6
+    mime: image/jpeg
+    bytes: 12713984
+    captured_at: 2026-01-05T14:22:46+01:00
+    exif:
+      gps:
+        lat: 53.03859
+        lon: 11.5625
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -9.9
+      yaw: 106.5
+      height: 98.9
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/b0/92/b09262decb7f4420c2458e30fc76a71577267b03ea77641d393baa6f85e854f6/preview-400.1d02c0a6b248.jpg
+        sha256: 1d02c0a6b248114aae9bafe1f7a9be44e19cee2b340bb5dd00208259c4f6b4da
+        mime: image/jpeg
+        bytes: 46501
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/b0/92/b09262decb7f4420c2458e30fc76a71577267b03ea77641d393baa6f85e854f6/web-2000.6cbddd82c398.jpg
+        sha256: 6cbddd82c39805808c4047ae07148a706990653b247e7c334304984fc996a125
+        mime: image/jpeg
+        bytes: 768559
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Das Luftbild zeigt Häuser mit schneebedeckten Dächern, in der Mitte eine Kirche mit rotem Turm. Links liegt die Elbe, dahinter erstreckt sich eine weite, verschneite Fläche. Die Aufnahme stammt von einer Drohne (DJI) vom 5. Januar 2026 und gehört zu einer Serie von 13 Bildern.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Blick auf verschneite Dächer, die Kirche und die Elbe."
+alt: Luftbild von dicht stehenden Häusern mit schneebedeckten Dächern und einer Kirche mit rotem Turm. Links verläuft der Fluss, dahinter liegt eine weite, verschneite Landschaft unter grauem Himmel.
+tags:
+  - Elbe
+  - Kirche
+  - Natur
+  - Schnackenburg
+checked:
+  at: 2026-12-20

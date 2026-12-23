@@ -1,0 +1,14 @@
+id: 01m8rse6md6bg2es03th51vbhc
+type: object:image
+title: Screenshot 2025 03 27 070705
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Screenshot-2025-03-27-070705.png
+    path: files/5d/e2/5de285aae7dbdb17e6159f3ca2e6db3b6f2bd3cab7981f5cacbfb87e99032bb2/original.png
+    sha256: 5de285aae7dbdb17e6159f3ca2e6db3b6f2bd3cab7981f5cacbfb87e99032bb2
+    mime: image/png
+    bytes: 856471
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Screenshot-2025-03-27-070705.png

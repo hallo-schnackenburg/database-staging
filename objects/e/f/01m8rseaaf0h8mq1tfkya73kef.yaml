@@ -1,0 +1,16 @@
+id: 01m8rseaaf0h8mq1tfkya73kef
+type: object:image
+title: Schubertiaden 002 Lee
+alt: Duo Zenziper ©Mafalda Lee
+caption: Duo Zenziper ©Mafalda Lee
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schubertiaden_002_Lee.jpg
+    path: files/70/02/7002606842f82e3d2be10dc42cf82ee2f311cc4ed4bc643c4fd507fc2acc1b85/original.jpg
+    sha256: 7002606842f82e3d2be10dc42cf82ee2f311cc4ed4bc643c4fd507fc2acc1b85
+    mime: image/jpeg
+    bytes: 3236224
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schubertiaden_002_Lee.jpg

@@ -1,0 +1,51 @@
+id: 01m9e2qxepf2mbkr13k0es232d
+type: object:image:photo
+title: Auftritt des Gemischten Chors
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0775.jpeg
+    path: files/c9/7c/c97c5b4145c2d77854c15a0e1d0605663eede3385c7acadb93052088a98c889a/original.jpeg
+    sha256: c97c5b4145c2d77854c15a0e1d0605663eede3385c7acadb93052088a98c889a
+    mime: image/jpeg
+    bytes: 3006625
+    captured_at: 2026-12-05T15:23:18+01:00
+    exif:
+      gps:
+        lat: 53.03909
+        lon: 11.55619
+      camera: Apple iPhone 13 Pro Max
+    width: 4032
+    height: 3024
+    variants:
+      - kind: preview
+        path: files/c9/7c/c97c5b4145c2d77854c15a0e1d0605663eede3385c7acadb93052088a98c889a/preview-400.987a157814f5.jpg
+        sha256: 987a157814f5baa1d5745080b89b73b7fc5a34505864b0c5e4929865e2d3a978
+        mime: image/jpeg
+        bytes: 64935
+        width: 400
+        height: 300
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/c9/7c/c97c5b4145c2d77854c15a0e1d0605663eede3385c7acadb93052088a98c889a/web-2000.8249113126d7.jpg
+        sha256: 8249113126d7fce9f0ecf05f43abfdfe16defc6f40fce9fa51e3ac685dc0d181
+        mime: image/jpeg
+        bytes: 924751
+        width: 2000
+        height: 1500
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Der Gemischte Chor singt bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Eine Gruppe steht im Halbkreis und singt mit Notenmappen in den Händen. Rechts steht eine Person vor der Gruppe, an der Wand hängen Fotowände.
+tags:
+  - Chor
+  - Vereine
+  - Veranstaltungen
+  - Schnackenburg
+checked:
+  at: 2026-12-18

@@ -1,0 +1,16 @@
+id: 01m8rsdcv9aqezmxrj2k3x0w3e
+type: object:image
+title: Aussichtsturm 1 Web
+alt: Aussichtsturm am Hafen
+caption: Aussichtsturm am Hafen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Aussichtsturm-1-web.jpg
+    path: files/cd/41/cd41e80b975764157ee6844b8cc2f0ba57794b8fd492492e1896404190888856/original.jpg
+    sha256: cd41e80b975764157ee6844b8cc2f0ba57794b8fd492492e1896404190888856
+    mime: image/jpeg
+    bytes: 108178
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg

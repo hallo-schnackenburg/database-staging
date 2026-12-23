@@ -1,0 +1,14 @@
+id: 01m8rsetgpj0epk6eh8ycx3mfq
+type: object:image
+title: Verein Logo
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: verein-logo.png
+    path: files/3c/3f/3c3f41b79da325d9f9731497933da0b2ca1a2ea32efd183c93567444eccd409f/original.png
+    sha256: 3c3f41b79da325d9f9731497933da0b2ca1a2ea32efd183c93567444eccd409f
+    mime: image/png
+    bytes: 148145
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/verein-logo.png

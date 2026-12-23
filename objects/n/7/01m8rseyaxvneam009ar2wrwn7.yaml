@@ -1,0 +1,14 @@
+id: 01m8rseyaxvneam009ar2wrwn7
+type: object:image
+title: Hallo Schnackenburg 002
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hallo-Schnackenburg_002.jpg
+    path: files/59/d8/59d8f6b478bd148322b4bc94944c4e0bb2d57660371e840151145b48afe225b7/original.jpg
+    sha256: 59d8f6b478bd148322b4bc94944c4e0bb2d57660371e840151145b48afe225b7
+    mime: image/jpeg
+    bytes: 70005
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hallo-Schnackenburg_002.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsddd137djw6hxrffzcr5z
+type: object:image
+title: Schnackenburg Therme Spruehfunke MG 0190
+alt: Familientherme Gartow Eingang
+caption: Familientherme Gartow Eingang
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-therme-spruehfunke_MG_0190.jpg
+    path: files/cc/b8/ccb8373c9b099ad87cdf12f5115fb6b097b70c83bfdc669040b898d359f42eb5/original.jpg
+    sha256: ccb8373c9b099ad87cdf12f5115fb6b097b70c83bfdc669040b898d359f42eb5
+    mime: image/jpeg
+    bytes: 138669
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-therme-spruehfunke_MG_0190.jpg

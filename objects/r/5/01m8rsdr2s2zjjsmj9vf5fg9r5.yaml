@@ -1,0 +1,16 @@
+id: 01m8rsdr2s2zjjsmj9vf5fg9r5
+type: object:image
+title: St. Nicolai Kirche 004 Priess
+alt: Der Taufengel - eine bemerkenswerte Sehenswürdigkeit
+caption: Der Taufengel - eine bemerkenswerte Sehenswürdigkeit
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: St.-Nicolai-Kirche_004_Priess.jpg
+    path: files/e9/4b/e94b8a863b8a50849b594f10e3b77e5c12d0bbb701aea5fcdf870aedb515aaaf/original.jpg
+    sha256: e94b8a863b8a50849b594f10e3b77e5c12d0bbb701aea5fcdf870aedb515aaaf
+    mime: image/jpeg
+    bytes: 611956
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/St.-Nicolai-Kirche_004_Priess.jpg

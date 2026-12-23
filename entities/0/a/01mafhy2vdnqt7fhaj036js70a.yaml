@@ -1,0 +1,18 @@
+id: 01mafhy2vdnqt7fhaj036js70a
+type: place:building
+parent:
+  - value: 01macwj2djcvqcxdn9cg3f8qvr
+name:
+  - value: St.-Nicolai-Kirche
+use:
+  - value: church
+location:
+  lat: 53.03732
+  lon: 11.56547
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/St.-Nicolai-Kirche_(Schnackenburg)
+description: Kirche St. Nicolai in der Kirchstraße der Stadt Schnackenburg.
+tags:
+  - Kirche
+address: Kirchstraße 10, 29493 Schnackenburg

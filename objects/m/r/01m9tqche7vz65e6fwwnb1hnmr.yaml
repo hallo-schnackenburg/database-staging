@@ -1,0 +1,54 @@
+id: 01m9tqche7vz65e6fwwnb1hnmr
+type: object:image:photo
+title: Elbe im Schnee von oben
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105142232_0006_D.JPG
+    path: files/14/ef/14ef0103ff637db0a8a8f6b6301872725b4a8a6939285016dcd3d80de12ae804/original.jpg
+    sha256: 14ef0103ff637db0a8a8f6b6301872725b4a8a6939285016dcd3d80de12ae804
+    mime: image/jpeg
+    bytes: 12820480
+    captured_at: 2026-01-05T14:22:32+01:00
+    exif:
+      gps:
+        lat: 53.03859
+        lon: 11.5625
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -16
+      yaw: 63.2
+      height: 98.9
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/14/ef/14ef0103ff637db0a8a8f6b6301872725b4a8a6939285016dcd3d80de12ae804/preview-400.f85ff10b5fae.jpg
+        sha256: f85ff10b5faef08f95d17c840ac5cc40ad1f075818220a2622e3c95678a1c0f2
+        mime: image/jpeg
+        bytes: 43829
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/14/ef/14ef0103ff637db0a8a8f6b6301872725b4a8a6939285016dcd3d80de12ae804/web-2000.9962aa3fe82e.jpg
+        sha256: 9962aa3fe82e8e9bb45e118ab5b95c4e05c9c7ed113d0a606c3da0ebd8199a5d
+        mime: image/jpeg
+        bytes: 752081
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Luftaufnahme zeigt die Elbe im Winter. Das Ufer und die Felder sind verschneit, rechts liegen Häuser mit weißen Dächern. Die Aufnahme stammt von einer Drohne (DJI) vom 5. Januar 2026 und gehört zu einer Serie von 13 Bildern.
+caption: Blick aus der Luft auf die verschneite Elbe und ihre Uferlandschaft, Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftbild eines breiten, dunklen Flusses, umgeben von schneebedeckten Wiesen und Feldern. Rechts im Bild liegen Häuser mit schneebedeckten Dächern.
+tags:
+  - Elbe
+  - Natur
+checked:
+  at: 2026-12-20

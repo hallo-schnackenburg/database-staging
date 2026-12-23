@@ -1,0 +1,14 @@
+id: 01m8rse8j39qmfg0qmzgtby0vx
+type: object:image
+title: Osterfeuer Schnackenburg 3
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Osterfeuer-Schnackenburg-3.jpg
+    path: files/67/49/67490615559359087b85f7ff666aac75cc030aa2f2d0175f5dd7d6f88f8453ac/original.jpg
+    sha256: 67490615559359087b85f7ff666aac75cc030aa2f2d0175f5dd7d6f88f8453ac
+    mime: image/jpeg
+    bytes: 413021
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Osterfeuer-Schnackenburg-3.jpg

@@ -1,0 +1,14 @@
+id: 01m8rsdr9tkks6jmp2q99kqrq1
+type: object:image
+title: Faehranleger 01
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Faehranleger_01.jpeg
+    path: files/4d/91/4d912368758c6e8a76430effa5a038ac09df3debff96ed32987867f0d22f07f2/original.jpg
+    sha256: 4d912368758c6e8a76430effa5a038ac09df3debff96ed32987867f0d22f07f2
+    mime: image/jpeg
+    bytes: 182215
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Faehranleger_01.jpeg

@@ -1,0 +1,14 @@
+id: 01m8rsdj6e62j76mfzmr43dcqv
+type: object:image
+title: Feuerwehr Emblem
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Feuerwehr-Emblem.jpg
+    path: files/0c/17/0c17447f545e35759ac8925d4033d4b7604046efaa722ff00bb1e3cf90423891/original.jpg
+    sha256: 0c17447f545e35759ac8925d4033d4b7604046efaa722ff00bb1e3cf90423891
+    mime: image/jpeg
+    bytes: 130438
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Feuerwehr-Emblem.jpg

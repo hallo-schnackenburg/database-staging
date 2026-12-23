@@ -1,0 +1,14 @@
+id: 01m8rseh8321cjywnmr0zf4s00
+type: object:image
+title: WhatsApp Bild 2025 04 03 Um 17.43.18
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: WhatsApp-Bild-2025-04-03-um-17.43.18_cdef3623.jpg
+    path: files/26/12/2612a462329f39ca248e031f52594277f724c07396761526e5a3b6e23df895eb/original.jpg
+    sha256: 2612a462329f39ca248e031f52594277f724c07396761526e5a3b6e23df895eb
+    mime: image/jpeg
+    bytes: 96349
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/WhatsApp-Bild-2025-04-03-um-17.43.18_cdef3623.jpg

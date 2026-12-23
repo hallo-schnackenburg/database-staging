@@ -1,0 +1,16 @@
+id: 01m8rsdeg90drpvxe3sv832qmy
+type: object:image
+title: IMG 20211028 112605
+alt: Kanufahrer auf dem Aland © Stephan Prieß
+caption: Kanufahrer auf dem Aland © Stephan Prieß
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_20211028_112605.jpg
+    path: files/f8/2c/f82ce6d28ba5f5bdd6299798e3b9029789adc75e2e8fb1461dc558988304b8e3/original.jpg
+    sha256: f82ce6d28ba5f5bdd6299798e3b9029789adc75e2e8fb1461dc558988304b8e3
+    mime: image/jpeg
+    bytes: 607606
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_20211028_112605.jpg

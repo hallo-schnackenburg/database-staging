@@ -1,0 +1,16 @@
+id: 01m8rse1gmw9me527rzskcg60e
+type: object:image
+title: Nemitzer Heide 003 Priess
+alt: Idyllische Rastplätze
+caption: Idyllische Rastplätze
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Nemitzer-Heide_003_Priess.jpg
+    path: files/46/ed/46edccd57e4481229cab89de8482ad1bbdef2ba4cd37e41227402c8d3eb57166/original.jpg
+    sha256: 46edccd57e4481229cab89de8482ad1bbdef2ba4cd37e41227402c8d3eb57166
+    mime: image/jpeg
+    bytes: 580711
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Nemitzer-Heide_003_Priess.jpg

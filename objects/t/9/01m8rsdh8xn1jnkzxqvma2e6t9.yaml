@@ -1,0 +1,16 @@
+id: 01m8rsdh8xn1jnkzxqvma2e6t9
+type: object:image
+title: Wandern 3
+alt: Weitsicht in den Schnackenburger Elbwiesen
+caption: Weitsicht in den Schnackenburger Elbwiesen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wandern-3.jpg
+    path: files/6d/7a/6d7acc3aa10fa7d92e518605aa622a1db605675a5dfd2288da3270242200373d/original.jpg
+    sha256: 6d7acc3aa10fa7d92e518605aa622a1db605675a5dfd2288da3270242200373d
+    mime: image/jpeg
+    bytes: 494862
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wandern-3.jpg

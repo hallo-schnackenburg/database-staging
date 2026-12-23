@@ -1,0 +1,16 @@
+id: 01m8rsd9614mrx5jtk4bab9366
+type: object:image
+title: "Zoll 002"
+alt: "Zollboote bei Schnackenburg 1950er Jahre (Quelle: Wendland-Archiv)"
+caption: "Zollboote bei Schnackenburg 1950er Jahre (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Zoll_002.jpeg
+    path: files/aa/06/aa069aae9181980ac5de26be7e030720dfa47f6a6febffb912e1bd9d477366ee/original.jpg
+    sha256: aa069aae9181980ac5de26be7e030720dfa47f6a6febffb912e1bd9d477366ee
+    mime: image/jpeg
+    bytes: 356118
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Zoll_002.jpeg

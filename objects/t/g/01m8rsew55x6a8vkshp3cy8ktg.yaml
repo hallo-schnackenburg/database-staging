@@ -1,0 +1,16 @@
+id: 01m8rsew55x6a8vkshp3cy8ktg
+type: object:image
+title: "1"
+alt: Auftritt in den 1980er Jahren
+caption: Auftritt in den 1980er Jahren
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 1.jpg
+    path: files/bd/b9/bdb98a96b8b10966486727cfc79c9f72ee70074ffa1ae86229e21d7bd65872f5/original.jpg
+    sha256: bdb98a96b8b10966486727cfc79c9f72ee70074ffa1ae86229e21d7bd65872f5
+    mime: image/jpeg
+    bytes: 604295
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/1.jpg

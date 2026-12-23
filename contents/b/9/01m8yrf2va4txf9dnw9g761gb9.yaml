@@ -1,0 +1,40 @@
+id: 01m8yrf2va4txf9dnw9g761gb9
+type: content
+title: Angeln
+parent: 01m8yrf2vb3swgc79jj811pbpc
+published_at: 2025-01-13T00:00:00+01:00
+text:
+  body: |
+    ![](object:01m8rsdcbhn4fztwjhcyzg4dpm)
+
+    #### Eines der schönsten Angelreviere Norddeutschlands
+
+    Schnackenburg liegt inmitten des länderübergreifenden UNESCO-Biosphärenreservats Flusslandschaft Elbe und damit in einem der schönsten und fischreichsten Angelreviere Norddeutschlands. Eingebettet in die beeindruckende Landschaft der Elbtalaue ist die Elbe mit ihren Nebenflüssen, Altarmen und Bracks bei Anglern sehr beliebt. In Schnackenburg bieten die beiden Angelgewässer Elbe und Aland ausreichend Möglichkeiten auf z. B. Aal, Hecht, Zander und weitere Raubfischarten zu angeln. Gleichzeitig kann die natürliche Ruhe der umgebenden artenreichen Landschaft genossen werden.
+
+    #### Angeln in einem Schutzgebiet von internationalem Rang
+
+    Von der Landesgrenze zu Sachsen-Anhalt an Elbkilometer 472,6 bis Höhe Holtorf befindet sich das Schnackenburger Angelrevier. Um geeignete Flussabschnitte an Elbe und Aland erreichen zu können, wurden zusätzlich zu den auf öffentlichen Wegen zu erreichenden Parkplätzen gesonderte Einstellplätze durch eine naturschutzrechtliche Befreiung geschaffen. Darüber hinaus ist das Befahren des Biosphärenreservats zu Angelzwecken grundsätzlich nicht gestattet und zwingend zu beachten.
+
+    ![Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)](object:01m8rsdcg6hzdm2mq2p7z8cza2)
+
+    ![Schnackenburger Hafen](object:01m8rsdcmwjhn353ef9mc4s4r6)
+
+    #### Weitere Informationen und Angelkarten
+
+    Weitere Informationen und Hinweise zu dem Angelrevier sind dem Merkblatt „Angelfischerei im Raum Gartow“ der Samtgemeinde Gartow und des Biosphärenreservats Niedersächsische Elbtalaue zu entnehmen. Das Angeln an den Gewässern ist nur mit einem Sportfischerpass erlaubt. Bitte halten sie sich an Gebote und Verbote.
+
+    -   Angelkarten für die Elbe:
+        Linkes Elbufer von Schnackenburg bis Holtorf sowie Aland:
+        AV Schnackenburg, Herr Jessen, Telefon 0171 4420 571
+    -   Linkes Elbufer bis zur Langendorfer Grenze: Fischerei Christian Köthke, Gorleben, Telefon 05882 227
+tags:
+  - Angeln
+  - Natur
+  - Schnackenburg
+objects:
+  - 01m8rsdcbhn4fztwjhcyzg4dpm
+  - 01m8rsdcg6hzdm2mq2p7z8cza2
+  - 01m8rsdcmwjhn353ef9mc4s4r6
+import:
+  from: wordpress
+  id: "1921"

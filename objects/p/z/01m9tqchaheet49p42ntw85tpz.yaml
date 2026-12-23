@@ -1,0 +1,55 @@
+id: 01m9tqchaheet49p42ntw85tpz
+type: object:image:photo
+title: Verschneite Häuser und Felder von oben
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140339_0069_D.JPG
+    path: files/b9/e7/b9e72fe9328cc8da67c6be7bb7fb1505de487cf2d092faddea5d06a3d13dde68/original.jpg
+    sha256: b9e72fe9328cc8da67c6be7bb7fb1505de487cf2d092faddea5d06a3d13dde68
+    mime: image/jpeg
+    bytes: 13053952
+    captured_at: 2026-01-05T14:03:39+01:00
+    exif:
+      gps:
+        lat: 53.03875
+        lon: 11.56301
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -10.1
+      yaw: -106.9
+      height: 98.6
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/b9/e7/b9e72fe9328cc8da67c6be7bb7fb1505de487cf2d092faddea5d06a3d13dde68/preview-400.f6b543578100.jpg
+        sha256: f6b543578100877fbd49c1e8517c8602d52706e0c603b8e1142672df18282fed
+        mime: image/jpeg
+        bytes: 44333
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/b9/e7/b9e72fe9328cc8da67c6be7bb7fb1505de487cf2d092faddea5d06a3d13dde68/web-2000.31cd90ed0dad.jpg
+        sha256: 31cd90ed0dad9305c7c27922be7a95ff8691c6e4b1d4c28d93d764881f2232f1
+        mime: image/jpeg
+        bytes: 761549
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Drohnenaufnahme zeigt eine Ansammlung von Häusern und Bäumen, die von schneebedeckten Feldern umgeben ist. Rechts im Bild liegt ein dunkler Waldstreifen, am Horizont ist der Himmel leicht bewölkt. Das Foto entstand am 5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie von 13 Luftaufnahmen.
+caption: Luftaufnahme einer verschneiten Ortschaft mit Feldern und Wald, aufgenommen am 5. Januar 2026 mit einer Drohne.
+alt: Blick aus der Luft auf viele Häuser zwischen Bäumen, umgeben von schneebedeckten Feldern und einem Waldstück unter leicht bewölktem Himmel.
+tags:
+  - Natur
+  - Leben im Grünen
+  - Winter
+checked:
+  at: 2026-12-20

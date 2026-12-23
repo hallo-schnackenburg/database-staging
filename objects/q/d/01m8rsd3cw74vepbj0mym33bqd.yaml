@@ -1,0 +1,16 @@
+id: 01m8rsd3cw74vepbj0mym33bqd
+type: object:image
+title: Einheitsfeier 001
+alt: Einheitsfeuer am Elbufer in Lütkenwisch 2026
+caption: Einheitsfeuer am Elbufer in Lütkenwisch 2026
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Einheitsfeier_001.jpg
+    path: files/9b/99/9b99297f4e2a201ea3e704032ac6e70311edee41edeff94ecc74bd81030e02af/original.jpg
+    sha256: 9b99297f4e2a201ea3e704032ac6e70311edee41edeff94ecc74bd81030e02af
+    mime: image/jpeg
+    bytes: 667214
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_001.jpg

@@ -1,0 +1,14 @@
+id: 01m8rsdzbej0vxn79vphkabvt5
+type: object:image
+title: Gartow 003
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartow_003.png
+    path: files/0a/f8/0af80603500487c2c1e3fe6d5c512489a4af261fe2b3f409cd82aa9d4129e7ed/original.png
+    sha256: 0af80603500487c2c1e3fe6d5c512489a4af261fe2b3f409cd82aa9d4129e7ed
+    mime: image/png
+    bytes: 14521
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_003.png

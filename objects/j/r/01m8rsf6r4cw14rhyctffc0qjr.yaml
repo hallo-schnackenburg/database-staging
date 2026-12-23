@@ -1,0 +1,16 @@
+id: 01m8rsf6r4cw14rhyctffc0qjr
+type: object:image
+title: Schuetzenfest 4start Cta Vereine
+alt: Ummarsch des Festumzuges am Schützenfest
+caption: Ummarsch des Festumzuges am Schützenfest
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schuetzenfest-4start-cta-vereine.jpg
+    path: files/e8/80/e880ac55d9678d1586655c11b6874e32c1e2a54fa7aa0e29654c07fea8dd6374/original.jpg
+    sha256: e880ac55d9678d1586655c11b6874e32c1e2a54fa7aa0e29654c07fea8dd6374
+    mime: image/jpeg
+    bytes: 162604
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schuetzenfest-4start-cta-vereine.jpg

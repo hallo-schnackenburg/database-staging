@@ -1,0 +1,14 @@
+id: 01m8rsf55ms3pp5dws8wqxpzmv
+type: object:image
+title: IMG 5282 Kopie 2
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_5282-Kopie-2.jpeg
+    path: files/1e/d9/1ed987559c084745e57ab796d6ff35cc0b2ea2bc23e309b3a5955a6e8dcdf5c0/original.jpg
+    sha256: 1ed987559c084745e57ab796d6ff35cc0b2ea2bc23e309b3a5955a6e8dcdf5c0
+    mime: image/jpeg
+    bytes: 1774856
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_5282-Kopie-2.jpeg

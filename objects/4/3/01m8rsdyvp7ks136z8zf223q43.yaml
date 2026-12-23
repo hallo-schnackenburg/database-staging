@@ -1,0 +1,16 @@
+id: 01m8rsdyvp7ks136z8zf223q43
+type: object:image
+title: Gartow 001 Priess
+alt: Hauptstraße von Gartow mit vielen Läden
+caption: Hauptstraße von Gartow mit vielen Läden
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartow_001_Priess.jpg
+    path: files/25/96/2596dd3d877f0ffa4b6ccfb40e581c88126b02a26a59bd52cfeb3cc021ec4465/original.jpg
+    sha256: 2596dd3d877f0ffa4b6ccfb40e581c88126b02a26a59bd52cfeb3cc021ec4465
+    mime: image/jpeg
+    bytes: 1251212
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_001_Priess.jpg

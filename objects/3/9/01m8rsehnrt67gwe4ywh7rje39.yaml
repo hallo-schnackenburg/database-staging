@@ -1,0 +1,14 @@
+id: 01m8rsehnrt67gwe4ywh7rje39
+type: object:image
+title: VSB 005 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: VSB_005-1.jpg
+    path: files/9f/8c/9f8ca4485da40eaee73ad414ceb2fc547dc2fff7b282ed3ce2923a809d4cc9bd/original.jpg
+    sha256: 9f8ca4485da40eaee73ad414ceb2fc547dc2fff7b282ed3ce2923a809d4cc9bd
+    mime: image/jpeg
+    bytes: 596343
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/VSB_005-1.jpg

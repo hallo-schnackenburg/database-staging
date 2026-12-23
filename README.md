@@ -1,2 +1,1 @@
-# database-staging
-Daten der Umgebung staging
+# contents-dev

@@ -1,0 +1,16 @@
+id: 01m8rsf7ah2g1nnem5q009b044
+type: object:image
+title: Schuetzenhaus
+alt: Schützenhaus Schnackenburg
+caption: Schützenhaus Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schuetzenhaus.png
+    path: files/cc/eb/cceb4e5157e78ca2eed6ef08dc39904a5bfd6e65443552087215170b80f6738b/original.png
+    sha256: cceb4e5157e78ca2eed6ef08dc39904a5bfd6e65443552087215170b80f6738b
+    mime: image/png
+    bytes: 594980
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schuetzenhaus.png

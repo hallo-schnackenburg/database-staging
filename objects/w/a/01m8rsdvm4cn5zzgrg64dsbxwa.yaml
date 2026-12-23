@@ -1,0 +1,14 @@
+id: 01m8rsdvm4cn5zzgrg64dsbxwa
+type: object:image
+title: Eichenkrug
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Eichenkrug.png
+    path: files/ce/b8/ceb875f70855f3ce58ee27095685853d671f2e86eca65241e52f8114229d0fbf/original.png
+    sha256: ceb875f70855f3ce58ee27095685853d671f2e86eca65241e52f8114229d0fbf
+    mime: image/png
+    bytes: 270266
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/11/Eichenkrug.png

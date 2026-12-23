@@ -1,0 +1,55 @@
+id: 01m9tqch6edy2wx4d7zd6mchbp
+type: object:image:photo
+title: Verschneite Elbe mit Buhnen von oben
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140108_0063_D.JPG
+    path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/original.jpg
+    sha256: 2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e
+    mime: image/jpeg
+    bytes: 9195520
+    captured_at: 2026-01-05T14:01:08+01:00
+    exif:
+      gps:
+        lat: 53.03846
+        lon: 11.56288
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: 0
+      yaw: 64.8
+      height: 98.3
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/preview-400.f2c89ab42e14.jpg
+        sha256: f2c89ab42e1465328c91e1fc5742be6b29bdd2fc71803cd7f21422ab6d03a1be
+        mime: image/jpeg
+        bytes: 29377
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/web-2000.825e268593cd.jpg
+        sha256: 825e268593cd9bddca1381315d67dd9be890491f5d3eb1a551523b084f6f1c63
+        mime: image/jpeg
+        bytes: 432349
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Drohnenaufnahme zeigt die Elbe im Winter. Die Ufer und Felder sind schneebedeckt, am Ufer ragen Buhnen in den Fluss. Vorn rechts sind Häuser mit verschneiten Dächern zu sehen. Die Aufnahme stammt von einer DJI-Drohne vom 5. Januar 2026.
+caption: Die Elbe und ihre Buhnen im Schnee, Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftbild eines Flusses, der sich durch eine verschneite Landschaft zieht. Am Ufer ragen Buhnen ins Wasser, vorn rechts liegen Häuser mit schneebedeckten Dächern.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+checked:
+  at: 2026-12-20

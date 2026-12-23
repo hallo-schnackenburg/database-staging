@@ -1,0 +1,14 @@
+id: 01m8rseetk0a391hkeen73s3cq
+type: object:image
+title: PHOTO 2025 01 28 14 15 23
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: PHOTO-2025-01-28-14-15-23.jpg
+    path: files/4c/fe/4cfe4850a72af8f739bbbaa62db5f52993dec102db2671a5eeb0d94d59161fc5/original.jpg
+    sha256: 4cfe4850a72af8f739bbbaa62db5f52993dec102db2671a5eeb0d94d59161fc5
+    mime: image/jpeg
+    bytes: 379043
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/PHOTO-2025-01-28-14-15-23.jpg

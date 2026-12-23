@@ -1,0 +1,16 @@
+id: 01m8rsd4cdq11p6dz7t35wag9g
+type: object:image
+title: IMG 6683
+alt: Gedenkstätte Stresow
+caption: Gedenkstätte Stresow
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_6683.jpg
+    path: files/3b/43/3b431366cd62b012a98da493d9c331277c93beb6e666f041f9e32b742a77d38a/original.jpg
+    sha256: 3b431366cd62b012a98da493d9c331277c93beb6e666f041f9e32b742a77d38a
+    mime: image/jpeg
+    bytes: 2605942
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_6683.jpg

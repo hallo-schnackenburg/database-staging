@@ -1,0 +1,14 @@
+id: 01m8rsdm3tm4wd3qds8mfanvaj
+type: object:image
+title: Somogyfajsz 003
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Somogyfajsz_003.jpg
+    path: files/69/4d/694d4941b612772ab9b1bd57a5050b7de2b8d4c539c6e038baafd346b2100637/original.jpg
+    sha256: 694d4941b612772ab9b1bd57a5050b7de2b8d4c539c6e038baafd346b2100637
+    mime: image/jpeg
+    bytes: 12521
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Somogyfajsz_003.jpg

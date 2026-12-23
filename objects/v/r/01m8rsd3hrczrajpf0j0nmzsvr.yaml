@@ -1,0 +1,16 @@
+id: 01m8rsd3hrczrajpf0j0nmzsvr
+type: object:image
+title: Einheitsfeier 002
+alt: Blick auf Schnackenburg 2026
+caption: Blick auf Schnackenburg 2026
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Einheitsfeier_002.jpg
+    path: files/af/ae/afae6d7166275f457bb681c42ef709d2f53b82518889fc77b2724e7381ac1da0/original.jpg
+    sha256: afae6d7166275f457bb681c42ef709d2f53b82518889fc77b2724e7381ac1da0
+    mime: image/jpeg
+    bytes: 599574
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_002.jpg

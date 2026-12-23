@@ -1,0 +1,16 @@
+id: 01m8rseyfx28zx04t7dd80d8b5
+type: object:image
+title: IMG 20260109 WA0001
+alt: Instagram-Account
+caption: Instagram-Account
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG-20260109-WA0001.jpg
+    path: files/bb/46/bb46adef10c34a798e07b2fc62e97bafdff188e83b44448298d5954a823436bb/original.jpg
+    sha256: bb46adef10c34a798e07b2fc62e97bafdff188e83b44448298d5954a823436bb
+    mime: image/jpeg
+    bytes: 139782
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/04/IMG-20260109-WA0001.jpg

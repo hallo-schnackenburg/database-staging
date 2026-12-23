@@ -1,0 +1,15 @@
+id: 01m8yrf2vafbwzpsg8c6jks1mn
+type: person
+name:
+  - value: Kai Bethge
+gender: male
+relations:
+  - kind: function
+    name: council_member
+    with: 01m9ayvbex4pfnpnvrcbyhmjej
+    period: "2026"
+  - kind: function
+    name: second_chair
+    with: 01m8yrf2v94zmx5qkysv5gf446
+tags:
+  - Ratsmitglied

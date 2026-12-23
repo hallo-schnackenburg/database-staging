@@ -1,0 +1,16 @@
+id: 01m8rsdhdp8seh990gj6czcvhm
+type: object:image
+title: Wandern 1
+alt: Wanderungen entlang des Elbdeichs durch eine vielfältige Naturlandschaft
+caption: Wanderungen entlang des Elbdeichs durch eine vielfältige Naturlandschaft
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wandern-1.jpg
+    path: files/9b/63/9b630cad1ed030ef352d564e33a30b2fffccc88d70771b0c0e4c4d76daac1bde/original.jpg
+    sha256: 9b630cad1ed030ef352d564e33a30b2fffccc88d70771b0c0e4c4d76daac1bde
+    mime: image/jpeg
+    bytes: 482882
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wandern-1.jpg

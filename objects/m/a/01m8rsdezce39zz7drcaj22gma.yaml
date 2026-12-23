@@ -1,0 +1,14 @@
+id: 01m8rsdezce39zz7drcaj22gma
+type: object:image
+title: Kanu Fahren 005
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Kanu-fahren_005.jpg
+    path: files/99/48/994821b41ad9e1f7fe380aa8a169d18a7c19649dabcb503699bf91d94cd43fb2/original.jpg
+    sha256: 994821b41ad9e1f7fe380aa8a169d18a7c19649dabcb503699bf91d94cd43fb2
+    mime: image/jpeg
+    bytes: 95235
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Kanu-fahren_005.jpg

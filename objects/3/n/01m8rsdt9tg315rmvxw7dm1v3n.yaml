@@ -1,0 +1,14 @@
+id: 01m8rsdt9tg315rmvxw7dm1v3n
+type: object:image
+title: Unterkuenfte Wohnmobilstellplatz
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Unterkuenfte_Wohnmobilstellplatz.jpg
+    path: files/9b/70/9b709538d1b1e560babc13828ca59e8824473513085fec42662fab1b3c358a84/original.jpg
+    sha256: 9b709538d1b1e560babc13828ca59e8824473513085fec42662fab1b3c358a84
+    mime: image/jpeg
+    bytes: 611833
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Unterkuenfte_Wohnmobilstellplatz.jpg

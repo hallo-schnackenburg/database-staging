@@ -1,0 +1,14 @@
+id: 01m8rsdv8j0tn2kk3sr3hkr5fg
+type: object:image
+title: ImbissamSee
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: ImbissamSee.png
+    path: files/e0/0d/e00d5ac7290e11894d6e75cb6112b3def5c4bef442ffbc18b58ff2ace2741e3f/original.png
+    sha256: e00d5ac7290e11894d6e75cb6112b3def5c4bef442ffbc18b58ff2ace2741e3f
+    mime: image/png
+    bytes: 197699
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/06/ImbissamSee.png

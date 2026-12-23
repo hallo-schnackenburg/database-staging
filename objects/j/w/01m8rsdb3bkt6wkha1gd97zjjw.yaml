@@ -1,0 +1,14 @@
+id: 01m8rsdb3bkt6wkha1gd97zjjw
+type: object:image
+title: "1489466"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 1489466.jpg
+    path: files/73/e6/73e655b8a364df4cc93d6e25fe6ce004701a0d2823c69f0dd138cb2fb620493d/original.jpg
+    sha256: 73e655b8a364df4cc93d6e25fe6ce004701a0d2823c69f0dd138cb2fb620493d
+    mime: image/jpeg
+    bytes: 199179
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/1489466.jpg

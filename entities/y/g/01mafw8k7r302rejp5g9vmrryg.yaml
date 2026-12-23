@@ -1,0 +1,21 @@
+id: 01mafw8k7r302rejp5g9vmrryg
+type: thing
+name:
+  - value: Taufengel
+tags:
+  - Taufengel
+  - Kirchenausstattung
+description: Der schwebende Taufengel aus dem Jahr 1727 ist das Markenzeichen
+  der St.-Nicolai-Kirche und eine kleine Sensation. Die geschnitzte Figur
+  erinnert an die Galionsfigur eines Schiffes. In den Händen hält sie eine
+  Holzmuschel mit Messingschale, die das Taufwasser aufnimmt. Über eine
+  Rollenvorrichtung in der Kirchendecke wird der Engel zu Taufanlässen
+  herabgelassen. Diese Tradition verleiht der Taufzeremonie eine einzigartige
+  Atmosphäre.
+place:
+  - value: 01mafhy2vdnqt7fhaj036js70a
+relations:
+  - kind: origin
+    name: donated
+    with: 01mafwd4wcs1y09nnmf8a0q31a
+    period: "1727"

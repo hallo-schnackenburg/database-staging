@@ -1,0 +1,27 @@
+id: 01m8yrf2vaw2t2j8v99a6093hq
+type: content
+title: Infrastruktur
+parent: 01m8yrf2vbek0tkjsga226n30b
+published_at: 2025-03-27T00:00:00+01:00
+text:
+  body: |
+    ## Zwischen Hamburg und Berlin
+
+    ![Schnackenburgzwischen Hamburg und Berlin (Karte © 2025 basemap.de)](object:01m8rsdx2d8q1452m0q34fz42s)
+
+    Die Stadt Schnackenburg liegt im niedersächsischen Landkreis Lüchow-Dannenberg genau in der Mitte zwischen den Metropolregionen Hamburg und Berlin. Die Stadt ist sehr gut über das Bundesstraßennetz an die Autobahnen A 24 in Ost-West-Richtung und A 14 in Nord-Süd-Richtung angebunden. Der sich im Bau befindliche Lückenschluss der A 14 mit direktem Anschluss in Wittenberge befördert diese Situation. Alternativ kann die Stadt auch mit dem Zug über den Hauptbahnhof in Wittenberge und dem anschließenden Prignitzbus über Lenzen erreicht werden. Die Elbüberquerung zwischen dem brandenburgischen Lütkenwisch und Schnackenburg gewährleistet die [Fähre “Ilka”](https://schnackenburg.de/leben-im-gruenen/faehre-ilka/). Diese wird zusätzlich viermal täglich von dem Linienbus aus Gartow angefahren. Neben den herkömmlichen Verkehrsmitteln halten Schnackenburg und das Wendland weitere Mobilitätsangebote bereit. Hierzu zählen [Wendland on demand](https://wendlandmobil.de/mobilitaetsangebote/ondemand/) für den flexiblen ÖPNV, das [Bürgermobil Gartow](https://www.buergerforum-region-gartow.de/aktuelles.html) des Bürgerforums Gartow für Menschen Ü65 und die Mitfahrbänke.
+
+    ![Fährüberfahrt nach Schnackenburg](object:01m8rsdx7phshdbzbxd0ywsdtm)
+
+    ![Hauptbahnhof Wittenberge rund 30 km, Gartow rund 10 km von Schnackenburg entfernt (Karte © 2025 basemap.de, DB-Logo ™/®Deutsche Bahn AG)](object:01m8rsdxa9jzd2pdxehhxa8hhc)
+
+    #### Vielfältige Versorgung und Glasfaser
+
+    Waren und Dienstleistungen des täglichen Bedarfs können im rund 10 km entfernten Gartow oder in den rund 30 km entfernten Mittelzentren Lüchow, Dannenberg und Wittenberge erworben werden. Der regionale Landfleischer und Deichbäcker besuchen Schnackenburg wöchentlich mit ihren Verkaufswagen. Zusätzlich bieten Hofläden örtlicher Landwirte und der Arche-Region Flusslandschaft Elbe selbst hergestellte Produkte an. Seit 2020 ist Schnackenburg vollständig an das Glasfasernetz angeschlossen und ermöglicht flexibles Arbeiten im Homeoffice.
+objects:
+  - 01m8rsdx2d8q1452m0q34fz42s
+  - 01m8rsdx7phshdbzbxd0ywsdtm
+  - 01m8rsdxa9jzd2pdxehhxa8hhc
+import:
+  from: wordpress
+  id: "3141"

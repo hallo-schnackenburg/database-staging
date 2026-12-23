@@ -1,0 +1,14 @@
+id: 01m8rse86d5aqxcjf5skq71bgd
+type: object:image
+title: Lichterfest 03
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Lichterfest_03.jpg
+    path: files/70/37/70370df3012b287d9d07abdf9afb6a6074e615e43d2703f7ee437c3f7a788aa8/original.jpg
+    sha256: 70370df3012b287d9d07abdf9afb6a6074e615e43d2703f7ee437c3f7a788aa8
+    mime: image/jpeg
+    bytes: 553953
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Lichterfest_03.jpg

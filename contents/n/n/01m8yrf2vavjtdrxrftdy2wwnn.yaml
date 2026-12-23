@@ -1,0 +1,24 @@
+id: 01m8yrf2vavjtdrxrftdy2wwnn
+type: content
+title: Osterfeuer
+parent: 01m8yrf2vb72v4fwfwsd9wqqyw
+published_at: 2024-11-13T00:00:00+01:00
+text:
+  body: |
+    ![](object:01m8rse894vka3s21hgrzd1y8x)
+
+    ## In Jedem Ort ein Feuer
+
+    Jedes Jahr an Ostern versammeln sich die Ortsgemeinschaften der drei Orte Schnackenburg, Kapern und Holtorf, um eine der ältesten und beliebtesten Traditionen der Region zu feiern: das Osterfeuer. Dieses Ereignis ist nicht nur ein spektakuläres visuelles Erlebnis, sondern auch eine Gelegenheit für die Bewohner, zusammenzukommen und die Ankunft des Frühlings zu begrüßen.
+
+    #### Ursprung und Bedeutung
+
+    Das Osterfeuer hat seine Wurzeln in heidnischen Bräuchen, bei denen das Feuer als Symbol für die Vertreibung des Winters und die Begrüßung des Frühlings diente. Im Laufe der Zeit wurde diese Tradition von der christlichen Kirche übernommen und mit der Feier der Auferstehung Jesu Christi verbunden. Manchmal wird heute noch eine Puppe auf das Feuer gestellt um die Bösen Geister zu vertreiben. Heute ist das Osterfeuer ein fester Bestandteil der Osterfeierlichkeiten in vielen Teilen Deutschlands.
+
+    ![](object:01m8rse8j39qmfg0qmzgtby0vx)
+objects:
+  - 01m8rse894vka3s21hgrzd1y8x
+  - 01m8rse8j39qmfg0qmzgtby0vx
+import:
+  from: wordpress
+  id: "1005"

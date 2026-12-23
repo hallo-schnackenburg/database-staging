@@ -1,0 +1,21 @@
+id: 01m9b0h4t41pxn59axzy9d2w3g
+type: event
+name:
+  - value: Schützenfest
+recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=7;BYDAY=FR;BYSETPOS=3
+  start: 2026-07-17
+  days: 3
+description: Jährliches Schützenfest in Schnackenburg an der Elbe, das über drei
+  Tage (Freitag bis Sonntag) im Juli stattfindet.
+parent: 01m9b2qc69t38vv68b1w2ptrny
+organizer:
+  - value: 01m9b570sj3qaakt093bxjtb1x
+tags:
+  - Schützenfest
+  - Schnackenburg
+  - Schützengilde
+place:
+  - value: 01m9b580rhy3cs5gkeddkdmgek
+  - value: 01m8yrf2vattp60gexpry9ayvq

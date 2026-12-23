@@ -1,0 +1,14 @@
+id: 01m8rsdcbhn4fztwjhcyzg4dpm
+type: object:image
+title: Auenlandschaft 47
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Auenlandschaft-47.jpg
+    path: files/ec/7c/ec7ce4b21f48b7e8598fbf491af2d6c1412a4ee37ba061ff8d666f4766221bde/original.jpg
+    sha256: ec7ce4b21f48b7e8598fbf491af2d6c1412a4ee37ba061ff8d666f4766221bde
+    mime: image/jpeg
+    bytes: 494396
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg

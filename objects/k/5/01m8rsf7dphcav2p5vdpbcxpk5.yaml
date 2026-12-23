@@ -1,0 +1,14 @@
+id: 01m8rsf7dphcav2p5vdpbcxpk5
+type: object:image
+title: TuS Logo
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: TuS_Logo.png
+    path: files/21/0e/210efe8a03a37fd0a1cd6fc892001b01b2c08c952bd33775343177223d767912/original.png
+    sha256: 210efe8a03a37fd0a1cd6fc892001b01b2c08c952bd33775343177223d767912
+    mime: image/png
+    bytes: 33896
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/TuS_Logo.png

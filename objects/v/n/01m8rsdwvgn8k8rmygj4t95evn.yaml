@@ -1,0 +1,14 @@
+id: 01m8rsdwvgn8k8rmygj4t95evn
+type: object:image
+title: Immobilien 001
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Immobilien_001.jpg
+    path: files/81/51/8151116c14b8e3085f2c28213696487953c6008711f22eb7f9ef3a24f6584d3d/original.jpg
+    sha256: 8151116c14b8e3085f2c28213696487953c6008711f22eb7f9ef3a24f6584d3d
+    mime: image/jpeg
+    bytes: 419087
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Immobilien_001.jpg

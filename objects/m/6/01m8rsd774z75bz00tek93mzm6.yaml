@@ -1,0 +1,16 @@
+id: 01m8rsd774z75bz00tek93mzm6
+type: object:image
+title: "Hafen 001"
+alt: "Schutzhafen 1977 (Quelle: Otto Kiehn / Wendland-Archiv)"
+caption: "Schutzhafen 1977 (Quelle: Otto Kiehn / Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen_001.jpeg
+    path: files/1e/a1/1ea1429cb0b7f49bacc5252314f6a72c5b0cea8a77513e1094953bd7ba71ba46/original.jpg
+    sha256: 1ea1429cb0b7f49bacc5252314f6a72c5b0cea8a77513e1094953bd7ba71ba46
+    mime: image/jpeg
+    bytes: 379368
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen_001.jpeg

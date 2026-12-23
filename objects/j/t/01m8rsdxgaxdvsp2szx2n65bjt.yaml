@@ -1,0 +1,15 @@
+id: 01m8rsdxgaxdvsp2szx2n65bjt
+type: object:image
+title: Koepke Kreativ 3
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Koepke-Kreativ-3.jpg
+    path: files/1f/94/1f94612992e412b3fdfa275e458dd1eb8f956e5f84328ea6b1038db5b52e76cb/original.jpg
+    sha256: 1f94612992e412b3fdfa275e458dd1eb8f956e5f84328ea6b1038db5b52e76cb
+    mime: image/jpeg
+    bytes: 293659
+credit: ©Köpke Kreativ
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Koepke-Kreativ-3.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsebzqdhbxmvf21twzmjb7
+type: object:image
+title: Foerderverein Schubertiaden 003 Lee
+alt: Kammermusikensemble ©Mafalda Lee
+caption: Kammermusikensemble ©Mafalda Lee
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Foerderverein-Schubertiaden_003_Lee.jpg
+    path: files/fd/25/fd25a10dbfd31ecfd0d104921e82d28ce29fd15a37d0fb5f3624c69bfe2d2636/original.jpg
+    sha256: fd25a10dbfd31ecfd0d104921e82d28ce29fd15a37d0fb5f3624c69bfe2d2636
+    mime: image/jpeg
+    bytes: 3232133
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Foerderverein-Schubertiaden_003_Lee.jpg

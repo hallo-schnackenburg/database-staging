@@ -1,0 +1,14 @@
+id: 01m8rsdeahrsandyvywpkj8kq3
+type: object:image
+title: Fitnesspark 25
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark-25.jpg
+    path: files/5e/96/5e96f70f4e285984951eab7420c93949cae5170558e7e147b1fb17ae225777d5/original.jpg
+    sha256: 5e96f70f4e285984951eab7420c93949cae5170558e7e147b1fb17ae225777d5
+    mime: image/jpeg
+    bytes: 610377
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark-25.jpg

@@ -1,0 +1,42 @@
+id: 01m8yrf2vah0c4gt3a74zx72ws
+type: content
+title: Einheitsfeuer
+parent: 01m9d85mtf256r6p1behw2r5dh
+published_at: 2025-03-27T00:00:00+01:00
+about:
+  - value: 01m8yrf2v9yhq7re4mpwxzn88n
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd
+  - value: 01m8yrf2vaa1394b5mqdy7fbd4
+  - value: 01m8yrf2va25zrndcyk1xxkazd
+  - value: 01m8yrf2va2ty910wfaprrnrac
+  - value: 01m8yrf2vapdkpqbfesz48m6dz
+  - value: 01m8yrf2v9tfeajm2k97nnznr6
+  - value: 01m8yrf2vattp60gexpry9ayvq
+text:
+  body: |
+    ![Einheitsfeuer am Elbufer in Lütkenwisch 2026](object:01m8rsd3cw74vepbj0mym33bqd)
+
+    #### Erinnerung an die Deutsche Wiedervereinigung
+
+    Jedes Jahr zum 3. Oktober lädt die Stadt Schnackenburg und die Ortschaft Lütkenwisch abwechselnd zu einer besonderen Tradition ein: das Einheitsfeuer. Diese Veranstaltung erinnert an die Deutsche Wiedervereinigung und die Überwindung der Teilung unseres Landes.
+
+    #### Frieden, Freiheit und Zusammenhalt
+
+    Das Einheitsfeuer steht symbolisch für Frieden, Freiheit und Zusammenhalt und wurde von den Bürgermeistern aus Schnackenburg, Karl-Hans John, und aus Lanz, Hans Borchert, initiiert und von Beginn an durch die Freiwillige Feuerwehr unterstützt. Es ist ein Moment des Gedenkens, aber auch der Begegnung und des Austauschs. Mit einem Programm aus Redebeiträgen, Musik und kulinarischen Angeboten begehen die Einheimischen und die Gäste den Tag der Deutschen Einheit gemeinsam. Bereits seit 1990 wechselt der Veranstaltungsort jährlich zwischen Schnackenburg und Lütkenwisch, wobei Schnackenburg die “Traditionsfeier” in den ungeraden Jahren ausrichtet.
+
+    ![Blick auf Schnackenburg 2026](object:01m8rsd3hrczrajpf0j0nmzsvr)
+
+    ![Fähre Ilka auf dem Weg nach Lütkenwisch](object:01m8rsd3q8hche64aprq33p6x9)
+
+    #### Symbol der Wiedervereinigung
+
+    Die Fähre, die zwischen den beiden Orten verkehrt und ein Symbol für die Wiedervereinigung darstellt, macht diese besondere Begegnung möglich (derzeit außer Betrieb).
+
+    Im Jahr 2027 findet das Einheitsfeuer wieder auf dem Marktplatz in Schnackenburg statt.
+objects:
+  - 01m8rsd3cw74vepbj0mym33bqd
+  - 01m8rsd3hrczrajpf0j0nmzsvr
+  - 01m8rsd3q8hche64aprq33p6x9
+import:
+  from: wordpress
+  id: "3108"

@@ -1,0 +1,16 @@
+id: 01m8rsd8g5esspc5kcjv1h0q05
+type: object:image
+title: Burg 001 2
+alt: So könnte die erste slawische Ringwallburg am Aland ausgesehen haben (Mit KI generiert)
+caption: So könnte die erste slawische Ringwallburg am Aland ausgesehen haben (Mit KI generiert)
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Burg_001-2.jpg
+    path: files/6a/c9/6ac9b37395f00e7439f4e991546ef7bc35b26b1314e01eb25a9cf34bc177d511/original.jpg
+    sha256: 6ac9b37395f00e7439f4e991546ef7bc35b26b1314e01eb25a9cf34bc177d511
+    mime: image/jpeg
+    bytes: 173517
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_001-2.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsecyc0ck8s3s46329msvk
+type: object:image
+title: Stadtfest 002
+alt: Plakat zum Schnackenburger Stadtfest 2023
+caption: Plakat zum Schnackenburger Stadtfest 2023
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stadtfest_002.jpg
+    path: files/6c/9b/6c9b8e93d04f74f0d6ce69235913c41b95d964ea1e437b57b5cc28710751e101/original.jpg
+    sha256: 6c9b8e93d04f74f0d6ce69235913c41b95d964ea1e437b57b5cc28710751e101
+    mime: image/jpeg
+    bytes: 123309
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadtfest_002.jpg

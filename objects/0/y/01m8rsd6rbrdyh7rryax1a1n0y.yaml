@@ -1,0 +1,14 @@
+id: 01m8rsd6rbrdyh7rryax1a1n0y
+type: object:image
+title: Schnackenburg Fruehstueckt 000
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schnackenburg-fruehstueckt_000.jpg
+    path: files/a1/bf/a1bf32bcbcc1cdc9e6aa0f3b16d297c20a663eb9c04df84daadd4dab1f2f86cc/original.jpg
+    sha256: a1bf32bcbcc1cdc9e6aa0f3b16d297c20a663eb9c04df84daadd4dab1f2f86cc
+    mime: image/jpeg
+    bytes: 504467
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Schnackenburg-fruehstueckt_000.jpg

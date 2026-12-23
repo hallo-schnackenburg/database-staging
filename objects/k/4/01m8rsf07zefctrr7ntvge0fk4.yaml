@@ -1,0 +1,14 @@
+id: 01m8rsf07zefctrr7ntvge0fk4
+type: object:image
+title: MGV 001 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: MGV_001-1.jpg
+    path: files/2f/47/2f4717d6de3739bcfdfe7a50f0a61c321fb5d983f90ae8625c1d0c356609051e/original.jpg
+    sha256: 2f4717d6de3739bcfdfe7a50f0a61c321fb5d983f90ae8625c1d0c356609051e
+    mime: image/jpeg
+    bytes: 611150
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MGV_001-1.jpg

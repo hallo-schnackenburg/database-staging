@@ -1,0 +1,14 @@
+id: 01m8rsdvr1h32yvd6dncrve0s7
+type: object:image
+title: Bootshaus
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bootshaus.jpg
+    path: files/3e/7b/3e7b4852defcb1e502e01268fefbea61f726eee2ff3998fcd0e23e03ee92bc27/original.jpg
+    sha256: 3e7b4852defcb1e502e01268fefbea61f726eee2ff3998fcd0e23e03ee92bc27
+    mime: image/jpeg
+    bytes: 75925
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bootshaus.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdq4a09w4twb5atybyhna
+type: object:image
+title: "Kapern 004 Kayser"
+alt: "Ehemaliges Gasthaus Porath ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+caption: "Ehemaliges Gasthaus Porath ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Kapern_004_Kayser.jpg
+    path: files/9e/c2/9ec27523451fc2f85e9e938b91050a0e86048006a1050a3cafe2cd7cfa266ac9/original.jpg
+    sha256: 9ec27523451fc2f85e9e938b91050a0e86048006a1050a3cafe2cd7cfa266ac9
+    mime: image/jpeg
+    bytes: 445625
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Kapern_004_Kayser.jpg

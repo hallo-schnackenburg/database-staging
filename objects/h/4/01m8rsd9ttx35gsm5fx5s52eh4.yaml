@@ -1,0 +1,14 @@
+id: 01m8rsd9ttx35gsm5fx5s52eh4
+type: object:image
+title: Wappen Neu
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wappen-neu.png
+    path: files/93/3b/933b0e552121f664c7b324ab5a59f080320c52c6621b98b3b2a9b50fb0400532/original.png
+    sha256: 933b0e552121f664c7b324ab5a59f080320c52c6621b98b3b2a9b50fb0400532
+    mime: image/png
+    bytes: 125106
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wappen-neu.png

@@ -1,0 +1,12 @@
+id: 01m8yrf2va9eqpghr34n3khdtz
+type: person
+name:
+  - value: Max Köhler
+gender: male
+tags:
+  - Stadtrat
+relations:
+  - kind: function
+    name: council_member
+    with: 01m9ayvbex4pfnpnvrcbyhmjej
+    period: 2021/..

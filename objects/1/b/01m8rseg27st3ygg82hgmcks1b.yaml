@@ -1,0 +1,15 @@
+id: 01m8rseg27st3ygg82hgmcks1b
+type: object:image
+title: "EJZ 01 2"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: EJZ_01-2.jpg
+    path: files/5a/cc/5acc1bb95b759a14f667957508a0bd7463a08714cc86c5d46c17e584f2316744/original.jpg
+    sha256: 5acc1bb95b759a14f667957508a0bd7463a08714cc86c5d46c17e584f2316744
+    mime: image/jpeg
+    bytes: 165098
+credit: "Foto: B. Vogt"
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-2.jpg

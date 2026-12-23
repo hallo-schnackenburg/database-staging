@@ -1,0 +1,16 @@
+id: 01m8rsdxx30w0nk062pbfkeqcj
+type: object:image
+title: Schnackenburg Oehlmuehle Web 2
+alt: In verschiedenen Behältnissen abgefüllte Öle ©privat
+caption: In verschiedenen Behältnissen abgefüllte Öle ©privat
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-oehlmuehle-web-2.jpg
+    path: files/54/89/5489233eeedc7a73e59f99d49e2d5fb80bfff5a1732262089aa74a85e178e465/original.jpg
+    sha256: 5489233eeedc7a73e59f99d49e2d5fb80bfff5a1732262089aa74a85e178e465
+    mime: image/jpeg
+    bytes: 52975
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-oehlmuehle-web-2.jpg

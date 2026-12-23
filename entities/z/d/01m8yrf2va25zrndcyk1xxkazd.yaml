@@ -1,0 +1,14 @@
+id: 01m8yrf2va25zrndcyk1xxkazd
+type: place:locality:city
+name:
+  - value: Lanz
+location:
+  lat: 53.07304
+  lon: 11.59811
+postal_code: "19309"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Lanz_(Prignitz)
+parent:
+  - value: 01maa7rg3qy2qzavy0ghdzjyp4
+description: Ort im Landkreis Prignitz, Brandenburg.

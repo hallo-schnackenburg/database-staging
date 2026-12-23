@@ -1,0 +1,16 @@
+id: 01m8rsdg8srjd0q3kqs1fqevrd
+type: object:image
+title: Hafen 17 Web
+alt: Anleger mit Sportbooten
+caption: Anleger mit Sportbooten
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen-17-web.jpg
+    path: files/84/11/84111a50fa796a39beea032aae65ab67338066c1c5638b503f96f57448727510/original.jpg
+    sha256: 84111a50fa796a39beea032aae65ab67338066c1c5638b503f96f57448727510
+    mime: image/jpeg
+    bytes: 105826
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen-17-web.jpg

@@ -1,0 +1,15 @@
+id: 01m8rsdexhh8vfajhzxc4v4h9f
+type: object:image
+title: Threema 20211028 111104428
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: threema-20211028-111104428.jpg
+    path: files/7c/85/7c853a114c949a4c0c214379cad635f14ef537918917450bfe465b0af95160d8/original.jpg
+    sha256: 7c853a114c949a4c0c214379cad635f14ef537918917450bfe465b0af95160d8
+    mime: image/jpeg
+    bytes: 323391
+credit: © Stephan Prieß
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/threema-20211028-111104428.jpg

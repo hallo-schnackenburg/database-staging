@@ -1,0 +1,16 @@
+id: 01m8rse4cdp4t3c7a1wts4q2vc
+type: object:image
+title: "Elbe Day 01"
+alt: "Quelle: Stephan Prieß (mit freundlicher Genehmigung der National Archives and Records Administration, USA), 2026"
+caption: "Quelle: Stephan Prieß (mit freundlicher Genehmigung der National Archives and Records Administration, USA), 2026"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Elbe-Day_01.png
+    path: files/4b/63/4b632f31f9346fdf6a25e213c80ae81a12a1246a6e16bdff345936bfe63bacb0/original.png
+    sha256: 4b632f31f9346fdf6a25e213c80ae81a12a1246a6e16bdff345936bfe63bacb0
+    mime: image/png
+    bytes: 318287
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/03/Elbe-Day_01.png

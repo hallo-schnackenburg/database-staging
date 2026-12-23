@@ -1,0 +1,16 @@
+id: 01m8rsee3bnw15s8bzcxyyb4zv
+type: object:image
+title: Stadtfest 003 Priess
+alt: Rockkonzert auf dem Marktplatz
+caption: Rockkonzert auf dem Marktplatz
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stadtfest_003_Priess.jpg
+    path: files/56/23/5623a2a04e2abe42cbfa1b6d2c4ace68dfc28186ae087f8692f330d34c6f8995/original.jpg
+    sha256: 5623a2a04e2abe42cbfa1b6d2c4ace68dfc28186ae087f8692f330d34c6f8995
+    mime: image/jpeg
+    bytes: 603633
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadtfest_003_Priess.jpg

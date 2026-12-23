@@ -1,0 +1,16 @@
+id: 01m8rsdpknxwn5xz3tkw332jwg
+type: object:image
+title: "Kapern 1754"
+alt: "Kapern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)"
+caption: "Kapern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Kapern-1754.jpg
+    path: files/d1/3f/d13f4065a394162909ac6ecd0b4172f235a37b0c569b9e2b39eb883da4531549/original.jpg
+    sha256: d13f4065a394162909ac6ecd0b4172f235a37b0c569b9e2b39eb883da4531549
+    mime: image/jpeg
+    bytes: 424136
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Kapern-1754.jpg

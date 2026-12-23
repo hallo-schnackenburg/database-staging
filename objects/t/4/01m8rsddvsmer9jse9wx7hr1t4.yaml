@@ -1,0 +1,14 @@
+id: 01m8rsddvsmer9jse9wx7hr1t4
+type: object:image
+title: Fitnesspark 1 Scaled E1737820101672
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark-1-scaled-e1737820101672.jpg
+    path: files/b0/cc/b0ccf129b12c47dda7d2b0b995a0331cb63644609f7768b96c64d5f0eb91d102/original.jpg
+    sha256: b0ccf129b12c47dda7d2b0b995a0331cb63644609f7768b96c64d5f0eb91d102
+    mime: image/jpeg
+    bytes: 532562
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark-1-scaled-e1737820101672.jpg

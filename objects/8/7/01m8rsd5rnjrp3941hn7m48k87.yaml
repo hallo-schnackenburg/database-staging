@@ -1,0 +1,16 @@
+id: 01m8rsd5rnjrp3941hn7m48k87
+type: object:image
+title: 'Historie 004 1'
+alt: 'Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)'
+caption: 'Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)'
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Historie_004-1.jpeg
+    path: files/f8/52/f852ae4ba016bd4422c81054eeb9cfc3341db399ecf97b241a793f28c1555bd3/original.jpg
+    sha256: f852ae4ba016bd4422c81054eeb9cfc3341db399ecf97b241a793f28c1555bd3
+    mime: image/jpeg
+    bytes: 588898
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Historie_004-1.jpeg

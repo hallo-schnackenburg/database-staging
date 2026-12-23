@@ -1,0 +1,14 @@
+id: 01m8rsdxd42y9nk896pjwkrx9z
+type: object:image
+title: Koepke 001
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Koepke_001.jpg
+    path: files/cb/2f/cb2ffbec2f957521005b59fb6d4c611d452ecb62ee55aee2b07a878b9ba84ebb/original.jpg
+    sha256: cb2ffbec2f957521005b59fb6d4c611d452ecb62ee55aee2b07a878b9ba84ebb
+    mime: image/jpeg
+    bytes: 156390
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Koepke_001.jpg

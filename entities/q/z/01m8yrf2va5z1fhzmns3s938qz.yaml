@@ -1,0 +1,15 @@
+id: 01m8yrf2va5z1fhzmns3s938qz
+type: place:locality:district
+name:
+  - value: Kapern
+description: Ortsteil der Gemeinde Schnackenburg im Landkreis Lüchow-Dannenberg,
+  Niedersachsen.
+location:
+  lat: 53.01772
+  lon: 11.53994
+postal_code: "29493"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Kapern_(Schnackenburg)
+parent:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd

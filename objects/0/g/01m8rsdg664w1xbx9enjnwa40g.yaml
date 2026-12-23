@@ -1,0 +1,16 @@
+id: 01m8rsdg664w1xbx9enjnwa40g
+type: object:image
+title: Schnackenbur Natur Reiten 03 Web
+alt: Reiten am Grünen Band
+caption: Reiten am Grünen Band
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenbur-natur-reiten-03-web.jpg
+    path: files/08/71/08715047da14653a05aa5f454c734c0bae6e97a2095b9d361bf2fa5abe4a0dee/original.jpg
+    sha256: 08715047da14653a05aa5f454c734c0bae6e97a2095b9d361bf2fa5abe4a0dee
+    mime: image/jpeg
+    bytes: 178586
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenbur-natur-reiten-03-web.jpg

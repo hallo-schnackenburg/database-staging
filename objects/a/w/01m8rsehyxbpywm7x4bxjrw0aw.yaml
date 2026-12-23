@@ -1,0 +1,14 @@
+id: 01m8rsehyxbpywm7x4bxjrw0aw
+type: object:image
+title: DGH 001
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: DGH_001.jpg
+    path: files/16/41/1641f9e8c1de1ffe836be5d721d60a2f799f2c05a583011cc64c2147a4290460/original.jpg
+    sha256: 1641f9e8c1de1ffe836be5d721d60a2f799f2c05a583011cc64c2147a4290460
+    mime: image/jpeg
+    bytes: 20820
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/DGH_001.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdf4g72z97pmxkj39z4f5
+type: object:image
+title: Radfahren 01
+alt: Die Stadt Schnackenburg liegt direkt am Elberadweg © Stephan Prieß
+caption: Die Stadt Schnackenburg liegt direkt am Elberadweg © Stephan Prieß
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren_01.jpg
+    path: files/71/5d/715df2a9650a380444eec2894410ceac61dce2f4ce2435591d07f57ddfe64727/original.jpg
+    sha256: 715df2a9650a380444eec2894410ceac61dce2f4ce2435591d07f57ddfe64727
+    mime: image/jpeg
+    bytes: 605992
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_01.jpg

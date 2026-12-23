@@ -1,0 +1,14 @@
+id: 01m8rsd813fak0g0g46vc447e7
+type: object:image
+title: Stadterkundung 002
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stadterkundung_002.png
+    path: files/73/21/73219dcaaf89de15730bc3f9620efc01ea137d31a5b7c19be6e570ed813fd1e6/original.png
+    sha256: 73219dcaaf89de15730bc3f9620efc01ea137d31a5b7c19be6e570ed813fd1e6
+    mime: image/png
+    bytes: 918140
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadterkundung_002.png

@@ -1,0 +1,14 @@
+id: 01m8rsezrvyqzjrmfkt35v4den
+type: object:image
+title: Landfrauen Programm 01 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Landfrauen_Programm_01-1.png
+    path: files/8f/8e/8f8e735a3434baf452cd425991c5cecd1116910281f06054f8a66adc6d0ae9d4/original.png
+    sha256: 8f8e735a3434baf452cd425991c5cecd1116910281f06054f8a66adc6d0ae9d4
+    mime: image/png
+    bytes: 49710
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/02/Landfrauen_Programm_01-1.png

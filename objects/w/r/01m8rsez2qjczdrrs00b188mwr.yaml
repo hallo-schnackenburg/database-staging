@@ -1,0 +1,16 @@
+id: 01m8rsez2qjczdrrs00b188mwr
+type: object:image
+title: Hallo Schnackenburg 004 1
+alt: Entdeckungstouren mit komoot und Geocaching
+caption: Entdeckungstouren mit komoot und Geocaching
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hallo-Schnackenburg_004-1.jpg
+    path: files/a0/9a/a09a2e0be6b0d272ff4617ba0ba93123e197cbb652b77e33973be7c6298b44ae/original.jpg
+    sha256: a09a2e0be6b0d272ff4617ba0ba93123e197cbb652b77e33973be7c6298b44ae
+    mime: image/jpeg
+    bytes: 716698
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hallo-Schnackenburg_004-1.jpg

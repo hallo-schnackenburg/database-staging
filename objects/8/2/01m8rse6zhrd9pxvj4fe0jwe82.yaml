@@ -1,0 +1,16 @@
+id: 01m8rse6zhrd9pxvj4fe0jwe82
+type: object:image
+title: Lichterkettenfest 002 Koch
+alt: Lokale Produkte auf dem Weihnachtsmarkt
+caption: Lokale Produkte auf dem Weihnachtsmarkt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Lichterkettenfest_002_Koch.png
+    path: files/5d/8d/5d8dcfa2f0378db267c14fe1030b17444060bbaf8bab9aa4275326eaa9b7b3ee/original.png
+    sha256: 5d8dcfa2f0378db267c14fe1030b17444060bbaf8bab9aa4275326eaa9b7b3ee
+    mime: image/png
+    bytes: 564458
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Lichterkettenfest_002_Koch.png

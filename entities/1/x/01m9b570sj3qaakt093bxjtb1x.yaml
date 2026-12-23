@@ -1,0 +1,14 @@
+id: 01m9b570sj3qaakt093bxjtb1x
+type: organization
+name:
+  - value: " Schützengilde Schnackenburg 1848 e.V."
+  - value: Schützengilde
+    kind: short_name
+description: Schützengilde in Schnackenburg, gegründet 1848, eingetragener Verein.
+tags:
+  - Schützengilde
+  - Schützenverein
+  - Schnackenburg
+parent: 01mad6heppc162zbpqafyv936h
+seat:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd

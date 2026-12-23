@@ -1,0 +1,16 @@
+id: 01m8rsdhx7cm516ne7d8c75q87
+type: object:image
+title: "Dorfkirche Kapern 002"
+alt: "Dorfkirche Kapern 1931 (Quelle: Von einer historischen Postkarte, Wendland-Archiv)"
+caption: "Dorfkirche Kapern 1931 (Quelle: Von einer historischen Postkarte, Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Dorfkirche-Kapern_002.jpeg
+    path: files/e5/a5/e5a515572f831aee89b7eb2be9022cd2c424399005f9ca6ade44f1d58e434788/original.jpg
+    sha256: e5a515572f831aee89b7eb2be9022cd2c424399005f9ca6ade44f1d58e434788
+    mime: image/jpeg
+    bytes: 85956
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_002.jpeg

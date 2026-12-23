@@ -1,0 +1,16 @@
+id: 01m8rsdzmmscn0ha2anw5bnvf2
+type: object:image
+title: Gartow 003 Priess
+alt: Gartower See mit Bootssteg und dem monatlich stattfindenden Flohmarkt im Hintergrund
+caption: Gartower See mit Bootssteg und dem monatlich stattfindenden Flohmarkt im Hintergrund
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartow_003_Priess.jpg
+    path: files/e4/60/e4607999ab1aa3008f3446f60c320b9710f56e31ed338c651eb6a779af12f617/original.jpg
+    sha256: e4607999ab1aa3008f3446f60c320b9710f56e31ed338c651eb6a779af12f617
+    mime: image/jpeg
+    bytes: 1081100
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_003_Priess.jpg

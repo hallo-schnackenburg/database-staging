@@ -1,0 +1,16 @@
+id: 01m8rsdgh3aysvntes5czjbqte
+type: object:image
+title: MG 3370 ©jslomka Web
+alt: Kirche zu Holtorf ©jslomka
+caption: Kirche zu Holtorf ©jslomka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: MG_3370-©jslomka-web.jpg
+    path: files/5d/d0/5dd06c1e3c34c26b1fc4076306851426c81170a0b345471ba71ccaa7351deb63/original.jpg
+    sha256: 5dd06c1e3c34c26b1fc4076306851426c81170a0b345471ba71ccaa7351deb63
+    mime: image/jpeg
+    bytes: 205289
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MG_3370-©jslomka-web.jpg

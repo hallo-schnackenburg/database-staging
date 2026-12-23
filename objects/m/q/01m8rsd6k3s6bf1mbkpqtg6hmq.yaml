@@ -1,0 +1,14 @@
+id: 01m8rsd6k3s6bf1mbkpqtg6hmq
+type: object:image
+title: Screenshot 2025 04 01 195009
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Screenshot-2025-04-01-195009.png
+    path: files/5c/c4/5cc4ae8f61fe81720aa0dad2521de7f5e261fc93b1dfa2c3e8f24f6385727626/original.png
+    sha256: 5cc4ae8f61fe81720aa0dad2521de7f5e261fc93b1dfa2c3e8f24f6385727626
+    mime: image/png
+    bytes: 848325
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Screenshot-2025-04-01-195009.png

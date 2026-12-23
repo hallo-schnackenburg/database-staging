@@ -1,0 +1,14 @@
+id: 01m8rsdt0syvg7d6sg4y21stxm
+type: object:image
+title: Elbblick
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Elbblick.jpg
+    path: files/82/6f/826f5e4fef7e0f333f9cb7fa86829bce48af1a33f0b84f0c98f9783ea9534af4/original.jpg
+    sha256: 826f5e4fef7e0f333f9cb7fa86829bce48af1a33f0b84f0c98f9783ea9534af4
+    mime: image/jpeg
+    bytes: 113194
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Elbblick.jpg

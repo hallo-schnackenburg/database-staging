@@ -1,0 +1,16 @@
+id: 01m8rseh46twg1a2mwjkh7d1z4
+type: object:image
+title: WhatsApp Bild 2025 04 03 Um 17.42.55
+alt: Steganlage im Schnackenburger Hafen ©VSB
+caption: Steganlage im Schnackenburger Hafen ©VSB
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: WhatsApp-Bild-2025-04-03-um-17.42.55_d1f15ce1.jpg
+    path: files/f4/e5/f4e51fbccc7643b5b65e5a338fb6712937be06708c5c73aa6b5db2f104bac461/original.jpg
+    sha256: f4e51fbccc7643b5b65e5a338fb6712937be06708c5c73aa6b5db2f104bac461
+    mime: image/jpeg
+    bytes: 253347
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/WhatsApp-Bild-2025-04-03-um-17.42.55_d1f15ce1.jpg

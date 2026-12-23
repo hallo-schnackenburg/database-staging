@@ -1,0 +1,16 @@
+id: 01m8rsdh49mwfcsh59h7jgx517
+type: object:image
+title: "Vogelbeobachtung 003 Krauss"
+alt: "Weißstorch und Schwarzstorch am Aland (Foto: Thomas Krauß)"
+caption: "Weißstorch und Schwarzstorch am Aland (Foto: Thomas Krauß)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Vogelbeobachtung_003_Krauss.jpg
+    path: files/52/b0/52b07eafa353cb84b4934a593a4c0a5c878e48925a42423c9ff5e6f874e07e43/original.jpg
+    sha256: 52b07eafa353cb84b4934a593a4c0a5c878e48925a42423c9ff5e6f874e07e43
+    mime: image/jpeg
+    bytes: 602909
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Vogelbeobachtung_003_Krauss.jpg

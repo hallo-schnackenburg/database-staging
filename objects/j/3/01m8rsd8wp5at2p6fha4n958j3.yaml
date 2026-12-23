@@ -1,0 +1,16 @@
+id: 01m8rsd8wp5at2p6fha4n958j3
+type: object:image
+title: "Burg 004"
+alt: "Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)"
+caption: "Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Burg_004.jpg
+    path: files/99/11/9911b81d8070bf7cf11b492d6a74e34bc89684a41d6062011b72472170dff8be/original.jpg
+    sha256: 9911b81d8070bf7cf11b492d6a74e34bc89684a41d6062011b72472170dff8be
+    mime: image/jpeg
+    bytes: 1017105
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_004.jpg

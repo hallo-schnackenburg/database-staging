@@ -1,0 +1,16 @@
+id: 01m8rsedpjwjs62ecvym1jb5qr
+type: object:image
+title: "Stadtfest 004"
+alt: "Rückblick: Plakat des ersten Stadtfestes 1989"
+caption: "Rückblick: Plakat des ersten Stadtfestes 1989"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stadtfest_004.jpg
+    path: files/5f/af/5faf44c920fef496189dfd957631025ef95cacacd2df4fd3fd5b844ced26887e/original.jpg
+    sha256: 5faf44c920fef496189dfd957631025ef95cacacd2df4fd3fd5b844ced26887e
+    mime: image/jpeg
+    bytes: 610984
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadtfest_004.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdcyew87y8swrk9bt3cvv
+type: object:image
+title: Threema 20221006 154006736
+alt: Blick vom Aussichtsturm an der Schwedenschanze
+caption: Blick vom Aussichtsturm an der Schwedenschanze
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: threema-20221006-154006736.jpg
+    path: files/ac/5c/ac5c2bed243007d12f97e40f5af246f529908af91b042af5a75b1a73e9fb485c/original.jpg
+    sha256: ac5c2bed243007d12f97e40f5af246f529908af91b042af5a75b1a73e9fb485c
+    mime: image/jpeg
+    bytes: 388027
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/threema-20221006-154006736.jpg

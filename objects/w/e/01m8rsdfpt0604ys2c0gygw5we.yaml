@@ -1,0 +1,14 @@
+id: 01m8rsdfpt0604ys2c0gygw5we
+type: object:image
+title: Radfahren 007
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren_007.jpg
+    path: files/b5/37/b537d845f07aa3143eb5bd168ba4386b20c31d17b8d89e873f2bd7d1b812c15f/original.jpg
+    sha256: b537d845f07aa3143eb5bd168ba4386b20c31d17b8d89e873f2bd7d1b812c15f
+    mime: image/jpeg
+    bytes: 95986
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_007.jpg

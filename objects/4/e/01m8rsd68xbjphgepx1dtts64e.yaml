@@ -1,0 +1,14 @@
+id: 01m8rsd68xbjphgepx1dtts64e
+type: object:image
+title: 274796145 353479350116420 7451981583693335673 N 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 274796145_353479350116420_7451981583693335673_n-1.jpg
+    path: files/79/05/7905cf3bb3bd87db8014dccce53936788bf180180c975d5c7af7dc0574fe90bb/original.jpg
+    sha256: 7905cf3bb3bd87db8014dccce53936788bf180180c975d5c7af7dc0574fe90bb
+    mime: image/jpeg
+    bytes: 48677
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/274796145_353479350116420_7451981583693335673_n-1.jpg

@@ -1,0 +1,11 @@
+id: 01m9bg3kbsz6djzfy9h87ne971
+type: event
+parent: 01m9b2qc69t38vv68b1w2ptrny
+name:
+  - value: Adventsgarage
+recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYADVENT=-8
+  start: 2026-11-21T13:00
+description: Veranstaltung in Schnackenburg an der Elbe, jährlich am Samstag
+  eine Woche vor dem 1. Advent.

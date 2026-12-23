@@ -1,0 +1,16 @@
+id: 01m8rsextwrtawamq4z2vgt7cc
+type: object:image
+title: IMG 3972 Scaled R5bduczwsvoufauhtacjbiqzqz85dk5mp9w1d9yavc
+alt: IMG_3972
+caption: IMG_3972
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_3972-scaled-r5bduczwsvoufauhtacjbiqzqz85dk5mp9w1d9yavc.jpeg
+    path: files/a6/45/a64570f25c1cb2db89f80e97a2ec530ffa12e9fec7d24d46065386c0cfccf280/original.jpg
+    sha256: a64570f25c1cb2db89f80e97a2ec530ffa12e9fec7d24d46065386c0cfccf280
+    mime: image/jpeg
+    bytes: 64674
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/elementor/thumbs/IMG_3972-scaled-r5bduczwsvoufauhtacjbiqzqz85dk5mp9w1d9yavc.jpeg

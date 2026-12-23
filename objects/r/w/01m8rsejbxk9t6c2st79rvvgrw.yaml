@@ -1,0 +1,16 @@
+id: 01m8rsejbxk9t6c2st79rvvgrw
+type: object:image
+title: DGH 002 Priess
+alt: Kürbiscontest und Fischräucherei 2024
+caption: Kürbiscontest und Fischräucherei 2024
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: DGH_002_Priess.jpg
+    path: files/fd/8d/fd8dbd764c0e03827507aa5184e9b1d956adcb9d3bf6a328a1ef3e23514dca61/original.jpg
+    sha256: fd8dbd764c0e03827507aa5184e9b1d956adcb9d3bf6a328a1ef3e23514dca61
+    mime: image/jpeg
+    bytes: 613162
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/DGH_002_Priess.jpg

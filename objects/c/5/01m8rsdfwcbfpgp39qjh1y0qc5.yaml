@@ -1,0 +1,14 @@
+id: 01m8rsdfwcbfpgp39qjh1y0qc5
+type: object:image
+title: Radfahren 009
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren_009.jpg
+    path: files/07/24/072434c6effa9cb0e9d658b742068d2af9ad486b9800d9a48f1c8463e1ea9bc2/original.jpg
+    sha256: 072434c6effa9cb0e9d658b742068d2af9ad486b9800d9a48f1c8463e1ea9bc2
+    mime: image/jpeg
+    bytes: 95183
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_009.jpg

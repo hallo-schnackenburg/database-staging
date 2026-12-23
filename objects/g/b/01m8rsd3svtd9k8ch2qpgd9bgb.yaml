@@ -1,0 +1,14 @@
+id: 01m8rsd3svtd9k8ch2qpgd9bgb
+type: object:image
+title: PHOTO 2021 05 16 15 01 13
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: PHOTO-2021-05-16-15-01-13.jpg
+    path: files/f2/ba/f2baceb8b98fb192658a990f461e10faaef9a8c92deca084613fa890f53817d6/original.jpg
+    sha256: f2baceb8b98fb192658a990f461e10faaef9a8c92deca084613fa890f53817d6
+    mime: image/jpeg
+    bytes: 171340
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/PHOTO-2021-05-16-15-01-13.jpg

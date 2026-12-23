@@ -1,0 +1,16 @@
+id: 01m8rsdetdcb23axwt4cj3gsm8
+type: object:image
+title: Threema 20211028 200929800
+alt: Der Aland © Stephan Prieß
+caption: Der Aland © Stephan Prieß
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: threema-20211028-200929800.jpg
+    path: files/c1/6d/c16d8941982988d9e03b7a2dc623c52d1647bd50574c5ae52f37efff1f127d24/original.jpg
+    sha256: c16d8941982988d9e03b7a2dc623c52d1647bd50574c5ae52f37efff1f127d24
+    mime: image/jpeg
+    bytes: 457074
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/threema-20211028-200929800.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdqwj43kbyf1jsj9dq5ky
+type: object:image
+title: Turmuhr Von C. Heuser Elberfeld 1902
+alt: Turmuhr von Carl Heuser, Elberfeld, 1902 ©Stephan Prieß 2025
+caption: Turmuhr von Carl Heuser, Elberfeld, 1902 ©Stephan Prieß 2025
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Turmuhr-von-C.-Heuser-Elberfeld-1902.jpg
+    path: files/95/0d/950d82b9c4dc4ff30eade1da0b854772c66e6650febb66e93faa6aff620a0604/original.jpg
+    sha256: 950d82b9c4dc4ff30eade1da0b854772c66e6650febb66e93faa6aff620a0604
+    mime: image/jpeg
+    bytes: 608435
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/03/Turmuhr-von-C.-Heuser-Elberfeld-1902.jpg

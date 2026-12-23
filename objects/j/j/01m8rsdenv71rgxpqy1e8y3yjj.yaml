@@ -1,0 +1,14 @@
+id: 01m8rsdenv71rgxpqy1e8y3yjj
+type: object:image
+title: 20250824 144447
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20250824_144447.jpg
+    path: files/5b/a3/5ba37919e9ecc61628b40710bbe7f95b8036b4172fbbc3aa9ba0916c10dc531e/original.jpg
+    sha256: 5ba37919e9ecc61628b40710bbe7f95b8036b4172fbbc3aa9ba0916c10dc531e
+    mime: image/jpeg
+    bytes: 601314
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20250824_144447.jpg

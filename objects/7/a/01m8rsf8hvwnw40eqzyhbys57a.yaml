@@ -1,0 +1,14 @@
+id: 01m8rsf8hvwnw40eqzyhbys57a
+type: object:image
+title: Fitnesspark Schaefer 21
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark_Schaefer-21.jpg
+    path: files/93/9c/939c163fe4b0487d52677c779d5a8ef8bc3eb01a445b8e957ea50f2acb5f97e5/original.jpg
+    sha256: 939c163fe4b0487d52677c779d5a8ef8bc3eb01a445b8e957ea50f2acb5f97e5
+    mime: image/jpeg
+    bytes: 611354
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark_Schaefer-21.jpg

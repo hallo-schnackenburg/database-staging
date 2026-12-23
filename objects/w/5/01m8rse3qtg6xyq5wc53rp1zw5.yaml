@@ -1,0 +1,14 @@
+id: 01m8rse3qtg6xyq5wc53rp1zw5
+type: object:image
+title: Schnackenburg Lage 0000 Radfahren 6
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-lage-_0000_Radfahren-6.jpg
+    path: files/98/e4/98e4abf44d49a46c8bdf6cb6d1419611a070c55614183ee3ba9cbcf01dd7352a/original.jpg
+    sha256: 98e4abf44d49a46c8bdf6cb6d1419611a070c55614183ee3ba9cbcf01dd7352a
+    mime: image/jpeg
+    bytes: 130676
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-lage-_0000_Radfahren-6.jpg

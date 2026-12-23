@@ -1,0 +1,12 @@
+id: 01macwj2djcvqcxdn9cg3f8qvr
+type: place:street
+name:
+  - value: "Kirchstraße"
+parent:
+  - value: 01maa7nvebdge0y95ds7a0bete
+location:
+  lat: 53.0370491
+  lon: 11.5651021
+description: Straße in Schnackenburg (Elbe), Landkreis Lüchow-Dannenberg, Niedersachsen.
+tags:
+  - Straße

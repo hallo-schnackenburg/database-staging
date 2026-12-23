@@ -1,0 +1,15 @@
+id: 01m8yrf2va0dvb0m8jvnzykd8t
+type: place:building
+use:
+  - value: town_hall
+name:
+  - value: Stadtbüro
+parent:
+  - value: 01macwj2abfm09gsbm1mxqpcwg
+location:
+  lat: 53.03808
+  lon: 11.56533
+address: Elbstraße 9, 29493 Schnackenburg
+description: Das Stadtbüro der Stadt Schnackenburg in der Elbstraße 9.
+tags:
+  - Verwaltung

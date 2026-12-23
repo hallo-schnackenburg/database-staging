@@ -1,0 +1,11 @@
+id: 01maa7rg3qy2qzavy0ghdzjyp4
+type: place:locality:joint_municipality
+parent:
+  - value: 01maa7q9xkzqdme764ew2npx00
+name:
+  - value: Amt Lenzen-Elbtalaue
+description: Amt im Landkreis Prignitz, Brandenburg, 1992 gebildet. Es fasst als
+  Verwaltungsverbund heute vier Gemeinden zusammen.
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Amt_Lenzen-Elbtalaue

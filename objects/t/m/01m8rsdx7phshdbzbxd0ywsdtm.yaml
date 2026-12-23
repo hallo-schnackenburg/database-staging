@@ -1,0 +1,16 @@
+id: 01m8rsdx7phshdbzbxd0ywsdtm
+type: object:image
+title: Infrastruktur 003 Priess
+alt: Fährüberfahrt nach Schnackenburg
+caption: Fährüberfahrt nach Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Infrastruktur_003_Priess.jpg
+    path: files/18/a4/18a45c391304ffc9b76b697edcf13040f15ca9468f10ee8ab29ebafcc0f168f5/original.jpg
+    sha256: 18a45c391304ffc9b76b697edcf13040f15ca9468f10ee8ab29ebafcc0f168f5
+    mime: image/jpeg
+    bytes: 613490
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Infrastruktur_003_Priess.jpg

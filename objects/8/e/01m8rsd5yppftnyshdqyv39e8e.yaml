@@ -1,0 +1,14 @@
+id: 01m8rsd5yppftnyshdqyv39e8e
+type: object:image
+title: Elbe 5 000
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Elbe-5_000.jpg
+    path: files/66/d6/66d6869b4b58fe1142a00561a89cea67858f98d662b02f038258728772280f3a/original.jpg
+    sha256: 66d6869b4b58fe1142a00561a89cea67858f98d662b02f038258728772280f3a
+    mime: image/jpeg
+    bytes: 602343
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Elbe-5_000.jpg

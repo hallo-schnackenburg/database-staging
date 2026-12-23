@@ -1,0 +1,14 @@
+id: 01m8rsdtm7x4swb9yhbpddyp4r
+type: object:image
+title: Storchennest
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Storchennest.png
+    path: files/92/bc/92bc357522ec1d2f01aafa3e7e2ea4c411436e0c3a44b7c600d337d7110fe232/original.png
+    sha256: 92bc357522ec1d2f01aafa3e7e2ea4c411436e0c3a44b7c600d337d7110fe232
+    mime: image/png
+    bytes: 1490171
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Storchennest.png

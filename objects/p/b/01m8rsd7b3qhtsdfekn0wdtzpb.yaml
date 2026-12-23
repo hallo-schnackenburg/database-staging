@@ -1,0 +1,16 @@
+id: 01m8rsd7b3qhtsdfekn0wdtzpb
+type: object:image
+title: "Hafen 3"
+alt: "Hafenbau 1965 (Quelle: Kreismedienarchiv / Wendland-Archiv)"
+caption: "Hafenbau 1965 (Quelle: Kreismedienarchiv / Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen-3.jpeg
+    path: files/fd/c4/fdc4a8d0d5bcc09f4c3ba6a631f0263448da32dae72d907b26fd05a45a56f55d/original.jpg
+    sha256: fdc4a8d0d5bcc09f4c3ba6a631f0263448da32dae72d907b26fd05a45a56f55d
+    mime: image/jpeg
+    bytes: 367934
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen-3.jpeg

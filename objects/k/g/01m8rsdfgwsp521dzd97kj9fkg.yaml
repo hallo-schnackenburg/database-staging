@@ -1,0 +1,16 @@
+id: 01m8rsdfgwsp521dzd97kj9fkg
+type: object:image
+title: Radfahren 04
+alt: E-Bike-Ladestationen am Grenzlandmuseum und an der Alten Poststelle
+caption: E-Bike-Ladestationen am Grenzlandmuseum und an der Alten Poststelle
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren_04.png
+    path: files/5a/5c/5a5c5b302450c966d81e3819c2ca34e5a8701d867477ffcd4b4e369306bcef19/original.png
+    sha256: 5a5c5b302450c966d81e3819c2ca34e5a8701d867477ffcd4b4e369306bcef19
+    mime: image/png
+    bytes: 42166
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_04.png

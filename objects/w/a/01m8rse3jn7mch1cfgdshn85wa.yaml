@@ -1,0 +1,14 @@
+id: 01m8rse3jn7mch1cfgdshn85wa
+type: object:image
+title: Schnackenburg Lage 0005 Auenlandschaft 26
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-lage-_0005_Auenlandschaft-26.jpg
+    path: files/37/a3/37a35cef1f83f8258bcf281c64948bdceaaef42cd7f068b36989d8d3ef92b9de/original.jpg
+    sha256: 37a35cef1f83f8258bcf281c64948bdceaaef42cd7f068b36989d8d3ef92b9de
+    mime: image/jpeg
+    bytes: 114823
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-lage-_0005_Auenlandschaft-26.jpg

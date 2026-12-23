@@ -1,0 +1,16 @@
+id: 01m8rsdcmwjhn353ef9mc4s4r6
+type: object:image
+title: Angeln 003 Priess
+alt: Schnackenburger Hafen
+caption: Schnackenburger Hafen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Angeln_003_Priess.jpg
+    path: files/d4/40/d440fbcff9b3824daa2b5307620ca37e8e80584f11b2552b59ec2384994dc1a3/original.jpg
+    sha256: d440fbcff9b3824daa2b5307620ca37e8e80584f11b2552b59ec2384994dc1a3
+    mime: image/jpeg
+    bytes: 604357
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Angeln_003_Priess.jpg

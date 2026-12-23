@@ -1,0 +1,14 @@
+id: 01m8rsd66nxpj284dxex70cq1r
+type: object:image
+title: Regionale Lebensmittel 003 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Regionale-Lebensmittel_003-1.jpg
+    path: files/40/42/404207a29ddc2949418de86ba318b1b628bc0ed6124f1a32dc6c1581de90c5e9/original.jpg
+    sha256: 404207a29ddc2949418de86ba318b1b628bc0ed6124f1a32dc6c1581de90c5e9
+    mime: image/jpeg
+    bytes: 19124
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Regionale-Lebensmittel_003-1.jpg

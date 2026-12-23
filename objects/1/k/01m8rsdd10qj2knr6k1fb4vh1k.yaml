@@ -1,0 +1,16 @@
+id: 01m8rsdd10qj2knr6k1fb4vh1k
+type: object:image
+title: Schnackenburg ©JSlomka Badesee
+alt: Baden im Gartower See
+caption: Baden im Gartower See
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg_©JSlomka_badesee.jpg
+    path: files/5e/b1/5eb1056106b05f321b4d43c67d907f920357f764e79ab7087c1034fa74f626e7/original.jpg
+    sha256: 5eb1056106b05f321b4d43c67d907f920357f764e79ab7087c1034fa74f626e7
+    mime: image/jpeg
+    bytes: 242909
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg_©JSlomka_badesee.jpg

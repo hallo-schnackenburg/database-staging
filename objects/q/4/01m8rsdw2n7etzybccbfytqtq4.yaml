@@ -1,0 +1,14 @@
+id: 01m8rsdw2n7etzybccbfytqtq4
+type: object:image
+title: Jirjahlke 01
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Jirjahlke_01.jpg
+    path: files/b7/61/b761a9323b82f62ec218fd10dd303540568d6a0fde94aec87fb507146a35b0e8/original.jpg
+    sha256: b761a9323b82f62ec218fd10dd303540568d6a0fde94aec87fb507146a35b0e8
+    mime: image/jpeg
+    bytes: 95121
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/10/Jirjahlke_01.jpg

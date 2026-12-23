@@ -1,0 +1,16 @@
+id: 01m8rsf5x3ejs60ppb5k89ata6
+type: object:image
+title: Fahnenweihe 1961 04 Scaled 1
+alt: Fahnenweihe 1961 ©Schifferbrüderschaft Schnackenburg
+caption: Fahnenweihe 1961 ©Schifferbrüderschaft Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fahnenweihe_1961_04-scaled-1.webp
+    path: files/7c/41/7c4155b1c82aa525e4b0047a5dded8e1bbf41e0bf3569a4b70378ea5119f8eb5/original.webp
+    sha256: 7c4155b1c82aa525e4b0047a5dded8e1bbf41e0bf3569a4b70378ea5119f8eb5
+    mime: image/webp
+    bytes: 336700
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/04/Fahnenweihe_1961_04-scaled-1.webp

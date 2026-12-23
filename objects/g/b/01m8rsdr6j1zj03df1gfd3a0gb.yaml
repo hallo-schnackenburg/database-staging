@@ -1,0 +1,14 @@
+id: 01m8rsdr6j1zj03df1gfd3a0gb
+type: object:image
+title: Gartenstrasse
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartenstrasse.jpeg
+    path: files/ee/33/ee3335d33e57b50a4b12dd11eec086853697844b3e12a7556d5c4f8367318fd3/original.jpg
+    sha256: ee3335d33e57b50a4b12dd11eec086853697844b3e12a7556d5c4f8367318fd3
+    mime: image/jpeg
+    bytes: 309433
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Gartenstrasse.jpeg

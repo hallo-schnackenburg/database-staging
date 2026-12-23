@@ -1,0 +1,16 @@
+id: 01m8rsdxz97z0jccavw87myxf6
+type: object:image
+title: Schnackenburg Oehlmuehle Web 1
+alt: Karola Marquardt beim Pressen der Saaten ©privat
+caption: Karola Marquardt beim Pressen der Saaten ©privat
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-oehlmuehle-web-1.jpg
+    path: files/56/1d/561d201b65b9ea0c1351f6f1f9d6bc50becfb72d853aed788aa02c38c741692d/original.jpg
+    sha256: 561d201b65b9ea0c1351f6f1f9d6bc50becfb72d853aed788aa02c38c741692d
+    mime: image/jpeg
+    bytes: 69019
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-oehlmuehle-web-1.jpg

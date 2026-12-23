@@ -1,0 +1,14 @@
+id: 01m8rsdvtjsp7g7yadk8q9svv1
+type: object:image
+title: Bauernstuben
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bauernstuben.jpg
+    path: files/9b/d1/9bd17027c5c77fccc8db4b8e6a81eff60fd96ac51e0f8d0eaaf3b36f7f7617ef/original.jpg
+    sha256: 9bd17027c5c77fccc8db4b8e6a81eff60fd96ac51e0f8d0eaaf3b36f7f7617ef
+    mime: image/jpeg
+    bytes: 101724
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bauernstuben.jpg

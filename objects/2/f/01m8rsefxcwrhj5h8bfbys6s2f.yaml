@@ -1,0 +1,14 @@
+id: 01m8rsefxcwrhj5h8bfbys6s2f
+type: object:image
+title: Virtueller Stadtrundgang 02
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Virtueller-Stadtrundgang_02.jpg
+    path: files/e4/6a/e46ae7f6c9991837ac25b21a08bc90aa9dfe31e6f8242531647dc4cbb0c6214a/original.jpg
+    sha256: e46ae7f6c9991837ac25b21a08bc90aa9dfe31e6f8242531647dc4cbb0c6214a
+    mime: image/jpeg
+    bytes: 41295
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_02.jpg

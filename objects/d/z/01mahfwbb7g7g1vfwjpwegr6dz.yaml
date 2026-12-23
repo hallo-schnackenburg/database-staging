@@ -1,0 +1,28 @@
+id: "01mahfwbb7g7g1vfwjpwegr6dz"
+type: "object:image"
+title: "Tamandua!"
+license: "cc_by"
+parent: "01m9kq4c9bn8tpp1r597vxbptx"
+owner: "01m9kq4c9b4q955g7mrpact59c"
+uploaded:
+  at: "2026-12-23"
+files:
+  - role: "main"
+    original_name: "tamandua-face.png"
+    path: "files/01m9kq4c9b4q955g7mrpact59c/5f7d400143bab789b6d55b26ff73a2607bf371a0a00ad860cf8c24d1ec1b629d/original.png"
+    sha256: "5f7d400143bab789b6d55b26ff73a2607bf371a0a00ad860cf8c24d1ec1b629d"
+    mime: "image/png"
+    bytes: 893251
+    width: 876
+    height: 807
+    variants:
+      - kind: "preview"
+        path: "files/01m9kq4c9b4q955g7mrpact59c/5f7d400143bab789b6d55b26ff73a2607bf371a0a00ad860cf8c24d1ec1b629d/preview-400.5b509a34b773.jpg"
+        sha256: "5b509a34b7737cec95702c291f92fbfbada85688c625892d684c0b919eaa6b6b"
+        mime: "image/jpeg"
+        bytes: 39363
+        width: 400
+        height: 368
+        generator:
+          name: "browser-canvas"
+          version: "2"

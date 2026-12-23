@@ -1,0 +1,14 @@
+id: 01m8rsdw59qtsxcz03xsra6j7j
+type: object:image
+title: Jaap
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Jaap.jpg
+    path: files/24/69/24693a934108b70da22b9d512d2916c884950b5184dcdc1cefed6745ec3f1ce0/original.jpg
+    sha256: 24693a934108b70da22b9d512d2916c884950b5184dcdc1cefed6745ec3f1ce0
+    mime: image/jpeg
+    bytes: 150844
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Jaap.jpg

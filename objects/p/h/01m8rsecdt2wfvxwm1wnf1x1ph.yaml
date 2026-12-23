@@ -1,0 +1,16 @@
+id: 01m8rsecdt2wfvxwm1wnf1x1ph
+type: object:image
+title: Schubertiaden 004 Lee
+alt: Atmosphäre ©Mafalda Lee
+caption: Atmosphäre ©Mafalda Lee
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schubertiaden_004_Lee.jpg
+    path: files/9a/48/9a488c222089cafd53dd223198ea049d6b182bca68349e0e93a1a5ba7d03e0a7/original.jpg
+    sha256: 9a488c222089cafd53dd223198ea049d6b182bca68349e0e93a1a5ba7d03e0a7
+    mime: image/jpeg
+    bytes: 599594
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schubertiaden_004_Lee.jpg

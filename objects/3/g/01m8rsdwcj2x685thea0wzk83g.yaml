@@ -1,0 +1,14 @@
+id: 01m8rsdwcj2x685thea0wzk83g
+type: object:image
+title: Heidehaus 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Heidehaus-1.jpg
+    path: files/5a/b3/5ab3763e2c6835ba6d670bf71e9a3d77951367bef76d892cd96cc4cf6bd4338a/original.jpg
+    sha256: 5ab3763e2c6835ba6d670bf71e9a3d77951367bef76d892cd96cc4cf6bd4338a
+    mime: image/jpeg
+    bytes: 13850
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Heidehaus-1.jpg

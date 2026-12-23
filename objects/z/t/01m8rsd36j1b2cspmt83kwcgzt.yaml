@@ -1,0 +1,14 @@
+id: 01m8rsd36j1b2cspmt83kwcgzt
+type: object:image
+title: 04 1 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 04-1-1.png
+    path: files/39/ef/39efaa08c95a7aeae6b99456f478402629fdbeef5b78cf216bf979045394b757/original.png
+    sha256: 39efaa08c95a7aeae6b99456f478402629fdbeef5b78cf216bf979045394b757
+    mime: image/png
+    bytes: 6681
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/04-1-1.png

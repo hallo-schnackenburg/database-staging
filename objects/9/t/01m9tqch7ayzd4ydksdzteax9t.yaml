@@ -1,0 +1,56 @@
+id: 01m9tqch7ayzd4ydksdzteax9t
+type: object:image:photo
+title: Verschneite Häuser und Felder im Abendlicht
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140120_0064_D.JPG
+    path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/original.jpg
+    sha256: 3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931
+    mime: image/jpeg
+    bytes: 11087872
+    captured_at: 2026-01-05T14:01:20+01:00
+    exif:
+      gps:
+        lat: 53.03846
+        lon: 11.56288
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: 0
+      yaw: 173
+      height: 98.2
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/preview-400.a2d6e9d524f1.jpg
+        sha256: a2d6e9d524f1273839d608d853e7ca0af1c0621bef1d4396f5447a922ede2bac
+        mime: image/jpeg
+        bytes: 37476
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/web-2000.61ccb26221c5.jpg
+        sha256: 61ccb26221c526b6142f28927c4643b09fe8111a4470ba606667ea633d39b879
+        mime: image/jpeg
+        bytes: 567600
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Luftaufnahme zeigt eine Ansammlung von Häusern und Baumgruppen, rundherum liegen weite, schneebedeckte Felder. Der Himmel ist wolkig, am Horizont scheint die Abendsonne. Das Foto entstand am 5. Januar 2026 mit einer Drohne (DJI) und gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder unter einem Abendhimmel."
+alt: Luftbild einer Siedlung mit Häusern und Bäumen, umgeben von schneebedeckten Feldern. Darüber ein Himmel mit Wolken und tief stehender Sonne.
+tags:
+  - Natur
+  - Luftaufnahme
+  - Winter
+  - Drohne
+checked:
+  at: 2026-12-20

@@ -1,0 +1,10 @@
+id: 01m9b580rhy3cs5gkeddkdmgek
+type: place:square
+name:
+  - value: "Schützenplatz"
+location:
+  lat: 53.043187
+  lon: 11.552812
+address: Am Schützenplatz, 29493 Schnackenburg
+parent:
+  - value: 01maa7nvebdge0y95ds7a0bete

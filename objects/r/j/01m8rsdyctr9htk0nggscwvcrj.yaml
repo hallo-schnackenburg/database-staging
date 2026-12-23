@@ -1,0 +1,16 @@
+id: 01m8rsdyctr9htk0nggscwvcrj
+type: object:image
+title: Hoehbeck 002 Priess
+alt: Aussichtsturm an der Schwedenschanze
+caption: Aussichtsturm an der Schwedenschanze
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hoehbeck_002_Priess.jpg
+    path: files/99/7f/997f82478dd93c447dc13ba00740eaa3b6035ed14bf32d4092ef5e5f2ef3b67d/original.jpg
+    sha256: 997f82478dd93c447dc13ba00740eaa3b6035ed14bf32d4092ef5e5f2ef3b67d
+    mime: image/jpeg
+    bytes: 593047
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hoehbeck_002_Priess.jpg

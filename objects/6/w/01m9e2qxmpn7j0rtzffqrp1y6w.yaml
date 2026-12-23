@@ -1,0 +1,52 @@
+id: 01m9e2qxmpn7j0rtzffqrp1y6w
+type: object:image:photo
+title: Andrea Rosowski
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0806.jpeg
+    path: files/d9/f1/d9f1b5dcab822769ec6f7499f23c5cd3b084034678a6d8518f8796e55dcefa0e/original.jpeg
+    sha256: d9f1b5dcab822769ec6f7499f23c5cd3b084034678a6d8518f8796e55dcefa0e
+    mime: image/jpeg
+    bytes: 1381733
+    captured_at: 2026-12-05T16:52:36+01:00
+    exif:
+      gps:
+        lat: 53.03893
+        lon: 11.55626
+      camera: Apple iPhone 13 Pro Max
+    width: 3024
+    height: 4032
+    variants:
+      - kind: preview
+        path: files/d9/f1/d9f1b5dcab822769ec6f7499f23c5cd3b084034678a6d8518f8796e55dcefa0e/preview-400.c3d689ef2937.jpg
+        sha256: c3d689ef29377950f3ede09535c723dc522f3ebc32557a56875d0ffced0ca5f2
+        mime: image/jpeg
+        bytes: 34460
+        width: 300
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/d9/f1/d9f1b5dcab822769ec6f7499f23c5cd3b084034678a6d8518f8796e55dcefa0e/web-2000.4edd26121f92.jpg
+        sha256: 4edd26121f9279a2292eb789c6d71f9b6ae12d98ef7f5e4cd36d101dd13d3364
+        mime: image/jpeg
+        bytes: 422420
+        width: 1500
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Andrea Rosowski im Porträt bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Lächelnde Andrea Rosowski mit Brille und halblangem hellem Haar vor einer cremefarbenen Wand.
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+about:
+  - 01m8yrf2v982k4z0v7ec91g2ns
+checked:
+  at: 2026-12-18

@@ -1,0 +1,16 @@
+id: 01m8rsd4ht3hyqjmx1cwa67g2m
+type: object:image
+title: PHOTO 2021 05 16 14 38 46
+alt: Außenanlage des Grenzlandmuseums Schnackenburg
+caption: Außenanlage des Grenzlandmuseums Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: PHOTO-2021-05-16-14-38-46.jpg
+    path: files/15/ee/15eecf2bc41ba5781765e15d17431ddd93b64fc2e813ebbacb48ac011bcdbdb2/original.jpg
+    sha256: 15eecf2bc41ba5781765e15d17431ddd93b64fc2e813ebbacb48ac011bcdbdb2
+    mime: image/jpeg
+    bytes: 127169
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/PHOTO-2021-05-16-14-38-46.jpg

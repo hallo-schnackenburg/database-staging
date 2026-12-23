@@ -1,0 +1,38 @@
+id: 01m8yrf2va4sm4ekgzm020pjbc
+type: content
+title: Aussichtstürme
+parent: 01m8yrf2vb3swgc79jj811pbpc
+published_at: 2025-01-14T00:00:00+01:00
+text:
+  body: |
+    ## Mit Rundumblick
+
+    ![Blick vom Aussichtsturm am Hafen](object:01m8rsdcscjxwhshxw2gb45v2w)
+
+    ### Panoramablick über Schnackenburg und Elbtalaue
+
+    Von der 14 Meter hohen Plattform des Schnackenburger Aussichtsturms genießt man herrliche Landschaftseindrücke aus der Vogelperspektive. Ein Rundum-Blick auf die Elbe und die Elbtalaue bis nach Brandenburg und Sachsen-Anhalt, den ehemaligen Grenzstreifen, die Alandniederung und die historische Stadt Schnackenburg mit ihrem Sportboothafen lassen die Sinne schweifen. Auch zur Vogelbeobachtung ist der in die Umgebung perfekt integrierte hölzerne Turm bestens geeignet.
+
+    #### Blick in die damalige DDR
+
+    Bereits in den 1970er Jahren gab es in Niedersachsen entlang der Elbe mehrere Aussichtstürme, die einen Blick in die damalige DDR erlaubten. Diese Türme waren mit der Zeit in die Jahre gekommen. Im Rahmen eines Projektes des Biosphärenreservats Niedersächsische Elbtalaue wurden diese 2010 durch neue höhere Aussichtstürme ersetzt. Der Aussichtsturm in Schnackenburg stand schon immer an der heutigen Stelle auf der Deichkrone am Hafen. Der alte Turm war lediglich acht Meter hoch und somit sechs Meter kleiner als der heutige Turm. Weitere Aussichtstürme dieser Art befinden sich auf dem Höhbeck an der Schwedenschanze und in Grippel.
+
+    ![Aussichtsturm am Hafen](object:01m8rsdcv9aqezmxrj2k3x0w3e)
+
+    ![Blick vom Aussichtsturm an der Schwedenschanze](object:01m8rsdcyew87y8swrk9bt3cvv)
+
+    #### Vogelbeobachtung
+
+    Speziell zur Vogelbeobachtung oder einfach nur zum Genießen der wunderschönen Landschaft aus der Vogelperspektive sind die Aussichtsplattform am Wrechowpolder neben der Gedenkstätte Stresow und der Bahlsen Turm in der Seegeniederung von Nienwalde hervorragend geeignet.
+  teaser: |
+    Von der 14 Meter hohen Plattform des Schnackenburger Aussichtsturms genießt man herrliche Landschaftseindrücke aus der Vogelperspektive
+tags:
+  - Natur
+  - Schnackenburg
+objects:
+  - 01m8rsdcscjxwhshxw2gb45v2w
+  - 01m8rsdcv9aqezmxrj2k3x0w3e
+  - 01m8rsdcyew87y8swrk9bt3cvv
+import:
+  from: wordpress
+  id: "2038"

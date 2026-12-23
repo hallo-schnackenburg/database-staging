@@ -1,0 +1,16 @@
+id: 01m8rsdgk08t0hxqfb9m0xv42k
+type: object:image
+title: Schnackenburg Neowise MG 4072 ©jslomka Web
+alt: Komet Neowise ©jslomka
+caption: Komet Neowise ©jslomka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-neowise_MG_4072-©jslomka-web.jpg
+    path: files/0b/72/0b72548762c998aed7b76ce4558976cbca623fb76122b46c42a194cb3e5e5460/original.jpg
+    sha256: 0b72548762c998aed7b76ce4558976cbca623fb76122b46c42a194cb3e5e5460
+    mime: image/jpeg
+    bytes: 23862
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-neowise_MG_4072-©jslomka-web.jpg

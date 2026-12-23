@@ -1,0 +1,52 @@
+id: 01m9e2qxjgjt0cz9c0x8s67kv8
+type: object:image:photo
+title: Vortrag Stephan Prieß
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0797.jpeg
+    path: files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/original.jpeg
+    sha256: 6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66
+    mime: image/jpeg
+    bytes: 2058771
+    captured_at: 2026-12-05T16:11:54+01:00
+    exif:
+      gps:
+        lat: 53.03965
+        lon: 11.5648
+      camera: Apple iPhone 13 Pro Max
+    width: 4032
+    height: 3024
+    variants:
+      - kind: preview
+        path: files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/preview-400.fd2ac013baaa.jpg
+        sha256: fd2ac013baaa2156bf8660abe3c56d3a8d9bc8ad3ce013aadea070756030c860
+        mime: image/jpeg
+        bytes: 55188
+        width: 400
+        height: 300
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/web-2000.b874de40425f.jpg
+        sha256: b874de40425fcad5cc6118a3300ddc5595098010bd729e22bde54ea92e0bd4e9
+        mime: image/jpeg
+        bytes: 678101
+        width: 2000
+        height: 1500
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Vortrag Stephan Prieß und Gäste der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Blick über die Köpfe der sitzenden Gäste in einen Saal mit orangefarbenen Vorhängen und Sternen als Dekoration. Vorne steht eine Person vor einer Leinwand.
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+about:
+  - 01m9e2sar57rqg35h3507frbct
+checked:
+  at: 2026-12-18

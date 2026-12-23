@@ -1,0 +1,16 @@
+id: 01m8rsdgrsn96kdnhpx9yztc83
+type: object:image
+title: "Vogelbeobachtung 002 Krauss"
+alt: "Kraniche vor den Toren der Stadt (Foto: Thomas Krauß)"
+caption: "Kraniche vor den Toren der Stadt (Foto: Thomas Krauß)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Vogelbeobachtung_002_Krauss.jpg
+    path: files/68/b2/68b2b57717b7fd00b309cde2368311da09928129770f63269be22c5a28671956/original.jpg
+    sha256: 68b2b57717b7fd00b309cde2368311da09928129770f63269be22c5a28671956
+    mime: image/jpeg
+    bytes: 614182
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Vogelbeobachtung_002_Krauss.jpg

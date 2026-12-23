@@ -1,0 +1,14 @@
+id: 01m8rse4ynbk6spc5d3rrgh8rb
+type: object:image
+title: WhatsApp Image 2026 05 20 At 21.02.34
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: WhatsApp-Image-2026-05-20-at-21.02.34.jpeg
+    path: files/8a/3e/8a3eef2476d9378e46b6492dab26ff0d16709c0006ce312bcd4191deaa7efa9d/original.jpg
+    sha256: 8a3eef2476d9378e46b6492dab26ff0d16709c0006ce312bcd4191deaa7efa9d
+    mime: image/jpeg
+    bytes: 260821
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-20-at-21.02.34.jpeg

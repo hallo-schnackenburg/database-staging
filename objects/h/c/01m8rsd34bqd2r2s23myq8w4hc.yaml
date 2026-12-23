@@ -1,0 +1,14 @@
+id: 01m8rsd34bqd2r2s23myq8w4hc
+type: object:image
+title: Stars
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: stars.png
+    path: files/2c/75/2c751fe4f47730bbf1dd615b62c27d52c07912fb4fa6ef18c53d3b8a47f6121e/original.png
+    sha256: 2c751fe4f47730bbf1dd615b62c27d52c07912fb4fa6ef18c53d3b8a47f6121e
+    mime: image/png
+    bytes: 3343
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/stars.png

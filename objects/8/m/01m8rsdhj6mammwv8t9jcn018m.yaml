@@ -1,0 +1,16 @@
+id: 01m8rsdhj6mammwv8t9jcn018m
+type: object:image
+title: Wandern 2
+alt: Landwirtschaftlich geprägte Kulturlandschaft für Ruhe und Erholungssuchende
+caption: Landwirtschaftlich geprägte Kulturlandschaft für Ruhe und Erholungssuchende
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wandern-2.jpg
+    path: files/34/ab/34ab494ee7455a7d1166d7cf3cbcbfef401fe4b1af5d7a08def846ee29cdfec0/original.jpg
+    sha256: 34ab494ee7455a7d1166d7cf3cbcbfef401fe4b1af5d7a08def846ee29cdfec0
+    mime: image/jpeg
+    bytes: 487769
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wandern-2.jpg

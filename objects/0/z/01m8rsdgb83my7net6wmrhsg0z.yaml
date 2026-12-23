@@ -1,0 +1,16 @@
+id: 01m8rsdgb83my7net6wmrhsg0z
+type: object:image
+title: Hafen 4 Web
+alt: Der Hafen von Schnackenburg
+caption: Der Hafen von Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen-4-web.jpg
+    path: files/b3/dc/b3dcb7459e8efdcb26da59e22ae059aabef80f989e9937109c90c4130909ca41/original.jpg
+    sha256: b3dcb7459e8efdcb26da59e22ae059aabef80f989e9937109c90c4130909ca41
+    mime: image/jpeg
+    bytes: 123882
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen-4-web.jpg

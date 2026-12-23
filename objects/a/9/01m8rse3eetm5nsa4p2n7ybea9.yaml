@@ -1,0 +1,16 @@
+id: 01m8rse3eetm5nsa4p2n7ybea9
+type: object:image
+title: Schnackenburg Lage 0001 Radfahren 5
+alt: Die Fähre Ilka
+caption: Die Fähre Ilka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-lage-_0001_Radfahren-5.jpg
+    path: files/7f/f8/7ff80d6194945fa44ef2ae3ee9f7fe6ad9d3ad22584b24f2c604964915c9f974/original.jpg
+    sha256: 7ff80d6194945fa44ef2ae3ee9f7fe6ad9d3ad22584b24f2c604964915c9f974
+    mime: image/jpeg
+    bytes: 215455
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-lage-_0001_Radfahren-5.jpg

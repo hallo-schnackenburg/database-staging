@@ -1,0 +1,14 @@
+id: 01m8rsege0n4fkw23vta9g4p9a
+type: object:image
+title: FAHNE FISH LOGO FINAL
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: FAHNE-FISH-LOGO-FINAL.jpg
+    path: files/e8/c9/e8c961f4b309de00ff9df1f78dbbe36797097c2388b19b7bdd40034a4866ae21/original.jpg
+    sha256: e8c961f4b309de00ff9df1f78dbbe36797097c2388b19b7bdd40034a4866ae21
+    mime: image/jpeg
+    bytes: 639194
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/FAHNE-FISH-LOGO-FINAL.jpg

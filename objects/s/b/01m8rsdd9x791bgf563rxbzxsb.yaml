@@ -1,0 +1,14 @@
+id: 01m8rsdd9x791bgf563rxbzxsb
+type: object:image
+title: Gartow 004 Priess
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartow_004_Priess.jpg
+    path: files/e4/60/e4607999ab1aa3008f3446f60c320b9710f56e31ed338c651eb6a779af12f617/original.jpg
+    sha256: e4607999ab1aa3008f3446f60c320b9710f56e31ed338c651eb6a779af12f617
+    mime: image/jpeg
+    bytes: 1081100
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_004_Priess.jpg

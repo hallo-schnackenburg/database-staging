@@ -1,0 +1,16 @@
+id: 01m8rseynkvtwa3fah61mmjvkg
+type: object:image
+title: EJZ 01 1
+alt: Stadterkundung mit der Future History App
+caption: Stadterkundung mit der Future History App
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: EJZ_01-1.jpg
+    path: files/0f/74/0f74a062492931e15ef77b658f9576e8c4c91713d5233e377d225323c44bfe33/original.jpg
+    sha256: 0f74a062492931e15ef77b658f9576e8c4c91713d5233e377d225323c44bfe33
+    mime: image/jpeg
+    bytes: 161615
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-1.jpg

@@ -1,0 +1,16 @@
+id: 01m8rsdp0qcxgmwjtyxvah7tds
+type: object:image
+title: "Holtorfer Kirche 001 Kayser"
+alt: "Holtorfer Kirche ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+caption: "Holtorfer Kirche ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Holtorfer-Kirche_001_Kayser.jpg
+    path: files/4d/47/4d47f2aa367556159ea2067e7a7f5c342df68103582adca45c6b4e96eb7b9668/original.jpg
+    sha256: 4d47f2aa367556159ea2067e7a7f5c342df68103582adca45c6b4e96eb7b9668
+    mime: image/jpeg
+    bytes: 612561
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorfer-Kirche_001_Kayser.jpg

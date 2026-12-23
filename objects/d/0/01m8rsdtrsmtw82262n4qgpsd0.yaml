@@ -1,0 +1,14 @@
+id: 01m8rsdtrsmtw82262n4qgpsd0
+type: object:image
+title: Unterkuenfte 009 Nagel
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Unterkuenfte_009_Nagel.jpg
+    path: files/04/8e/048e8534fcf0ae12324b74d699b217130bbcb4d49a851320de9329643c654522/original.jpg
+    sha256: 048e8534fcf0ae12324b74d699b217130bbcb4d49a851320de9329643c654522
+    mime: image/jpeg
+    bytes: 497396
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Unterkuenfte_009_Nagel.jpg

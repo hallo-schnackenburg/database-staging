@@ -1,0 +1,14 @@
+id: 01m8rsd30cmy1xcmkqdk53nhtx
+type: object:image
+title: Dots
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: dots.png
+    path: files/9a/24/9a24fa63aecc89683277e8e3e0f92f25c9b3a200dcc9a4e9f2bf16f2262ab930/original.png
+    sha256: 9a24fa63aecc89683277e8e3e0f92f25c9b3a200dcc9a4e9f2bf16f2262ab930
+    mime: image/png
+    bytes: 962
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/dots.png

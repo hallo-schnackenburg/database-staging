@@ -1,0 +1,15 @@
+id: 01m9d8jy2133fnk8939072ys6t
+type: place:locality:county
+name:
+  - value: Landkreis Lüchow-Dannenberg
+parent:
+  - value: 01m9d8jy1xkrxywwc38pynv525
+tags:
+  - Landkreis
+  - Wendland
+description: Landkreis im östlichsten Niedersachsen. Kreisstadt ist Lüchow
+  (Wendland), zweitgrößte Stadt ist Dannenberg (Elbe). Mitglied der
+  Metropolregion Hamburg.
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Landkreis_L%C3%BCchow-Dannenberg

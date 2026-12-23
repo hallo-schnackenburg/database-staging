@@ -1,0 +1,14 @@
+id: 01m8rsetbk7g0mkfszp760pm0v
+type: object:image
+title: Ovspende
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: ovspende.png
+    path: files/32/35/32359bf3d0b59adad0cf1b7f88ceee5705355a1b1ef255d5693912a68c5bd0c1/original.png
+    sha256: 32359bf3d0b59adad0cf1b7f88ceee5705355a1b1ef255d5693912a68c5bd0c1
+    mime: image/png
+    bytes: 21527
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/ovspende.png

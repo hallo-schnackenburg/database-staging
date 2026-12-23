@@ -1,0 +1,16 @@
+id: 01m8rsdm9hbrcbh69hr3fm89ra
+type: object:image
+title: 'Somogyfajsz 002'
+alt: '"Ein Schild zur Welt", Artikel aus der Zeitung "Somogyi Hirlap" vom 01.03.1993'
+caption: '"Ein Schild zur Welt", Artikel aus der Zeitung "Somogyi Hirlap" vom 01.03.1993'
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Somogyfajsz_002.png
+    path: files/1a/81/1a8176ccb38afa2c954b5e68b74a3ca55f8ecc97a7975720c930f94d4e1c13d5/original.png
+    sha256: 1a8176ccb38afa2c954b5e68b74a3ca55f8ecc97a7975720c930f94d4e1c13d5
+    mime: image/png
+    bytes: 235008
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Somogyfajsz_002.png

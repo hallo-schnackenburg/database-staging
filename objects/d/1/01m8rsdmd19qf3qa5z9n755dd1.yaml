@@ -1,0 +1,16 @@
+id: 01m8rsdmd19qf3qa5z9n755dd1
+type: object:image
+title: "Gummern 001"
+alt: "Gummern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze gegen die Altmark, Zeichner G. D. Michaelsen)"
+caption: "Gummern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze gegen die Altmark, Zeichner G. D. Michaelsen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gummern_001.jpg
+    path: files/7b/98/7b98eefd21e065d4ffaa8653473c4b901ba249782a7e2f967e3811357c9e3d02/original.jpg
+    sha256: 7b98eefd21e065d4ffaa8653473c4b901ba249782a7e2f967e3811357c9e3d02
+    mime: image/jpeg
+    bytes: 273893
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gummern_001.jpg

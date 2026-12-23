@@ -1,0 +1,14 @@
+id: 01m8rsdt3zv0treppk3qaqtac1
+type: object:image
+title: Poolzimmer
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Poolzimmer.jpg
+    path: files/b4/e6/b4e6870a0cd3560d86733c3465e96b808bc5285b8cea8c30293bd89983002509/original.jpg
+    sha256: b4e6870a0cd3560d86733c3465e96b808bc5285b8cea8c30293bd89983002509
+    mime: image/jpeg
+    bytes: 227042
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Poolzimmer.jpg

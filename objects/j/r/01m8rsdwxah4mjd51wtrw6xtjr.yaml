@@ -1,0 +1,16 @@
+id: 01m8rsdwxah4mjd51wtrw6xtjr
+type: object:image
+title: Immobilien 003
+alt: Stadt Schnackenburg Baugebiet schematische Abbildung
+caption: Stadt Schnackenburg Baugebiet schematische Abbildung
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Immobilien_003.jpg
+    path: files/27/e6/27e6fb4befe63885e90161fe23b400d7aa22f99c8ed4d22455f4f06823c9fa2b/original.jpg
+    sha256: 27e6fb4befe63885e90161fe23b400d7aa22f99c8ed4d22455f4f06823c9fa2b
+    mime: image/jpeg
+    bytes: 65593
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Immobilien_003.jpg

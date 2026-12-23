@@ -1,0 +1,16 @@
+id: 01m8rsdpsf10rvycscz2afy43k
+type: object:image
+title: "2fe562f4d80f3904b43bead64d2aec3273394091"
+alt: "Historische Postkarte (Quelle: Wendland-Archiv)"
+caption: "Historische Postkarte (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 2fe562f4d80f3904b43bead64d2aec3273394091.jpeg
+    path: files/e2/94/e294fc0c581adc6c647034417928deea60bfb1cbd025a2fc0842f542a867bf5c/original.jpg
+    sha256: e294fc0c581adc6c647034417928deea60bfb1cbd025a2fc0842f542a867bf5c
+    mime: image/jpeg
+    bytes: 545514
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2fe562f4d80f3904b43bead64d2aec3273394091.jpeg

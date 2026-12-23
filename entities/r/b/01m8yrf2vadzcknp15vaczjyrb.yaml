@@ -1,0 +1,15 @@
+id: 01m8yrf2vadzcknp15vaczjyrb
+type: place:locality
+name:
+  - value: Stresow
+location:
+  lat: 53.01013
+  lon: 11.56992
+postal_code: "39615"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Stresow_(Aulosen)
+parent:
+  - value: 01maa7sa5jzce5kh9m1b1tqhjk
+description: Ortsteil der Gemeinde Aland in der Verbandsgemeinde Seehausen,
+  Landkreis Stendal, Sachsen-Anhalt.

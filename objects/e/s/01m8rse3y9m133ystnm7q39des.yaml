@@ -1,0 +1,14 @@
+id: 01m8rse3y9m133ystnm7q39des
+type: object:image
+title: Adventsblasen 01
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Adventsblasen_01.png
+    path: files/06/d8/06d8a25151aecd8bfeb88a86749af458fb8652d81c0790102bd753f8d7147c5e/original.png
+    sha256: 06d8a25151aecd8bfeb88a86749af458fb8652d81c0790102bd753f8d7147c5e
+    mime: image/png
+    bytes: 219639
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Adventsblasen_01.png

@@ -1,0 +1,16 @@
+id: 01m8rsdmn92sqpwqvbkf7azrjq
+type: object:image
+title: "Gummern 002"
+alt: "Gummern 1928 (Quelle: Wendland-Archiv)"
+caption: "Gummern 1928 (Quelle: Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gummern_002.jpeg
+    path: files/81/a4/81a4ac577cfb730573395d6c934fdd21c6b7b59eadd146712c299730bed92084/original.jpg
+    sha256: 81a4ac577cfb730573395d6c934fdd21c6b7b59eadd146712c299730bed92084
+    mime: image/jpeg
+    bytes: 1081174
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gummern_002.jpeg

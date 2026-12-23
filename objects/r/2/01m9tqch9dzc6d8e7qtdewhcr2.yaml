@@ -1,0 +1,56 @@
+id: 01m9tqch9dzc6d8e7qtdewhcr2
+type: object:image:photo
+title: Elbe mit Buhnen im Schnee
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140322_0068_D.JPG
+    path: files/7e/86/7e86d9c053fbd42a07eda5e6663dd6f079c4202f27b289e97339f656bf3efe50/original.jpg
+    sha256: 7e86d9c053fbd42a07eda5e6663dd6f079c4202f27b289e97339f656bf3efe50
+    mime: image/jpeg
+    bytes: 10366976
+    captured_at: 2026-01-05T14:03:22+01:00
+    exif:
+      gps:
+        lat: 53.03875
+        lon: 11.56301
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -4.5
+      yaw: -69.5
+      height: 98.6
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/7e/86/7e86d9c053fbd42a07eda5e6663dd6f079c4202f27b289e97339f656bf3efe50/preview-400.8b1b3303c618.jpg
+        sha256: 8b1b3303c61846186f93695cf40f81a59d70678b510237aac7d7d54f79c8322b
+        mime: image/jpeg
+        bytes: 35835
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/7e/86/7e86d9c053fbd42a07eda5e6663dd6f079c4202f27b289e97339f656bf3efe50/web-2000.f1fb90ff54e5.jpg
+        sha256: f1fb90ff54e559bb6dd196daf19d2dc32bec54d6dc41bc710f56db5f5ee89ed6
+        mime: image/jpeg
+        bytes: 552709
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Drohnenaufnahme zeigt die Elbe im Winter. Am verschneiten Ufer ragen mehrere Buhnen in den Fluss, links liegen Häuser und Baumgruppen. Das Bild entstand am 5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie von 13 Aufnahmen.
+caption: Die Elbe mit Buhnen und verschneiter Uferlandschaft, Drohnenaufnahme vom 5. Januar 2026.
+alt: "Luftbild einer verschneiten Flusslandschaft: Ein breiter Fluss mit mehreren Buhnen am Ufer, links Häuser und Baumgruppen, darüber ein bewölkter Himmel."
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - Leben im Grünen
+checked:
+  at: 2026-12-20

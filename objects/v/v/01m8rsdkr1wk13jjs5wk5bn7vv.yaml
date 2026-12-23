@@ -1,0 +1,16 @@
+id: 01m8rsdkr1wk13jjs5wk5bn7vv
+type: object:image
+title: Bildschirmfoto 2025 01 12 Um 17.29.56
+alt: Jugendfeuerwehr Kapern bei einem Leistungs-Wettkampf
+caption: Jugendfeuerwehr Kapern bei einem Leistungs-Wettkampf
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bildschirmfoto-2025-01-12-um-17.29.56.png
+    path: files/67/2f/672f85a59c10c2410eab91a7dd0aa7ee27d74d0f7e7f5070d299a23e28c09247/original.png
+    sha256: 672f85a59c10c2410eab91a7dd0aa7ee27d74d0f7e7f5070d299a23e28c09247
+    mime: image/png
+    bytes: 3393016
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-12-um-17.29.56.png

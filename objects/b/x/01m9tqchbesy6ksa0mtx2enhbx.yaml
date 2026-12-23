@@ -1,0 +1,55 @@
+id: 01m9tqchbesy6ksa0mtx2enhbx
+type: object:image:photo
+title: Verschneite Landschaft im Gegenlicht
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105142136_0001_D.JPG
+    path: files/85/f1/85f195ba302998222099cf793bce41a6bdbe2e184378fcc4cd36c2aa2b40ff63/original.jpg
+    sha256: 85f195ba302998222099cf793bce41a6bdbe2e184378fcc4cd36c2aa2b40ff63
+    mime: image/jpeg
+    bytes: 10235904
+    captured_at: 2026-01-05T14:21:36+01:00
+    exif:
+      gps:
+        lat: 53.03859
+        lon: 11.56251
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: 0
+      yaw: -147.6
+      height: 98.9
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/85/f1/85f195ba302998222099cf793bce41a6bdbe2e184378fcc4cd36c2aa2b40ff63/preview-400.ca22f3531c3f.jpg
+        sha256: ca22f3531c3fc6b1a3abaca017eb38aa0dae19d205a217adfbadb97692a200a6
+        mime: image/jpeg
+        bytes: 33241
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/85/f1/85f195ba302998222099cf793bce41a6bdbe2e184378fcc4cd36c2aa2b40ff63/web-2000.9e9798cc5c76.jpg
+        sha256: 9e9798cc5c76be31b4f154cb3880f00412fccc5fc205ca09a4c4cb41dd6766eb
+        mime: image/jpeg
+        bytes: 533822
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Luftaufnahme zeigt weite, verschneite Felder und Wiesen mit Baumgruppen und einzelnen Gebäuden bis zum Horizont. Die Sonne steht tief am Himmel. Das Foto wurde am 5. Januar 2026 mit einer Drohne (DJI) aufgenommen.
+caption: Drohnenaufnahme einer verschneiten Landschaft mit tiefstehender Sonne, aufgenommen am 5. Januar 2026.
+alt: Blick aus der Luft auf weite, schneebedeckte Felder mit einzelnen Baumgruppen und Gebäuden. Links am Himmel steht die tiefe Sonne.
+tags:
+  - Natur
+  - Leben im Grünen
+  - Schnackenburg
+checked:
+  at: 2026-12-20

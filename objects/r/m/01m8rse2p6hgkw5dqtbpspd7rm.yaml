@@ -1,0 +1,16 @@
+id: 01m8rse2p6hgkw5dqtbpspd7rm
+type: object:image
+title: Stresow 003 Slomka
+alt: Nachbauten der Grenzbestigungsanlagen ©Jan Slomka
+caption: Nachbauten der Grenzbestigungsanlagen ©Jan Slomka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stresow_003_Slomka.jpg
+    path: files/92/16/9216855ee59b5f7c945faef6d70ee49b71a352defe03108be620814dbb5b0d1e/original.jpg
+    sha256: 9216855ee59b5f7c945faef6d70ee49b71a352defe03108be620814dbb5b0d1e
+    mime: image/jpeg
+    bytes: 410845
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stresow_003_Slomka.jpg

@@ -1,0 +1,14 @@
+id: 01m8rsdsy7stnqh3jz8x9ywngf
+type: object:image
+title: Fachwerkhaus
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fachwerkhaus.png
+    path: files/54/ad/54ad2d9ba9718a036b7cd7049b2e02bfbc77907f2e6848ca78f7ffa037aa79fc/original.png
+    sha256: 54ad2d9ba9718a036b7cd7049b2e02bfbc77907f2e6848ca78f7ffa037aa79fc
+    mime: image/png
+    bytes: 966808
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fachwerkhaus.png

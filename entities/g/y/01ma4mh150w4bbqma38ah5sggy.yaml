@@ -1,0 +1,15 @@
+id: 01ma4mh150w4bbqma38ah5sggy
+type: place:building
+name:
+  - value: Dorfgemeinschaftshaus
+address: Dorfstraße 24, 29493 Schnackenburg
+location:
+  lat: 53.0175568
+  lon: 11.5344111
+parent:
+  - value: 01m9d8k1wt2726v8zyebeasxtx
+description: Dorfgemeinschaftshaus im Ortsteil Kapern der Stadt Schnackenburg an
+  der Elbe, Landkreis Lüchow-Dannenberg, Niedersachsen.
+tags:
+  - Dorfgemeinschaftshaus
+  - Kapern

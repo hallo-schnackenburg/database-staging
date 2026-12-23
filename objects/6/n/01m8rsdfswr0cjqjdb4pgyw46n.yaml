@@ -1,0 +1,14 @@
+id: 01m8rsdfswr0cjqjdb4pgyw46n
+type: object:image
+title: Radfahren 008
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Radfahren_008.jpg
+    path: files/c7/45/c7454eb1968c8beb9a35456977791bbb66b11519872d203c2064e0fc8dc79ba4/original.jpg
+    sha256: c7454eb1968c8beb9a35456977791bbb66b11519872d203c2064e0fc8dc79ba4
+    mime: image/jpeg
+    bytes: 103617
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_008.jpg

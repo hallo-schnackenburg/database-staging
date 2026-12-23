@@ -1,0 +1,16 @@
+id: 01m8rse44ga7xg3y7vzhg7f6mf
+type: object:image
+title: "Adventskaffee 01"
+alt: "Veranstalter: Gemeinschaftshaus Kapern"
+caption: "Veranstalter: Gemeinschaftshaus Kapern"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Adventskaffee_01.jpg
+    path: files/35/79/35796a3e820b4a7ae28f3405f822fbaf8f7cd3bc1d197cd047be9072bf3309a2/original.jpg
+    sha256: 35796a3e820b4a7ae28f3405f822fbaf8f7cd3bc1d197cd047be9072bf3309a2
+    mime: image/jpeg
+    bytes: 235892
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Adventskaffee_01.jpg

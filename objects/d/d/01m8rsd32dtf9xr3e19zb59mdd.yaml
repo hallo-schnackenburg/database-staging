@@ -1,0 +1,14 @@
+id: 01m8rsd32dtf9xr3e19zb59mdd
+type: object:image
+title: Schnackenburg Favicon
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-favicon.png
+    path: files/17/fd/17fdff08e79e93f1a6f032a946098176dc94dcda81136e7628fa7b82e39fb32c/original.png
+    sha256: 17fdff08e79e93f1a6f032a946098176dc94dcda81136e7628fa7b82e39fb32c
+    mime: image/png
+    bytes: 65041
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-favicon.png

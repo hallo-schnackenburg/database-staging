@@ -1,0 +1,14 @@
+id: 01m8rsf1mbpnfmpxfyh0wnmjpk
+type: object:image
+title: Posaunenchor 001
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Posaunenchor_001.jpg
+    path: files/2c/79/2c79ad8a7549adba66ddb05f41bc2cba70cf553c8e08af74105f03683025e1f6/original.jpg
+    sha256: 2c79ad8a7549adba66ddb05f41bc2cba70cf553c8e08af74105f03683025e1f6
+    mime: image/jpeg
+    bytes: 570445
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/02/Posaunenchor_001.jpg

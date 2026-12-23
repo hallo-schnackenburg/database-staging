@@ -1,0 +1,16 @@
+id: 01m8rsd3q8hche64aprq33p6x9
+type: object:image
+title: Einheitsfeier 003 Priess
+alt: Fähre Ilka auf dem Weg nach Lütkenwisch
+caption: Fähre Ilka auf dem Weg nach Lütkenwisch
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Einheitsfeier_003_Priess.jpg
+    path: files/c7/8a/c78afc0f04118c59bd9a351f14af20ee8a11c093276905772a720d4facb6e9fc/original.jpg
+    sha256: c78afc0f04118c59bd9a351f14af20ee8a11c093276905772a720d4facb6e9fc
+    mime: image/jpeg
+    bytes: 614343
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Einheitsfeier_003_Priess.jpg

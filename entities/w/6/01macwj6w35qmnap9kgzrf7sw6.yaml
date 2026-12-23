@@ -1,0 +1,13 @@
+id: 01macwj6w35qmnap9kgzrf7sw6
+type: place:water
+name:
+  - value: Hafen
+parent:
+  - value: 01maa7nvebdge0y95ds7a0bete
+location:
+  lat: 53.035687
+  lon: 11.568813
+description: Hafen in Schnackenburg an der Elbe.
+tags:
+  - Hafen
+  - Elbe

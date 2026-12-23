@@ -1,0 +1,16 @@
+id: 01m8rsd9ekj7edjv2svtsedaws
+type: object:image
+title: "Zoll 003"
+alt: "Am Ufer Zollboote, vorne Boot der Wasserschutzpolizei Hamburg 1967 (Quelle: Christoph Meyer/Wendland-Archiv)"
+caption: "Am Ufer Zollboote, vorne Boot der Wasserschutzpolizei Hamburg 1967 (Quelle: Christoph Meyer/Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Zoll_003.jpeg
+    path: files/c3/e9/c3e9e08a322ad165c8f1c2411339b2018ee0f32ee2d87de2c81b63fd82338f74/original.jpg
+    sha256: c3e9e08a322ad165c8f1c2411339b2018ee0f32ee2d87de2c81b63fd82338f74
+    mime: image/jpeg
+    bytes: 404328
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Zoll_003.jpeg

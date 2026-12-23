@@ -1,0 +1,54 @@
+id: 01m9tqchcd07vjdcdtn3c0bs17
+type: object:image:photo
+title: Verschneite Ortschaft von oben
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105142207_0003_D.JPG
+    path: files/29/fd/29fdcd1a832c748f1b8fdfd817ed6f3cb3090b8f1b58efafc5ec9651770c63c5/original.jpg
+    sha256: 29fdcd1a832c748f1b8fdfd817ed6f3cb3090b8f1b58efafc5ec9651770c63c5
+    mime: image/jpeg
+    bytes: 12963840
+    captured_at: 2026-01-05T14:22:07+01:00
+    exif:
+      gps:
+        lat: 53.03859
+        lon: 11.5625
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -4.2
+      yaw: -105.7
+      height: 98.9
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/29/fd/29fdcd1a832c748f1b8fdfd817ed6f3cb3090b8f1b58efafc5ec9651770c63c5/preview-400.cd32f57c7fb2.jpg
+        sha256: cd32f57c7fb2ce584f6d441935a2019f1f4c29af4b96a25514f9f8db4153a22b
+        mime: image/jpeg
+        bytes: 42848
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/29/fd/29fdcd1a832c748f1b8fdfd817ed6f3cb3090b8f1b58efafc5ec9651770c63c5/web-2000.aaf7be028ffd.jpg
+        sha256: aaf7be028ffd36cc871779c013fe226dade190f4fa03c98d43e528a54511f505
+        mime: image/jpeg
+        bytes: 743882
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Luftaufnahme zeigt eine Ortschaft mit dicht stehenden Häusern, Gärten und Baumgruppen. Ringsum liegen weite, schneebedeckte Felder bis zum Horizont. Das Bild entstand am 5. Januar 2026 mit einer Drohne (DJI) und gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder im Winterlicht."
+alt: Luftbild einer Ortschaft mit Häusern und Bäumen, umgeben von schneebedeckten Feldern unter blauem Himmel mit leichten Wolken.
+tags:
+  - Natur
+  - Leben im Grünen
+checked:
+  at: 2026-12-20

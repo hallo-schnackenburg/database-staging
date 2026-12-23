@@ -1,0 +1,16 @@
+id: 01m8rsezfbgknyh54fcbjr4qzt
+type: object:image
+title: Foto 1
+alt: Jahreshauptversammlung 2026
+caption: Jahreshauptversammlung 2026
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Foto-1.jpg
+    path: files/1d/13/1d1333a58b78531bba40daacec0156a4bb465a56a6fe27768c325cf156c2c953/original.jpg
+    sha256: 1d1333a58b78531bba40daacec0156a4bb465a56a6fe27768c325cf156c2c953
+    mime: image/jpeg
+    bytes: 607737
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/04/Foto-1.jpg

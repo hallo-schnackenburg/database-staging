@@ -1,0 +1,50 @@
+id: 01m9e2qxkz9a90dkr1n05j69p8
+type: object:image:photo
+title: Gitarrenspieler beim Auftritt
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0803.jpeg
+    path: files/71/2b/712b2d8338f28f245e80cf66cf12ee1aba3f7cd2fb37953100d222965f7ee2c7/original.jpeg
+    sha256: 712b2d8338f28f245e80cf66cf12ee1aba3f7cd2fb37953100d222965f7ee2c7
+    mime: image/jpeg
+    bytes: 1814514
+    captured_at: 2026-12-05T16:52:25+01:00
+    exif:
+      gps:
+        lat: 53.03887
+        lon: 11.55639
+      camera: Apple iPhone 13 Pro Max
+    width: 3024
+    height: 4032
+    variants:
+      - kind: preview
+        path: files/71/2b/712b2d8338f28f245e80cf66cf12ee1aba3f7cd2fb37953100d222965f7ee2c7/preview-400.c9caa9b1c78b.jpg
+        sha256: c9caa9b1c78b9359510fb287fa079a1982eee111a0d62ed3b07cb6cfc08f124c
+        mime: image/jpeg
+        bytes: 48369
+        width: 300
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/71/2b/712b2d8338f28f245e80cf66cf12ee1aba3f7cd2fb37953100d222965f7ee2c7/web-2000.0ba3a0782673.jpg
+        sha256: 0ba3a07826738ca5bc69b78cfbc227247743abbceaee739b683dbb3c4166f476
+        mime: image/jpeg
+        bytes: 596209
+        width: 1500
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Gitarrenspiel bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Eine Person steht in einem Raum und spielt Gitarre. Im Vordergrund sitzen Gäste, rechts steht ein Tisch mit Dekoration.
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+checked:
+  at: 2026-12-18

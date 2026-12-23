@@ -1,0 +1,16 @@
+id: 01m8rsde28850ctz33k66zg838
+type: object:image
+title: Fitnesspark 15
+alt: Die Landfrauen spendeten diese Bank zur Einweihung des Fitnessparks in Schnackenburg
+caption: Die Landfrauen spendeten diese Bank zur Einweihung des Fitnessparks in Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark-15.jpg
+    path: files/fa/c2/fac2d153341393829a5df3275588c0ec673a26558b069e8bf3e2539f88cf1588/original.jpg
+    sha256: fac2d153341393829a5df3275588c0ec673a26558b069e8bf3e2539f88cf1588
+    mime: image/jpeg
+    bytes: 609527
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark-15.jpg

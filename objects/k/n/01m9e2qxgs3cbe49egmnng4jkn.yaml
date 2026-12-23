@@ -1,0 +1,50 @@
+id: 01m9e2qxgs3cbe49egmnng4jkn
+type: object:image:photo
+title: Gut gefüllter Saal mit gedeckten Tischen
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0785.jpeg
+    path: files/2e/f7/2ef7bd67432e1cd12db3e47f2afe21d5a1515c37fa62d608866d1170e9a48b13/original.jpeg
+    sha256: 2ef7bd67432e1cd12db3e47f2afe21d5a1515c37fa62d608866d1170e9a48b13
+    mime: image/jpeg
+    bytes: 3231930
+    captured_at: 2026-12-05T15:52:01+01:00
+    exif:
+      gps:
+        lat: 53.03902
+        lon: 11.55636
+      camera: Apple iPhone 13 Pro Max
+    width: 4032
+    height: 3024
+    variants:
+      - kind: preview
+        path: files/2e/f7/2ef7bd67432e1cd12db3e47f2afe21d5a1515c37fa62d608866d1170e9a48b13/preview-400.1cead2dc9f4d.jpg
+        sha256: 1cead2dc9f4dd5a5c0bfaa84bd7685222829b9a57aa9bf4821c4e108413dcf66
+        mime: image/jpeg
+        bytes: 63408
+        width: 400
+        height: 300
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/2e/f7/2ef7bd67432e1cd12db3e47f2afe21d5a1515c37fa62d608866d1170e9a48b13/web-2000.d999440ea349.jpg
+        sha256: d999440ea349e2b555643954c0c8b058848685138a5cc1a1cddfaf614965b839
+        mime: image/jpeg
+        bytes: 904574
+        width: 2000
+        height: 1500
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Gäste sitzen bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg an festlich gedeckten Tischen.
+alt: Blick in einen vollen Saal mit weiß und rot eingedeckten Tischen, an denen viele Personen sitzen. Im Hintergrund hängt ein roter Vorhang, daneben steht eine Leinwand.
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+checked:
+  at: 2026-12-18

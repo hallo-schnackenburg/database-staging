@@ -1,0 +1,16 @@
+id: 01m8rsd5ecwa8qsvycg8jzdzps
+type: object:image
+title: "Historie 001"
+alt: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
+caption: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Historie_001.jpeg
+    path: files/e5/01/e50171cb06b4d5aaddece36852767240f257d4c1ea95539199a389402b4e6268/original.jpg
+    sha256: e50171cb06b4d5aaddece36852767240f257d4c1ea95539199a389402b4e6268
+    mime: image/jpeg
+    bytes: 711662
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Historie_001.jpeg

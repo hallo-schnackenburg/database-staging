@@ -1,0 +1,14 @@
+id: 01m8rsdvp3m6g083xhab5gka02
+type: object:image
+title: Seeterrassen 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Seeterrassen-1.png
+    path: files/23/ce/23ce9b5e278c9a0ad175afe518e84929b278c4392c5f1bc5f91c5e26a4c061ff/original.png
+    sha256: 23ce9b5e278c9a0ad175afe518e84929b278c4392c5f1bc5f91c5e26a4c061ff
+    mime: image/png
+    bytes: 40303
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/06/Seeterrassen-1.png

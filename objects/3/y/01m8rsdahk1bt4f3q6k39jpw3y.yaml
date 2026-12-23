@@ -1,0 +1,16 @@
+id: 01m8rsdahk1bt4f3q6k39jpw3y
+type: object:image
+title: IMG 8726
+alt: Fahnenausmarsch der hiesigen Vereine auf dem Marktplatz in Schnackenburg
+caption: Fahnenausmarsch der hiesigen Vereine auf dem Marktplatz in Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_8726.jpg
+    path: files/c0/d9/c0d98daf866ad1ff2d436dd9b73d90034fa242b9780accdc0142b1f4f8aa5c04/original.jpg
+    sha256: c0d98daf866ad1ff2d436dd9b73d90034fa242b9780accdc0142b1f4f8aa5c04
+    mime: image/jpeg
+    bytes: 3119732
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_8726.jpg

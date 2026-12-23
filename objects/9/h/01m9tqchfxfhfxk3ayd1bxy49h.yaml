@@ -1,0 +1,55 @@
+id: 01m9tqchfxfhfxk3ayd1bxy49h
+type: object:image:photo
+title: Verschneite Häuser und Gärten von oben
+parent: 01m9tqbs7hqh460hnmvte75z5a
+date:
+  - value: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105142305_0008_D.JPG
+    path: files/c9/cb/c9cbf86fbf2acc50f1c733cc897151f0bda436f1de979170940386a7d395e17e/original.jpg
+    sha256: c9cbf86fbf2acc50f1c733cc897151f0bda436f1de979170940386a7d395e17e
+    mime: image/jpeg
+    bytes: 15556608
+    captured_at: 2026-01-05T14:23:05+01:00
+    exif:
+      gps:
+        lat: 53.03859
+        lon: 11.5625
+      camera: DJI FC9313
+      serial: 98JFN435S047VF
+      pitch: -87.3
+      yaw: 169.2
+      height: 98.8
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/c9/cb/c9cbf86fbf2acc50f1c733cc897151f0bda436f1de979170940386a7d395e17e/preview-400.884ec37c1aab.jpg
+        sha256: 884ec37c1aab876852975e3c2282267048393d2bec5206879391618a7ff9e2fa
+        mime: image/jpeg
+        bytes: 53858
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/c9/cb/c9cbf86fbf2acc50f1c733cc897151f0bda436f1de979170940386a7d395e17e/web-2000.6f917635a88e.jpg
+        sha256: 6f917635a88ee67b4c7a926e2ed352a304739e8daf544aa0cac31c0f357a34d7
+        mime: image/jpeg
+        bytes: 981224
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Die Drohnenaufnahme zeigt mehrere Häuser mit schneebedeckten Dächern, Nebengebäuden und Gärten von oben. Auf dem Boden liegt Schnee, im Licht der tiefen Sonne entstehen lange Schatten. Das Foto stammt von einer Drohne (DJI) vom 5. Januar 2026.
+caption: Schneebedeckte Wohnhäuser mit Gärten, aus der Luft aufgenommen am 5. Januar 2026.
+alt: Luftbild von Wohnhäusern und Gärten, Dächer und Flächen sind schneebedeckt, lange Schatten fallen über den Schnee.
+tags:
+  - Schnackenburg
+  - Luftaufnahme
+  - Winter
+checked:
+  at: 2026-12-20

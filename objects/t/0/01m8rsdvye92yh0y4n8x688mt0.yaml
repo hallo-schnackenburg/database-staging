@@ -1,0 +1,14 @@
+id: 01m8rsdvye92yh0y4n8x688mt0
+type: object:image
+title: Elbeglueck
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Elbeglueck.jpg
+    path: files/ca/5a/ca5a8cfc0539e4388f26594f24cdf236ed029fb0f2295022628745c2560f4d41/original.jpg
+    sha256: ca5a8cfc0539e4388f26594f24cdf236ed029fb0f2295022628745c2560f4d41
+    mime: image/jpeg
+    bytes: 11045
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Elbeglueck.jpg

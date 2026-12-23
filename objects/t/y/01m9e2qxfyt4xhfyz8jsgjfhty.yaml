@@ -1,0 +1,50 @@
+id: 01m9e2qxfyt4xhfyz8jsgjfhty
+type: object:image:photo
+title: Büfett mit Salat und warmen Speisen
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0781.jpeg
+    path: files/99/a5/99a5b60028e974185989495df7a855620eca9b0357c8478695ce8ed1e46ee39b/original.jpeg
+    sha256: 99a5b60028e974185989495df7a855620eca9b0357c8478695ce8ed1e46ee39b
+    mime: image/jpeg
+    bytes: 2944037
+    captured_at: 2026-12-05T15:51:31+01:00
+    exif:
+      gps:
+        lat: 53.03896
+        lon: 11.55639
+      camera: Apple iPhone 13 Pro Max
+    width: 3024
+    height: 4032
+    variants:
+      - kind: preview
+        path: files/99/a5/99a5b60028e974185989495df7a855620eca9b0357c8478695ce8ed1e46ee39b/preview-400.f0d8b6e9bb67.jpg
+        sha256: f0d8b6e9bb67bfda4aa0784072ab38abc57fadd2a8ea7b53ea271f43845ae7e9
+        mime: image/jpeg
+        bytes: 73665
+        width: 300
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/99/a5/99a5b60028e974185989495df7a855620eca9b0357c8478695ce8ed1e46ee39b/web-2000.e2e4d36c446c.jpg
+        sha256: e2e4d36c446c425745424ee8c6fb26df6b8027f691b95078c580eb750e563bba
+        mime: image/jpeg
+        bytes: 923196
+        width: 1500
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Das Büfett bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+alt: "Ein Tisch mit Weihnachtsdecke voller Speisen: vorne eine Platte mit grünem Salat und eine Auflaufform, dahinter weitere Schalen und Teller. Gäste nehmen sich Essen."
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+checked:
+  at: 2026-12-18

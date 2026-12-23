@@ -1,0 +1,50 @@
+id: 01m9e2qxk8q5vc0k7ebwb74n9g
+type: object:image:photo
+title: Gäste im abgedunkelten Saal vor der Leinwand
+parent: 01m9e2qxdsp2s87ev2146s4n1s
+date:
+  - value: 2026-12-05
+files:
+  - role: main
+    original_name: IMG_0799.jpeg
+    path: files/69/b5/69b54e2483cb1d038fe55c0ebd9508bb89d4f5bce82d8587661eb89814462e02/original.jpeg
+    sha256: 69b54e2483cb1d038fe55c0ebd9508bb89d4f5bce82d8587661eb89814462e02
+    mime: image/jpeg
+    bytes: 2123122
+    captured_at: 2026-12-05T16:12:47+01:00
+    exif:
+      gps:
+        lat: 53.03891
+        lon: 11.55608
+      camera: Apple iPhone 13 Pro Max
+    width: 4032
+    height: 3024
+    variants:
+      - kind: preview
+        path: files/69/b5/69b54e2483cb1d038fe55c0ebd9508bb89d4f5bce82d8587661eb89814462e02/preview-400.c27dd27eace7.jpg
+        sha256: c27dd27eace7a6e3bcd783a35247282e6872450a312fcdaacd5fab0589c9e5ee
+        mime: image/jpeg
+        bytes: 45123
+        width: 400
+        height: 300
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/69/b5/69b54e2483cb1d038fe55c0ebd9508bb89d4f5bce82d8587661eb89814462e02/web-2000.d48a00276f02.jpg
+        sha256: d48a00276f02e4454105742f0b802a7d39dae30852fe1c483b5417703dbc3864
+        mime: image/jpeg
+        bytes: 646260
+        width: 2000
+        height: 1500
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Gemeinsame Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: "Blick in einen abgedunkelten Saal: Viele Personen sitzen an Tischen und schauen zu einer beleuchteten Leinwand an der Stirnseite."
+tags:
+  - Schnackenburg
+  - Vereine
+  - Veranstaltungen
+checked:
+  at: 2026-12-18

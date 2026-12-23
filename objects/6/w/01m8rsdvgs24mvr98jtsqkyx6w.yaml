@@ -1,0 +1,14 @@
+id: 01m8rsdvgs24mvr98jtsqkyx6w
+type: object:image
+title: Lindenkrug
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Lindenkrug.jpg
+    path: files/14/a0/14a05e84b4c6114a591852d00fa0880cfed679cacd269beb4f1f94feafce12b6/original.jpg
+    sha256: 14a05e84b4c6114a591852d00fa0880cfed679cacd269beb4f1f94feafce12b6
+    mime: image/jpeg
+    bytes: 907187
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Lindenkrug.jpg

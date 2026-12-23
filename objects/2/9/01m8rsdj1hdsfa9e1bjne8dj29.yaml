@@ -1,0 +1,16 @@
+id: 01m8rsdj1hdsfa9e1bjne8dj29
+type: object:image
+title: "Dorfkirche Kapern 003 Kayser"
+alt: "Dorfkirche Kapern ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+caption: "Dorfkirche Kapern ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Dorfkirche-Kapern_003_Kayser.jpg
+    path: files/29/04/290431bd58964467d30bcbe3589fc5c0cff3dd96c5b259041aaf68cf2cc99b82/original.jpg
+    sha256: 290431bd58964467d30bcbe3589fc5c0cff3dd96c5b259041aaf68cf2cc99b82
+    mime: image/jpeg
+    bytes: 557397
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_003_Kayser.jpg

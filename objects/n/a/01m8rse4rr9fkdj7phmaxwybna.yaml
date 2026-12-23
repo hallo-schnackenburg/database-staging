@@ -1,0 +1,14 @@
+id: 01m8rse4rr9fkdj7phmaxwybna
+type: object:image
+title: Mittagessen 03
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Mittagessen_03.jpg
+    path: files/8f/f1/8ff10c576f5d866d66abeb12c9d31efc4bb427cd461df3900f6dea9a1feed7cf/original.jpg
+    sha256: 8ff10c576f5d866d66abeb12c9d31efc4bb427cd461df3900f6dea9a1feed7cf
+    mime: image/jpeg
+    bytes: 291462
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Mittagessen_03.jpg

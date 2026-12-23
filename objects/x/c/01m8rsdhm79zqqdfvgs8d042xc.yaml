@@ -1,0 +1,14 @@
+id: 01m8rsdhm79zqqdfvgs8d042xc
+type: object:image
+title: Wandern 004 1
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Wandern_004-1.jpg
+    path: files/6b/23/6b23259576e35ac3afc6d4469a35fa458701d4c07541234820e4b688680fccb3/original.jpg
+    sha256: 6b23259576e35ac3afc6d4469a35fa458701d4c07541234820e4b688680fccb3
+    mime: image/jpeg
+    bytes: 100510
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Wandern_004-1.jpg

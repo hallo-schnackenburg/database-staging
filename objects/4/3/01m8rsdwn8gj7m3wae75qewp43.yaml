@@ -1,0 +1,15 @@
+id: 01m8rsdwn8gj7m3wae75qewp43
+type: object:image
+title: 20250906 121923
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20250906_121923.jpg
+    path: files/34/af/34af930b9058348e24513bea50a8a585ae1c5fe351f2ba019f0c76dbab6778fc/original.jpg
+    sha256: 34af930b9058348e24513bea50a8a585ae1c5fe351f2ba019f0c76dbab6778fc
+    mime: image/jpeg
+    bytes: 606332
+credit: ©Hut & Mütze
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20250906_121923.jpg

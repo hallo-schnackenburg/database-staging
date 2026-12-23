@@ -1,0 +1,16 @@
+id: 01m8rsd9qyescwkbw6jt1wb9am
+type: object:image
+title: 20240520 105141
+alt: Grenzlandmuseum Schnackenburg
+caption: Grenzlandmuseum Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20240520_105141.jpg
+    path: files/95/db/95db4c5e37dd574c214e5060dc50d933a7766ca1434ecfcc098a84bcc8bc3045/original.jpg
+    sha256: 95db4c5e37dd574c214e5060dc50d933a7766ca1434ecfcc098a84bcc8bc3045
+    mime: image/jpeg
+    bytes: 564978
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20240520_105141.jpg

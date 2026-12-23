@@ -1,0 +1,14 @@
+id: 01m8rsef05d10nt7xvcbhx3afh
+type: object:image
+title: Veranstaltungen Kapern 02
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Veranstaltungen-Kapern_02.png
+    path: files/29/38/293841ef5de01b748a1ef4476cfff0bb0afdd42faaa551475eaf8f02a3534995/original.png
+    sha256: 293841ef5de01b748a1ef4476cfff0bb0afdd42faaa551475eaf8f02a3534995
+    mime: image/png
+    bytes: 214004
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/11/Veranstaltungen-Kapern_02.png

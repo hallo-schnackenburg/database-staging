@@ -1,0 +1,14 @@
+id: 01m8rsdvweh1fcxck2ehk6f4n5
+type: object:image
+title: Place To V
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: place-to-V.png
+    path: files/61/1d/611d3f69a0e05a5644a4a7c2a1c583fc6eca602d5f56fc11e3722fa9594b5c2d/original.png
+    sha256: 611d3f69a0e05a5644a4a7c2a1c583fc6eca602d5f56fc11e3722fa9594b5c2d
+    mime: image/png
+    bytes: 6995
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/place-to-V.png

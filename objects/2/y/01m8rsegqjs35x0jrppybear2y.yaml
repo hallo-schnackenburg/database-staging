@@ -1,0 +1,14 @@
+id: 01m8rsegqjs35x0jrppybear2y
+type: object:image
+title: Anglerverein 001 Slomka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Anglerverein_001_Slomka.jpg
+    path: files/01/a6/01a6b04e2ab3c1b0721d3ac5d989c46fc00b4113a60f5d35f0ebdf9bab491420/original.jpg
+    sha256: 01a6b04e2ab3c1b0721d3ac5d989c46fc00b4113a60f5d35f0ebdf9bab491420
+    mime: image/jpeg
+    bytes: 432562
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Anglerverein_001_Slomka.jpg

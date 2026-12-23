@@ -1,0 +1,15 @@
+id: 01m8yrf2vaa1394b5mqdy7fbd4
+type: place:locality:district
+name:
+  - value: Lütkenwisch
+location:
+  lat: 53.03774
+  lon: 11.59008
+postal_code: "19309"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/L%C3%BCtkenwisch
+parent:
+  - value: 01m8yrf2va25zrndcyk1xxkazd
+description: Bewohnter Gemeindeteil der Gemeinde Lanz im Amt Lenzen-Elbtalaue,
+  Landkreis Prignitz, Brandenburg.

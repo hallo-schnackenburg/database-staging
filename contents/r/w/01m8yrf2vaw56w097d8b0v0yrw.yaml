@@ -1,0 +1,32 @@
+id: 01m8yrf2vaw56w097d8b0v0yrw
+type: content
+title: Immobilien
+parent: 01m8yrf2vbek0tkjsga226n30b
+published_at: 2025-03-27T00:00:00+01:00
+text:
+  body: |
+    #### Vielfältiges Angebot
+
+    Schnackenburg kann eine Auswahl an Immobilien für Interessenten bieten, die das Leben in einer ruhigen und naturnahen Umgebung schätzen.
+
+    **Historische Wohngebäude**
+
+    Sowohl geschichtsträchtige Stadthäuser als auch ehemalige Hofstellen werden ab und zu zum Verkauf angeboten. Diese bieten eine besondere Gelegenheit für Käufer, die Wert auf traditionellen Charme legen.
+
+    **Mietwohnungen**
+
+    Es stehen auch Mietwohnungen zur Verfügung, z.B. in den ehemaligen Zollhäusern von Schnackenburg am Zollweg und am Alten Postweg. Aktuelle Angebote finden Sie auf den einschlägigen Immobilienseiten.
+
+    **Baugrundstücke**
+
+    Im Baugebiet von Schnackenburg stehen voll erschlossene Grundstücke bereit. Die Lage ist besonders attraktiv für Bauherren, die eine ruhige Wohnumgebung mit guter Infrastruktur suchen. Weitere Informationen finden Sie hier: [https://www.baugebiet-schnackenburg.de/](https://www.baugebiet-schnackenburg.de/)
+
+    ![](object:01m8rsdwvgn8k8rmygj4t95evn)
+
+    ![Stadt Schnackenburg Baugebiet schematische Abbildung](object:01m8rsdwxah4mjd51wtrw6xtjr)
+objects:
+  - 01m8rsdwvgn8k8rmygj4t95evn
+  - 01m8rsdwxah4mjd51wtrw6xtjr
+import:
+  from: wordpress
+  id: "3132"

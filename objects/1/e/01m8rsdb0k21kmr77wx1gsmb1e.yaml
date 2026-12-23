@@ -1,0 +1,16 @@
+id: 01m8rsdb0k21kmr77wx1gsmb1e
+type: object:image
+title: Bildschirmfoto 2025 01 13 Um 17.44.11
+alt: Festumzug durch Schnackenburg mit Tambor-Major, Trommler, Fahnenabordnung, Majestäten, geladenen Gästen, Schützengilde Schnackenburg
+caption: Festumzug durch Schnackenburg mit Tambor-Major, Trommler, Fahnenabordnung, Majestäten, geladenen Gästen, Schützengilde Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Bildschirmfoto-2025-01-13-um-17.44.11.png
+    path: files/e7/f3/e7f3f17202adf4ecb189953007cef45dde25b2b2951f0025fb50155565424633/original.png
+    sha256: e7f3f17202adf4ecb189953007cef45dde25b2b2951f0025fb50155565424633
+    mime: image/png
+    bytes: 2417066
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-13-um-17.44.11.png

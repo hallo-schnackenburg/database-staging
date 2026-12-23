@@ -1,0 +1,14 @@
+id: 01m8rsf5dtqzcaqpfyn6m0bpda
+type: object:image
+title: Logo Schifferbruederschaft Schnackenburg Klein
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Logo_Schifferbruederschaft_Schnackenburg_klein.png
+    path: files/60/b6/60b64e6b56b31af5f2f9901c82abe71a999608f2a1b5ac75ee40d3c3fba31b38/original.png
+    sha256: 60b64e6b56b31af5f2f9901c82abe71a999608f2a1b5ac75ee40d3c3fba31b38
+    mime: image/png
+    bytes: 298942
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Logo_Schifferbruederschaft_Schnackenburg_klein.png

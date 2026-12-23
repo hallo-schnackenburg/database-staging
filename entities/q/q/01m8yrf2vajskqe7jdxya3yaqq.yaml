@@ -1,0 +1,12 @@
+id: 01m8yrf2vajskqe7jdxya3yaqq
+type: person
+name:
+  - value: Matthias Köhler
+gender: male
+relations:
+  - kind: function
+    name: mayor
+    with: 01m9ayvbex4pfnpnvrcbyhmjej
+    period: 2021/..
+tags:
+  - Bürgermeister

@@ -1,0 +1,14 @@
+id: 01m8rsdsp084z12mx0nw78ydrr
+type: object:image
+title: Alte Schule
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Alte-Schule.jpg
+    path: files/22/20/222076e239f9838dc0ae0576584e5c06c42edfc304ba06e3eab95c6b46fab473/original.jpg
+    sha256: 222076e239f9838dc0ae0576584e5c06c42edfc304ba06e3eab95c6b46fab473
+    mime: image/jpeg
+    bytes: 460897
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Alte-Schule.jpg

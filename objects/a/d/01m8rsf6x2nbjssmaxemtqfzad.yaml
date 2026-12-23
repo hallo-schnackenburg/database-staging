@@ -1,0 +1,16 @@
+id: 01m8rsf6x2nbjssmaxemtqfzad
+type: object:image
+title: "Trommler 2017"
+alt: "Tambor-Major und Trommler der Schützengilde Schnackenburg. Von links: Trommler Lutz Lehmann, Trommler Michael Dornblüth, Tambor-Major Malte Elsner, Trommler Clemens Flöter, 1. Trommler Ronald Schmidt"
+caption: "Tambor-Major und Trommler der Schützengilde Schnackenburg. Von links: Trommler Lutz Lehmann, Trommler Michael Dornblüth, Tambor-Major Malte Elsner, Trommler Clemens Flöter, 1. Trommler Ronald Schmidt"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Trommler-2017.jpg
+    path: files/0a/9b/0a9b098ea5dfeff3abc57836c573f1de2359fa7948ce239ac1d556f0a2b86093/original.jpg
+    sha256: 0a9b098ea5dfeff3abc57836c573f1de2359fa7948ce239ac1d556f0a2b86093
+    mime: image/jpeg
+    bytes: 173952
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Trommler-2017.jpg

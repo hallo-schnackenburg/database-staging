@@ -1,0 +1,14 @@
+id: 01m8rsdxmzyf943fem9az8rgcg
+type: object:image
+title: Spargelhof
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Spargelhof.jpg
+    path: files/db/5c/db5cfd7f9e034b86cd29820da92ae920ef43965afe552c585bbf6db73ce61a63/original.jpg
+    sha256: db5cfd7f9e034b86cd29820da92ae920ef43965afe552c585bbf6db73ce61a63
+    mime: image/jpeg
+    bytes: 39190
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Spargelhof.jpg

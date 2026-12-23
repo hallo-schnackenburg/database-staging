@@ -1,0 +1,16 @@
+id: 01m8rsdcg6hzdm2mq2p7z8cza2
+type: object:image
+title: "Angeln 002 1"
+alt: "Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)"
+caption: "Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Angeln_002-1.jpg
+    path: files/62/87/628793d532339c47e90bbb99be0c962cce00711dc95aab2c7f32666193a29044/original.jpg
+    sha256: 628793d532339c47e90bbb99be0c962cce00711dc95aab2c7f32666193a29044
+    mime: image/jpeg
+    bytes: 612298
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Angeln_002-1.jpg

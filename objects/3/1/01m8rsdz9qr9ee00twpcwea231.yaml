@@ -1,0 +1,16 @@
+id: 01m8rsdz9qr9ee00twpcwea231
+type: object:image
+title: Gartow 002 Priess
+alt: Gartower Schloss
+caption: Gartower Schloss
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Gartow_002_Priess.jpg
+    path: files/1b/7f/1b7f60e1661f4b4c48610d1e05a5d66e72b380d6ff47cdf5678b591ff0a02461/original.jpg
+    sha256: 1b7f60e1661f4b4c48610d1e05a5d66e72b380d6ff47cdf5678b591ff0a02461
+    mime: image/jpeg
+    bytes: 1720835
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_002_Priess.jpg

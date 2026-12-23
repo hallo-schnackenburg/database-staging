@@ -1,0 +1,16 @@
+id: 01m8rsd9jk3zz3bd8vaaps29we
+type: object:image
+title: 'Zoll 001'
+alt: 'Zollboot "Laase" 1959 (Quelle: Wendland-Archiv)'
+caption: 'Zollboot "Laase" 1959 (Quelle: Wendland-Archiv)'
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Zoll_001.jpeg
+    path: files/dd/bc/ddbcb2d48f7dd417f8faea137158eccca3bbcfc0f25f84cca85e3522028adebf/original.jpg
+    sha256: ddbcb2d48f7dd417f8faea137158eccca3bbcfc0f25f84cca85e3522028adebf
+    mime: image/jpeg
+    bytes: 398405
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Zoll_001.jpeg

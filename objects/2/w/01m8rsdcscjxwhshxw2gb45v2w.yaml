@@ -1,0 +1,16 @@
+id: 01m8rsdcscjxwhshxw2gb45v2w
+type: object:image
+title: Aussichtstuerme 000
+alt: Blick vom Aussichtsturm am Hafen
+caption: Blick vom Aussichtsturm am Hafen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Aussichtstuerme_000.jpg
+    path: files/f4/f0/f4f038acd726e7969861911aa1b5f964c4c4d8a29fac966ad7e573bfcf686247/original.jpg
+    sha256: f4f038acd726e7969861911aa1b5f964c4c4d8a29fac966ad7e573bfcf686247
+    mime: image/jpeg
+    bytes: 595845
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Aussichtstuerme_000.jpg

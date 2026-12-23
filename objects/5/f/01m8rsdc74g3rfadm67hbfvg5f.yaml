@@ -1,0 +1,16 @@
+id: 01m8rsdc74g3rfadm67hbfvg5f
+type: object:image
+title: IMG 0039
+alt: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
+caption: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_0039.jpg
+    path: files/b4/43/b443204e48c5742dd5593df1a418d8ca45f288d05fdbef853f34716c190b537a/original.jpg
+    sha256: b443204e48c5742dd5593df1a418d8ca45f288d05fdbef853f34716c190b537a
+    mime: image/jpeg
+    bytes: 5091620
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_0039.jpg

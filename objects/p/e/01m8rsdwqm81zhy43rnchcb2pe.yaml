@@ -1,0 +1,15 @@
+id: 01m8rsdwqm81zhy43rnchcb2pe
+type: object:image
+title: IMG 3621
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_3621.jpeg
+    path: files/91/4e/914eb1713292da375c4b531b9a1f70b88c807eac19ad4bc6a46a126470fd4876/original.jpg
+    sha256: 914eb1713292da375c4b531b9a1f70b88c807eac19ad4bc6a46a126470fd4876
+    mime: image/jpeg
+    bytes: 216706
+credit: ©Hut & Mütze
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_3621.jpeg

@@ -1,0 +1,16 @@
+id: 01m8rsed9v2r0wsgcyxftz6f56
+type: object:image
+title: 20230812 154131
+alt: Großer Andrang bei buntem Programm
+caption: Großer Andrang bei buntem Programm
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: 20230812_154131.jpg
+    path: files/5d/16/5d163ec462d43597ef7ee31681040932aa0b0f276fcef078e891467819957696/original.jpg
+    sha256: 5d163ec462d43597ef7ee31681040932aa0b0f276fcef078e891467819957696
+    mime: image/jpeg
+    bytes: 606766
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20230812_154131.jpg

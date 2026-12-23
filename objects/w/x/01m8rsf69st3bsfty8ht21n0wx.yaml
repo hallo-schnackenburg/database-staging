@@ -1,0 +1,16 @@
+id: 01m8rsf69st3bsfty8ht21n0wx
+type: object:image
+title: 'Schifferbruederschaft 004'
+alt: 'Das Wahrzeichen der Schifferbrüderschaft: Die über 125 Jahre alte "Schnacke" © Stephan Prieß'
+caption: 'Das Wahrzeichen der Schifferbrüderschaft: Die über 125 Jahre alte "Schnacke" © Stephan Prieß'
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schifferbruederschaft_004.jpg
+    path: files/15/fe/15fe23b80d5cc67e040bf917534843192c69b9c7aafd6e18fe068cdcc1329017/original.jpg
+    sha256: 15fe23b80d5cc67e040bf917534843192c69b9c7aafd6e18fe068cdcc1329017
+    mime: image/jpeg
+    bytes: 589854
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schifferbruederschaft_004.jpg

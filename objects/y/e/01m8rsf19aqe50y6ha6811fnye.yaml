@@ -1,0 +1,16 @@
+id: 01m8rsf19aqe50y6ha6811fnye
+type: object:image
+title: MGV 002 Priess 1
+alt: Auftritt bei der Einheitsfeier in Lütkenwisch 2024
+caption: Auftritt bei der Einheitsfeier in Lütkenwisch 2024
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: MGV_002_Priess-1.jpg
+    path: files/a4/92/a492a8967b0139d35fcb7de6f1a56ee4cefa7cf852c1e8c591c80dacda9f5156/original.jpg
+    sha256: a492a8967b0139d35fcb7de6f1a56ee4cefa7cf852c1e8c591c80dacda9f5156
+    mime: image/jpeg
+    bytes: 356311
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MGV_002_Priess-1.jpg

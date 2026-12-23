@@ -1,0 +1,16 @@
+id: 01m8rse36wnm1qprxvrjx7pbe5
+type: object:image
+title: Drohne 03
+alt: Die Elbe bei Schnackenburg
+caption: Die Elbe bei Schnackenburg
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Drohne_03.jpg
+    path: files/ac/05/ac05f41fb04030797d452b0dcf7b7cf64bb1ab7513282e8159cdfa62ac18171d/original.jpg
+    sha256: ac05f41fb04030797d452b0dcf7b7cf64bb1ab7513282e8159cdfa62ac18171d
+    mime: image/jpeg
+    bytes: 832654
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/01/Drohne_03.jpg

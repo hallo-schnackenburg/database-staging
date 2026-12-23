@@ -1,0 +1,16 @@
+id: 01m8rsf3azyfee8zb4zthr0pjs
+type: object:image
+title: IMG 5484 Posaunenchor Nachwuchs
+alt: Uwe Lehmann, Thomas Köhler und Helmut Dunker, drei damalige Jungbläser
+caption: Uwe Lehmann, Thomas Köhler und Helmut Dunker, drei damalige Jungbläser
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_5484-Posaunenchor-Nachwuchs.jpeg
+    path: files/ae/37/ae37a3d174eebcb82861bd1220bb289aa4d4bbdea2238b54b9a816c47662ec0a/original.jpg
+    sha256: ae37a3d174eebcb82861bd1220bb289aa4d4bbdea2238b54b9a816c47662ec0a
+    mime: image/jpeg
+    bytes: 1152328
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_5484-Posaunenchor-Nachwuchs.jpeg

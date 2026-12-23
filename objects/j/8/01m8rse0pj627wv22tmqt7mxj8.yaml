@@ -1,0 +1,16 @@
+id: 01m8rse0pj627wv22tmqt7mxj8
+type: object:image
+title: Nemitzer Heide 001 Priess
+alt: Eingang zur Nemitzer Heide
+caption: Eingang zur Nemitzer Heide
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Nemitzer-Heide_001_Priess.jpg
+    path: files/86/17/8617e98ae0b19fe4974620f22403b4d527a3e0f1444e9445ada093e97879fdb9/original.jpg
+    sha256: 8617e98ae0b19fe4974620f22403b4d527a3e0f1444e9445ada093e97879fdb9
+    mime: image/jpeg
+    bytes: 1832979
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Nemitzer-Heide_001_Priess.jpg

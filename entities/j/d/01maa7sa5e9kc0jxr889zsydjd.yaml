@@ -1,0 +1,13 @@
+id: 01maa7sa5e9kc0jxr889zsydjd
+type: place:locality:joint_municipality
+name:
+  - value: "Verbandsgemeinde Seehausen"
+  - value: Verbandsgemeinde Seehausen (Altmark)
+    kind: long_name
+parent:
+  - value: 01maa7sa5bg8q77vd6p00y9rfp
+description: Verbandsgemeinde im Landkreis Stendal, Sachsen-Anhalt, mit Sitz in
+  der Stadt Seehausen (Altmark).
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Verbandsgemeinde_Seehausen_(Altmark)

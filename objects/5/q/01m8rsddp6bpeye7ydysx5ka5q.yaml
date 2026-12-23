@@ -1,0 +1,16 @@
+id: 01m8rsddp6bpeye7ydysx5ka5q
+type: object:image
+title: "Fitnesspark 001 Schaefer"
+alt: "Feierliche Eröffnung 2024: Im Hintergrund v. Links: Matthias Köhler (Bürgermeister), Ute Meyer (Vorsitzende der LandFrauen), Christian Järnecke (Samtgemeindebürgermeister)"
+caption: "Feierliche Eröffnung 2024: Im Hintergrund v. Links: Matthias Köhler (Bürgermeister), Ute Meyer (Vorsitzende der LandFrauen), Christian Järnecke (Samtgemeindebürgermeister)"
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Fitnesspark_001_Schaefer.jpg
+    path: files/4b/f3/4bf304fb6f87e8eb9c00e49c4ab8f367e780955e857005562c7b35f00718de3d/original.jpg
+    sha256: 4bf304fb6f87e8eb9c00e49c4ab8f367e780955e857005562c7b35f00718de3d
+    mime: image/jpeg
+    bytes: 866256
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark_001_Schaefer.jpg

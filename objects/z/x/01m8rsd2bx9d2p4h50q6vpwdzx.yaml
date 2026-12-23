@@ -1,0 +1,16 @@
+id: 01m8rsd2bx9d2p4h50q6vpwdzx
+type: object:image
+title: Adventsblasen 001 Priess 1
+alt: Adventsblasen vor der St.-Nicolai-Kirche
+caption: Adventsblasen vor der St.-Nicolai-Kirche
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Adventsblasen_001_Priess-1.jpg
+    path: files/b4/88/b4887198236e79ec72c0b3fe47932064f244e0b0b1781fd0e7dd3c7b62f8ce50/original.jpg
+    sha256: b4887198236e79ec72c0b3fe47932064f244e0b0b1781fd0e7dd3c7b62f8ce50
+    mime: image/jpeg
+    bytes: 278229
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Adventsblasen_001_Priess-1.jpg

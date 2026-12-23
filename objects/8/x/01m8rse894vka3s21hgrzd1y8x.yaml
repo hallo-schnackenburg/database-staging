@@ -1,0 +1,14 @@
+id: 01m8rse894vka3s21hgrzd1y8x
+type: object:image
+title: Schnackenburg Osterfeuer Holtorf 3 Jslomka
+parent: 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: schnackenburg-osterfeuer-holtorf-3-jslomka.jpg
+    path: files/a4/27/a427391318aa4239eff199422dc99f94c0c42c708fc53c44984e6fd42a6ccc54/original.jpg
+    sha256: a427391318aa4239eff199422dc99f94c0c42c708fc53c44984e6fd42a6ccc54
+    mime: image/jpeg
+    bytes: 35140
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-osterfeuer-holtorf-3-jslomka.jpg
